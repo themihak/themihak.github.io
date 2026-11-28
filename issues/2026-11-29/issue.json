@@ -1,0 +1,70 @@
+{
+ "iso": "2026-11-29",
+ "weekday": "일",
+ "no": "No.20",
+ "read": {
+  "h": "퓌그는 왜 2009년생 향수에 12억 유로를 썼나",
+  "lede": "스페인 뷰티 그룹 퓌그(Puig)가 11월 27일, 파르팡 드 말리와 이니시오의 모회사 아르테상스 지분 75%를 약 12억 유로에 사들인다고 공시했어요. 2009년생과 2015년생, 아직 스무 살도 안 된 두 향수 하우스의 몸값이 100% 기준 약 17억3천만 유로로 매겨진 셈입니다.",
+  "bx": [
+   "니치 향수 선반 앞에 서면 두 이름은 쉽게 구분돼요. 파르팡 드 말리는 이름부터 프랑스 왕실의 성 '마를리'를 빌렸어요. 이니시오는 '파르팡 프리베', 사적인 향이라는 말을 이름에 새겼죠.",
+   "고객이 사는 건 병 속의 액체만이 아니에요. 오래된 궁정의 공기, 나만 아는 향이라는 감각을 함께 사 가요. 인수 뒤에도 매장에서 이 감각이 그대로일지는 아직 몰라요. 거래 종결 시점도 공개되지 않았거든요."
+  ],
+  "ba": [
+   "두 하우스는 긴 역사 대신 짙은 이야기로 자리를 잡았어요. 창업자 쥘리앵 스프레셰가 2009년 파르팡 드 말리를, 2015년 이니시오를 열었고요. 2023년부터는 사모펀드 어드벤트가 대주주였습니다.",
+   "퓌그가 산 건 공장이 아니라 이야기의 밀도예요. 그래서 창업자는 지분 25%를 쥔 채 남아요. 남은 지분엔 콜·풋옵션과 실적 연동 조건이 붙었어요. 이야기를 만든 사람을 하우스 안에 묶어 둔 설계로 읽힙니다."
+  ],
+  "quote": "향의 가치는 나이가 아니라, 밀도다.",
+  "foryou": [
+   "브랜드의 나이가 짧다고 무게까지 가벼운 건 아니에요. 두 하우스는 이름 하나, 단어 하나에 세계를 담았어요. 그 밀도가 17년 만에 값으로 매겨졌습니다.",
+   "개인이라면 내 이름 옆에 둘 단어 하나를 골라 보세요. 회사라면 고객이 제품과 함께 사 가는 감각을 적어 보세요. 당신의 브랜드는 고객에게 어떤 공기를 함께 팔고 있나요?"
+  ],
+  "card": "→ 오늘의 미학은 THE READ 카드뉴스로 이어집니다 · @mihak.branding"
+ },
+ "picks": [
+  {"cat": "BEAUTY", "type": "인수·매각", "h": "퓌그, 파르팡 드 말리·이니시오 12억 유로 인수", "why": "해외 9곳 이상이 이틀간 보도한 올해 니치 향수 최대급 거래"},
+  {"cat": "ENTERTAINMENT", "type": "팝업", "h": "하이브 시즌그리팅 팝업, 13개 도시 순회", "why": "서울에서 파리·댈러스·멕시코시티까지, 북미·중남미·유럽 첫 진출"},
+  {"cat": "FASHION", "type": "디렉터 변경", "h": "블루마린, 데이비드 코마와 결별", "why": "2025년 2월 데뷔 후 2년도 안 돼 하차, 후임은 미발표"},
+  {"cat": "ART", "type": "전시 개막", "h": "쿤스트팔라스트, 전시실을 헬스장으로", "why": "소장품 800여 점 옆 운동기구 70여 대, CNN 보도로 전 세계 확산"},
+  {"cat": "FASHION", "type": "리스트·가이드 발표", "h": "올해의 디자이너, PAF 임동준", "why": "한국패션디자이너연합회가 고른 2026년 K디자이너의 얼굴"}
+ ],
+ "cats": [
+  {"en": "Fashion", "ko": "패션", "note": "주말이라 해외 럭셔리 하우스의 새 발표가 적었어요. 줄리앙 도세나의 라반 퇴임 소식은 퇴임 날짜를 확인하지 못해 뺐어요.", "items": [
+   {"side": "해외", "type": "디렉터 변경", "h": "블루마린(Blumarine), 크리에이티브 디렉터 데이비드 코마(David Koma)와 결별", "s": "2024년 여름 선임돼 2025년 2월 밀라노에서 데뷔한 데이비드 코마가 양측 합의로 하차. 본인 브랜드에 집중할 예정이며 후임은 미발표.", "src": "FashionUnited 11.28", "links": [["원문", "https://fashionunited.com/news/people/blumarine-and-david-koma-end-collaboration/2026112875993"]], "week": false},
+   {"side": "국내", "type": "리스트·가이드 발표", "h": "2026 한국디자이너패션어워즈, 올해의 디자이너에 포스트 아카이브 팩션(PAF) 임동준", "s": "한국패션디자이너연합회가 11.26 서울 크레스트72에서 시상식 개최. 우수상 박준민(덕다이브)·박소영(줄라이칼럼), 패션스타상 임시완, 공로상 고(故) 정소미·이신우 수상.", "src": "패션비즈 11.27", "links": [["원문", "https://fashionbiz.co.kr/article/231425"]], "week": false},
+   {"side": "해외", "type": "컬래버", "h": "언더커버(UNDERCOVER)×나이키(Nike), 갸쿠소(GYAKUSOU) 캡슐 복귀", "s": "알파플라이 4 SP(275달러)·보메로 플러스 SP(185달러)와 러닝 의류로 구성. 12.3 언더커버 매장·도버 스트리트 마켓 런던·상하이 선출시, 12.11 나이키닷컴·SNKRS 글로벌 출시 예정.", "src": "Hypebeast 11.28", "links": [["원문", "https://hypebeast.com/2026/11/nike-undercover-gyakusou-collab-release-info"]], "week": false},
+   {"side": "해외", "type": "앰배서더·캠페인", "h": "부쉐론(Boucheron) 홀리데이 캠페인 '윈터 인 파리(Winter in Paris)', 한소희 출연", "s": "한소희·데이지 에드거존스·딜란 치첵 데니즈가 콰트르·세르펜 보헴·플륌 드 파옹 컬렉션을 소개하는 캠페인 공개.", "src": "Mille World 11.27", "links": [["원문", "https://www.milleworld.com/the-week-in-chic-all-the-fashion-news-you-might-have-missed-nov-21-nov-27/"]], "week": true},
+   {"side": "국내", "type": "인수·매각", "h": "마뗑킴 운영사, 12월 1일 모회사 하고하우스 흡수합병", "s": "합병 뒤 사명은 '하고하우스' 유지 예정. 태국 센트럴그룹과 600억 원 규모 유통 계약, 중국 독점 유통 계약도 체결.", "src": "한국경제 11.25", "links": [["원문", "https://www.hankyung.com/article/202611259943i"]], "week": true}
+  ]},
+  {"en": "Beauty", "ko": "뷰티", "note": "어제 원문을 열지 못해 뺐던 퓌그의 인수 소식을 오늘 여러 매체로 확인해 실었어요.", "items": [
+   {"side": "해외", "type": "인수·매각", "h": "퓌그(Puig), 파르팡 드 말리(Parfums de Marly)·이니시오(Initio) 모회사 아르테상스(Artessence) 지분 75% 약 12억 유로에 인수", "s": "11.27 스페인 증권당국(CNMV)에 공시, 기업가치는 100% 기준 약 17억3천만 유로. 나머지 25%는 창업자 쥘리앵 스프레셰(Julien Sprecher)가 보유하며 콜·풋옵션과 실적 연동 언아웃 조건 포함.", "src": "Ara 11.27 · Premium Beauty News 11.28 · BW Confidential 11.27", "links": [["원문", "https://en.ara.cat/economy/puig-agrees-to-buy-75-of-parfums-marly-and-initio-for-about-1-2-billion-euros_1_5925587.html"], ["해외 보도", "https://www.premiumbeautynews.com/en/puig-to-acquire-75-of-parfums-de,28607"], ["해외 보도", "https://www.bwconfidential.com/?p=242962"]], "week": false},
+   {"side": "국내", "type": "런칭", "h": "인터퍼퓸(Interparfums) 첫 자체 향수 브랜드 솔페리노 파리(Solférino Paris) 국내 론칭", "s": "11.27 국내 공식 론칭, 27~29일 연희동 연희정음에서 배우가 참여하는 몰입형 '시어터 투어' 팝업 운영. 파리 명소에서 영감을 받은 젠더리스 오 드 퍼퓸 10종과 베르나르도 세라믹 캔들 2종 구성.", "src": "테넌트뉴스 11.27 · 파이낸스투데이 11.27", "links": [["원문", "https://tnnews.co.kr/archives/300326"], ["국내 보도", "https://www.fntoday.co.kr/news/articleView.html?idxno=400960"]], "week": false},
+   {"side": "국내", "type": "인수·매각", "h": "맥쿼리자산운용, K뷰티 ODM 화성코스메틱·나우코스 지분 100% 인수 완료", "s": "11.27 거래 종결 발표, 인수가는 비공개. 두 회사 올해 합산 매출 2,500억 원 이상 예상, 고객사 약 390곳·해외 매출 비중 약 60%.", "src": "파이낸셜뉴스 11.27 · 글로벌이코노믹 11.28", "links": [["원문", "https://www.fnnews.com/news/202611271417103309"], ["국내 보도", "https://www.g-enews.com/article/Global-Biz/2026/11/202611281248195267fbbec65dfb_1"]], "week": false},
+   {"side": "해외", "type": "폐업", "h": "딕슨 콘셉츠(Dickson Concepts), 홍콩 퍼시픽 플레이스 하비 니콜스(Harvey Nichols) 폐점", "s": "퍼시픽 플레이스 매장 임대를 연장하지 않기로 결정. 폐점일과 사유는 미공개.", "src": "BW Confidential 11.27", "links": [["원문", "https://www.bwconfidential.com/?p=242929"]], "week": false},
+   {"side": "해외", "type": "확장", "h": "쉬제 파르팡(Sujet Parfums), 파리 보주 광장(Place des Vosges)에 첫 매장", "s": "파리 마레 지구 보주 광장에 첫 단독 매장 개장 예정. 개장일은 미확인.", "src": "BW Confidential 11.25", "links": [["원문", "https://www.bwconfidential.com/?p=242870"]], "week": true}
+  ]},
+  {"en": "Entertainment", "ko": "엔터", "note": "주말이라 새 앰배서더 발표가 적어 3개만 실었어요. 자오루쓰의 발렌티노 앰배서더는 11.9 발표로 확인돼 범위 밖이고, 정국의 샤넬 뷰티 앰배서더는 2025년 12월 발표였어요.", "items": [
+   {"side": "국내", "type": "팝업", "h": "하이브(HYBE)×드림어스컴퍼니, '2027 시즌그리팅' 팝업 세계 13개 도시 순회", "s": "12.3~2027년 1월 서울·베이징·상하이·타이베이·홍콩·오사카·멕시코시티·댈러스·파리 등 13개 도시 개최, 북미·중남미·유럽은 첫 진출. 서울은 12.3~13 더현대 서울 B1.", "src": "뉴스엔 11.28 · 스포츠경향 11.28", "links": [["원문", "https://www.newsen.com/news_view.php?uid=202611281550332410"], ["국내 보도", "https://sports.khan.co.kr/en/article/202611281200007/"]], "week": false},
+   {"side": "해외", "type": "컬래버", "h": "엔하이픈(ENHYPEN)×알파인스타즈 RSRV(Alpinestars RSRV), MAMA 무대 '듄: 파트 3' 커스텀 룩", "s": "알파인스타즈 프리미엄 라인 RSRV가 교세라 돔 오사카 MAMA 무대용 전용 룩 제작. 폴 아트레이데스에서 영감을 받은 디스트레스드 레더·메시 아머 디테일.", "src": "PAP Magazine 11.23", "links": [["원문", "https://www.pap-magazine.com/en/article/enhypen-alpinestars-rsrv-2026-mama-awards-stage-outfits"]], "week": true},
+   {"side": "국내", "type": "앰배서더·캠페인", "h": "위프코리아(Whiff Korea), 첫 공식 앰배서더에 유재석", "s": "'핑계고'·'유 퀴즈 온 더 블럭'에서 제품을 언급한 유재석을 고체 탈취제 브랜드 첫 공식 앰배서더로 선정. 온·오프라인 캠페인 진행 예정.", "src": "스타데일리뉴스 11.28", "links": [["원문", "https://www.stardailynews.co.kr/news/articleView.html?idxno=603360"]], "week": false}
+  ]},
+  {"en": "Art", "ko": "아트", "note": "ArtReview 파워 100은 12.3, 터너상은 12.10 발표 예정이라 오늘은 없어요.", "items": [
+   {"side": "해외", "type": "전시 개막", "h": "뒤셀도르프 쿤스트팔라스트(Kunstpalast), 상설 전시실을 헬스장으로 「GYM. Fit with Art」", "s": "소장품 800여 점이 걸린 상설 전시실에 운동기구 70여 대·피트니스 스테이션 20여 곳 설치, 2027.2.21까지 운영. 1926년 건강 박람회 게졸라이 100주년 기획으로 테크노짐 등 후원.", "src": "CNN 11.27 · USA Art News 11.27", "links": [["원문", "https://www.yahoo.com/lifestyle/articles/museum-wants-sweaty-while-enjoying-110840846.html"], ["해외 보도", "https://usaartnews.com/news/kunstpalast-turns-galleries-into-gym-with-800-artworks/"]], "week": false},
+   {"side": "해외", "type": "전시 개막", "h": "아테네 '옛 아크로폴리스 박물관(Old Acropolis Museum)', 약 20년 만에 재개관", "s": "1874년 설립된 그리스 첫 근대 박물관으로 2007년 폐관 뒤 11.23 재개관. 첫 전시 「Athens City Idea」에서 유물 800여 점과 마이클 라코비츠 설치작품 공개.", "src": "dpa(Malay Mail) 11.25 · The Art Newspaper 11.27", "links": [["원문", "https://www.theartnewspaper.com/2026/11/27/after-nearly-two-decades-the-old-acropolis-museum-in-athens-re-opens"], ["해외 보도", "https://www.malaymail.com/news/life/2026/11/25/old-acropolis-museum-re-opens-after-nearly-20-years/244595"]], "week": true},
+   {"side": "국내", "type": "전시 개막", "h": "서울시립미술관(SeMA), 이슬기 개인전 「요모조모 이슬기」 개막", "s": "프랑스에서 활동하는 이슬기의 국내 국공립미술관 첫 개인전, 11.26~2027.2.28 서소문본관. 신작 9점 포함 약 70점과 157m 벽 드로잉, 통영 누비 장인과 협업한 「이불 프로젝트: U」 공개.", "src": "뉴시스 11.25 · 서울시립미술관", "links": [["원문", "https://m.kartprice.net/view/?id=NISX20261125_0003882648"], ["공식", "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1596752"]], "week": true},
+   {"side": "국내", "type": "확장", "h": "아라리오갤러리(Arario Gallery), 아트바젤 마이애미 비치 첫 참가", "s": "12.4~6 열리는 페어(272개 갤러리 참가)에 나와 고헤이·이진주·백정기 등 작가 7인으로 데뷔. 12.3 제2회 아트바젤 어워즈 시상식 예정.", "src": "Art Basel 공식 · Forbes 11.26", "links": [["원문", "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1"], ["해외 보도", "https://www.forbes.com/sites/lilianraji/2026/11/26/miami-art-week-2026-where-the-old-guard-meets-its-new-provocateurs/"]], "week": true},
+   {"side": "국내", "type": "전시 개막", "h": "국립중앙박물관, 테마전 「아는 사람만 아는 문인화가, 이인상」", "s": "18세기 문인화가 이인상의 보물 '원령첩' 포함 21건 22점 공개. 「설송도」(11.27~12.28)부터 시기별로 대표작 교체 전시.", "src": "서울신문 11.27", "links": [["원문", "https://seoul.co.kr/news/life/2026/11/27/20261127500060"]], "week": false}
+  ]},
+  {"en": "Gastronomy", "ko": "미식", "note": "미쉐린 가이드 스페인 2027은 조기 총선(11.29)으로 12.1로 미뤄졌어요. 국내 파인다이닝 신규 소식이 적어 1주일 소식으로 채웠어요.", "items": [
+   {"side": "해외", "type": "리스트·가이드 발표", "h": "미쉐린 가이드 스페인 2027(Guía Michelin España y Andorra), 12.1 우에스카 발표 앞두고 3스타 후보 거론", "s": "조기 총선으로 갈라가 11.24에서 12.1로 연기, 장소는 우에스카 아우디토리오 카를로스 사우라. 엔이그마(Enigma)·무가리츠(Mugaritz)가 3스타 후보로 거론(예상 기사).", "src": "Qué! 11.28 · Luxury.it 11.18", "links": [["원문", "https://www.que.es/2026/11/28/michelin-2027-nuevos-restaurantes/"], ["해외 보도", "https://luxury.it/michelin-guide-spain-2027-huesca-gala-1-december-what-to-know/"]], "week": false},
+   {"side": "해외", "type": "런칭", "h": "패디 마허(Paddy Maher), 런던 브릭스턴에 첫 단독 레스토랑 '아노이스(Anois)'", "s": "브릭스턴 빌리지 옛 보틀 앤 라이 자리에 아일랜드 해산물과 아시아풍 풍미를 결합한 레스토랑 1월 중순 오픈 예정. 로빈 길이 후방 지원, 'Anois'는 아일랜드어로 '지금'.", "src": "The Caterer 11.27", "links": [["원문", "https://thecaterer.com/news/chef-paddy-maher-to-open-first-solo-london-restaurant"]], "week": false},
+   {"side": "해외", "type": "런칭", "h": "미쉐린 스타 셰프 카를로스 가이탄(Carlos Gaytán), 보스턴 허브 홀에 '타코스 메호르(Tacos Mejor)'", "s": "TD 가든 인근 푸드홀 허브 홀에 패스트캐주얼 타코 스탠드 11월 오픈.", "src": "Boston.com 11.27", "links": [["원문", "https://www.boston.com/food/restaurants/2026/11/27/best-restaurant-openings-november-27-2026/"]], "week": false},
+   {"side": "국내", "type": "컬래버", "h": "솔밤 엄태준 셰프, '갤럭시 스타즈 오브 가스트로노미 2026' 한국 대표 참가", "s": "11.20~21 마카오에서 셰프 12명·바텐더 3명 참여, 셰프들의 미쉐린 별 합계 24개. 움베르토 봄바나·줄리앙 로이에 등과 오행 모티프 요리 12종 선보임.", "src": "국제뉴스 11.25", "links": [["원문", "https://www.gukjenews.com/news/articleView.html?idxno=3763170"]], "week": true},
+   {"side": "국내", "type": "팝업", "h": "제주신라호텔 '더 파크뷰', 리자원 딤섬 셰프 초청 프로모션", "s": "서울신라호텔 소속 딤섬 셰프 리자원이 11.27~29 저녁 블랙 트러플 샤오롱바오 등 딤섬 8종 선보임.", "src": "한국면세뉴스 11.19", "links": [["원문", "https://www.kdfnews.com/news/articleView.html?idxno=191121"]], "week": true}
+  ]}
+ ],
+ "memo": [
+  "오늘은 원문으로 확인한 23개를 실었어요. 지난 1주일 소식으로 채운 항목엔 ◆ 표시를 했어요. 주말이라 해외 신규 발표가 적었어요.",
+  "기다리는 소식: 패션 어워즈(11.30 런던, 요지 야마모토 공로상), 미쉐린 스페인(12.1 우에스카), 샤넬 공방 로마(12.2), Art Basel Awards(12.3), ArtReview 파워 100(12.3), 아트바젤 마이애미 비치(12.4~6), 소더비 아부다비 'The Shapes of Cartier'(12.9), 터너상(12.10), 젠틀몬스터 출시(12.10), 디올 주총(12월 말).",
+  "미확인이라 뺀 소식: 생 로랑 후임, 줄리앙 도세나 라반 퇴임 날짜, 퓌그 거래 종결 시점."
+ ]
+}
