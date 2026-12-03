@@ -1,0 +1,87 @@
+{
+ "iso": "2026-12-04",
+ "weekday": "금",
+ "no": "No.25",
+ "read": {
+  "h": "아트바젤 마이애미는 왜 갤러리를 줄였나",
+  "lede": "아트바젤 마이애미비치가 12월 2일(현지) VIP 프리뷰로 문을 열었어요. 갤러리 수와 면적을 10% 남짓 덜어낸 올해, 첫날 가고시안은 바스키아의 1981~82년작을 2000만 달러 넘게 팔았습니다.",
+  "bx": [
+   "홀에 들어서면 먼저 여백이 보여요. 대형 갤러리 부스가 중앙에 모여 있지 않고 전시장 곳곳에 흩어졌어요. 걷는 길마다 처음 참가한 갤러리 30여 곳의 낯선 이름이 끼어듭니다.",
+   "분위기는 들뜨기보다 차분했다고 해요. 컬렉터들은 오래 보고 빠르게 결정했고, 303 갤러리의 리사 스펠먼은 '10년 전 마이애미 같다'고 말했어요. 한국 갤러리 다섯 곳도 단색화부터 젊은 작가까지 함께 걸었습니다."
+  ],
+  "ba": [
+   "아트바젤의 미학은 '선별'이에요. 바젤에서 시작해 여러 도시로 이어진 이 페어는 참가 자체를 하나의 자격으로 만들어 왔죠. 아트바젤이라는 이름은 늘 '여기 걸린 것은 걸러진 것'이라는 약속이었어요.",
+   "올해 마이애미는 그 약속을 크기 대신 밀도로 다시 썼어요. 브리짓 핀 디렉터는 양보다 작품에 집중하겠다며 홀을 새로 짰고, 이곳을 아메리카 대륙의 페어라 불렀습니다. 덜어낸 자리에서 팔린 2000만 달러의 바스키아가 그 선택을 증명해요."
+  ],
+  "quote": "페어의 격은 크기가 아니라, 동선이다.",
+  "foryou": [
+   "확장은 브랜드가 가장 쉽게 고르는 성장의 언어예요. 하지만 많이 보여 줄수록 무엇이 중요한지는 흐려지기 쉽죠. 줄이는 결정은 결국 무엇을 남길지 고르는 일이에요.",
+   "개인이라면 포트폴리오에서 작업 세 개를 덜어내 보세요. 회사라면 매장이나 웹사이트의 동선을 다시 그려, 고객이 처음 마주칠 것을 정해 보세요. 당신은 오늘 무엇을 덜어내 격을 지키겠어요?"
+  ],
+  "card": "→ 오늘의 미학은 THE READ 카드뉴스로 이어집니다 · @mihak.branding"
+ },
+ "picks": [
+  {"cat": "ART", "type": "전시 개막", "h": "아트바젤 마이애미비치 VIP 첫날, 가고시안 바스키아 2000만 달러 이상 판매", "why": "ARTnews 등 해외 미술 매체와 국내 매체가 개막 전부터 이어 다룬 이번 주 최대 아트 이벤트. 갤러리를 줄인 첫해의 첫 성적표"},
+  {"cat": "GASTRONOMY", "type": "리스트·가이드 발표", "h": "미쉐린 가이드 튀르키예 2027, 첫 전국판 286곳", "why": "아나돌루 통신이 송고한 첫 전국 단위 셀렉션. 테루아르 우를라 2스타 승급과 가지안테프 첫 스타"},
+  {"cat": "BEAUTY", "type": "리브랜딩", "h": "화해, 13년 만의 리브랜딩", "why": "국내 매체 다수가 다룬 뷰티 플랫폼의 새 BI와 앱 개편. 리뷰 데이터를 글로벌 진출의 무기로 내건 선언"},
+  {"cat": "FASHION", "type": "인수·매각", "h": "스튜디오 니콜슨, 샤넬 오너가 1686 파트너스에 첫 외부 지분", "why": "창업 16년 만의 첫 외부 투자. 샤넬 지배 가문의 자금이 뉴욕·파리 플래그십으로 이어지는 구조"},
+  {"cat": "ENTERTAINMENT", "type": "앰배서더·캠페인", "h": "트와이스 지효, 페라가모 홀리데이 캠페인 화보", "why": "동생 배우 이하음과 함께한 페라가모×얼루어 코리아 홀리데이 화보. 가족 서사를 입힌 하우스 캠페인"}
+ ],
+ "cats": [
+  {
+   "en": "Fashion", "ko": "패션",
+   "items": [
+    {"side": "해외", "type": "인수·매각", "h": "스튜디오 니콜슨(Studio Nicholson), 샤넬 오너가 데이비드 베르트하이머(David Wertheimer)의 1686 파트너스(1686 Partners)에 첫 외부 지분 매각", "s": "2010년 창업 후 첫 외부 투자 유치, 1686 파트너스가 소수 지분 인수(지분율·금액 비공개). 투자금은 2027년 상반기 뉴욕·파리 플래그십 개점과 영국·아시아 매장 리뉴얼 등에 투입 예정.", "src": "Hypebeast 12.03(WWD 최초 보도 인용)", "links": [["원문", "https://hypebeast.com/2026/12/studio-nicholson-first-outside-investment-minority-stake-to-1686-partners"]], "week": false},
+    {"side": "해외", "type": "컬래버", "h": "MCM×루아르(LUAR), 아카이브 재해석 가방 컬렉션 '아니마(Anima)'", "s": "MCM 아카이브 가방 6종을 재해석한 가방 5종 공개, 가격 1680~2250달러. 루아르 2027 봄·여름 런웨이에서 먼저 선보인 뒤 MCM 웹사이트에서 판매.", "src": "Fashion Week Daily 12.02", "links": [["원문", "https://fashionweekdaily.com/fashion-beauty-collaborations-december-2026-collabs/"]], "week": false},
+    {"side": "해외", "type": "컬래버", "h": "세실리에 반센(Cecilie Bahnsen)×알파 인더스트리(Alpha Industries), 장미 장식 MA-1 봄버 캡슐", "s": "MA-1 봄버 2종과 가방 2종으로 구성된 캡슐 공개, 가격 295~1150유로. 12.07 양사 웹사이트·코펜하겐 부티크, 12.14 공식 판매처 출시 예정.", "src": "Hypebeast 12.03", "links": [["원문", "https://hypebeast.com/2026/12/alpha-industries-cecilie-bahnsen-collaboration-capsule-release-info"]], "week": false},
+    {"side": "해외", "type": "디렉터 변경", "h": "에르베 레제(Hervé Léger), 미셸 옥스(Michelle Ochs) 크리에이티브 디렉터 3년 반 만에 퇴임", "s": "브랜드가 약 3년 반 재임한 미셸 옥스의 퇴임 발표. 퇴임 이유와 후임은 미공개.", "src": "FashionUnited 12.01", "links": [["원문", "https://fashionunited.com/news/people/michelle-ochs-exits-herve-leger-after-three-and-a-half-years-as-creative-director/2026120176044"]], "week": true},
+    {"side": "해외", "type": "부고", "h": "미국 디자이너 캐롤라인 롬(Carolyne Roehm) 별세, 향년 75세", "s": "오스카 드 라 렌타(Oscar de la Renta) 밑에서 약 10년 일한 뒤 1985년 자기 이름의 브랜드를 내고 CFDA 회장을 지낸 디자이너, 11.29 자택에서 별세. 공식 인스타그램 성명으로 발표.", "src": "FashionUnited 12.02 · Geo News 12.01", "links": [["원문", "https://fashionunited.com/news/people/american-fashion-designer-and-author-carolyne-roehm-dies-aged-75/2026120276092"], ["해외 보도", "https://www.geo.tv/latest/693294-fashion-designer-and-socialite-carolyne-roehm-dies-at-75"]], "week": true}
+   ],
+   "note": "원문으로 확인한 해외 5개를 실었어요. 국내 하이엔드 패션의 새 소식은 원문으로 확인하지 못했어요."
+  },
+  {
+   "en": "Beauty", "ko": "뷰티",
+   "items": [
+    {"side": "국내", "type": "리브랜딩", "h": "화해(Hwahae), 13년 만의 리브랜딩…'글로벌 뷰티레이징 컴퍼니' 선언", "s": "화해글로벌이 12.03 새 BI와 브랜드 컬러 '엠파워링 핑크(Empowering Pink)' 공개, 앱 홈을 '내 피부 맞춤' 필터 기반 리뷰 피드로 개편. 누적 회원 1,200만 명·검증 리뷰 1,000만 건 기반 북미·유럽 진출 지원 계획, 성수 팝업 12.06까지.", "src": "아시아경제 12.03 · 지디넷코리아 12.03 · 데일리안 12.03 · 서울경제 12.04", "links": [["원문", "https://view.asiae.co.kr/article/2026120313492219282"], ["국내 보도", "https://zdnet.co.kr/view/?no=20261203111814"]], "week": false},
+    {"side": "해외", "type": "팝업", "h": "디올 뷰티(Dior Beauty), 셀프리지(Selfridges) 코너숍 첫 테이크오버…진저브레드 하우스 콘셉트", "s": "런던 셀프리지 옥스퍼드 스트리트점 코너숍에서 'The Sweet Atelier of Dreams' 팝업 12.01~1.03 운영. 프랜시스 커정(Francis Kurkdjian)이 조향한 '디올 델리스' 캔들, 피터 필립스(Peter Philips)의 한정 메이크업 공개.", "src": "TheIndustry.beauty 12.02", "links": [["원문", "https://theindustry.beauty/dior-beauty-selfridges-gingerbread-popup/"]], "week": false},
+    {"side": "해외", "type": "팝업", "h": "지수(Gisou)×세포라(Sephora), 뉴욕 소호 몰입형 팝업 '더 글로스 숍(The Gloss Shop)'", "s": "헤어케어 브랜드 지수가 세포라와 뉴욕 소호 그랜드 스트리트에서 12.03~12.06 팝업 운영. 홀리데이 번들·한정 굿즈 판매.", "src": "Cosmetics Business 12.03", "links": [["원문", "https://cosmeticsbusiness.com/gisou-and-sephora-open-the-gloss-shop"]], "week": false},
+    {"side": "국내", "type": "팝업", "h": "프라다 뷰티(Prada Beauty), 롯데백화점 본점 '홀리데이 포스트 오피스' 팝업", "s": "롯데백화점 본점 지하 1층에 우체국 콘셉트 팝업 12.31까지 운영. 엽서 작성 테이블, 봉투형 패키지 자판기, 팝업 단독 한정 향수 기프트 세트.", "src": "PAP 12.03", "links": [["원문", "https://www.pap-magazine.com/article/prada-beauty-holiday-post-office"]], "week": false},
+    {"side": "국내", "type": "리브랜딩", "h": "동국제약, 사명 'DK 센텔리안(DK Centellian)'으로 변경", "s": "12.01 선포식에서 새 사명과 그린 컬러 CI, 슬로건 'Science based health & beauty' 공개. 비전으로 '대한민국 No.1 글로벌 토털 헬스케어 컴퍼니' 제시.", "src": "CMN 12.02", "links": [["원문", "https://www.cmn.co.kr/sub/news/news_view.asp?news_idx=51753"]], "week": true}
+   ]
+  },
+  {
+   "en": "Entertainment", "ko": "엔터",
+   "items": [
+    {"side": "국내", "type": "앰배서더·캠페인", "h": "트와이스 지효, 페라가모(Ferragamo) 홀리데이 캠페인 'The Joy of Loving' 화보…동생 배우 이하음 동반", "s": "페라가모와 얼루어 코리아가 함께 만든 2026 홀리데이 디지털 화보 12.03 공개. 얼루어 디지털 채널에 순차 공개.", "src": "AP신문 12.03", "links": [["원문", "https://www.apnews.kr/news/articleView.html?idxno=3053790"]], "week": false},
+    {"side": "국내", "type": "앰배서더·캠페인", "h": "미도(Mido), 앰배서더 이종석과 홀리데이 화보", "s": "스위스 시계 브랜드 미도가 이종석과 함께한 홀리데이 화보 12.03 공개. 옐로 골드 케이스에 딥 블루 다이얼의 '멀티포트 8 원-크라운(Multiport 8 One-Crown)' 착용.", "src": "머니투데이 12.03", "links": [["원문", "https://supple.kr/news/cmx6n39uguhmjqv7idb1zajeh"]], "week": false},
+    {"side": "해외", "type": "확장", "h": "저스틴 비버(Justin Bieber)의 스카이락(SKYLRK), 오디오 라인으로 타깃(Target) 입점", "s": "DOMO 스피커·유선 이어폰·자석 보조배터리 등 오디오 라인 12.06 타깃 일부 매장과 온라인 출시 발표. 스피커 99.99~199.99달러.", "src": "Hypebeast 12.02", "links": [["원문", "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info"]], "week": false}
+   ],
+   "note": "원문으로 확인한 3개만 실었어요. 샤넬 로마 쇼의 셀럽 소식은 어제 실었고, AAA 2026(12.06) 레드카펫은 이후에 다뤄요."
+  },
+  {
+   "en": "Art", "ko": "아트",
+   "items": [
+    {"side": "해외", "type": "전시 개막", "h": "아트바젤 마이애미비치(Art Basel Miami Beach) VIP 첫날, 가고시안(Gagosian) 바스키아(Basquiat) 2000만 달러 이상 판매", "s": "12.02(현지) VIP 프리뷰에서 가고시안이 장미셸 바스키아의 1981~82년작 'Untitled'를 2000만 달러 이상에 판매. 하우저앤워스(Hauser & Wirth) 호안 미로 600만 달러, 데이비드 즈워너(David Zwirner) 세실리 브라운 580만 달러, 타데우스 로팍(Thaddaeus Ropac)은 토니 크랙 대형 조각을 한국 미술관에 판매.", "src": "ARTnews 12.02 · 뉴스핌 11.30", "links": [["원문", "https://www.artnews.com/art-news/market/art-basel-miami-beach-sales-report-basquiat-1234808848/"], ["해외 보도", "https://menafn.com/1112058174/Gagosian-Sells-Basquiat-For-Over-20-Million-Dollars-At-Art-Basel-Miami-Beach"], ["국내 보도", "https://www.newspim.com/news/view/20261130000022"]], "week": false},
+    {"side": "해외", "type": "리스트·가이드 발표", "h": "아트리뷰 '파워 100(Power 100)' 2026, 이브라힘 마하마(Ibrahim Mahama) 2년 연속 1위…김아영 34위", "s": "12.03 발표된 제25회 파워 100에서 가나 작가 이브라힘 마하마 2년 연속 1위, 아서 자파(Arthur Jafa) 2위, 베아트릭스 루프(Beatrix Ruf) 3위. 한국 작가 김아영 34위.", "src": "ArtReview 12.03 · Artsy 12.03 · FAD Magazine 12.03", "links": [["원문", "https://artreview.com/artist-ibrahim-mahama-retains-top-position-of-the-25th-artreview-power-100/"], ["해외 보도", "https://www.artsy.net/article/artsy-editorial-2026-artreview-power-100-unpacked-ibrahim-mahama-tops-list-second-year-runnig"]], "week": false},
+    {"side": "해외", "type": "디렉터 변경", "h": "스미스소니언 국립아프리카계미국인역사문화박물관(NMAAHC), 섀니타 브래킷(Shanita Brackett) 관장 선임", "s": "스미스소니언이 12.03 2025년부터 관장 대행을 맡아 온 섀니타 브래킷을 관장으로 선임. 2025년 트럼프 대통령 행정명령으로 박물관이 백악관의 집중 감시를 받는 가운데 나온 인사.", "src": "AP 12.03 · NPR 12.03", "links": [["원문", "https://abcnews.com/US/wireStory/shanita-brackett-named-director-smithsonians-african-american-museum-138633768"], ["해외 보도", "https://www.opb.org/article/2026/12/03/shanita-brackett-is-new-african-american-museum-director/"]], "week": false},
+    {"side": "국내", "type": "전시 개막", "h": "서서울미술관, 셰자드 다우드(Shezad Dawood) 개인전 '미래의 기억' 개막", "s": "서울시립 서서울미술관이 12.03 영국 작가 셰자드 다우드의 국내 첫 미술관 개인전 개막. 10부작 영상 '리바이어던 사이클(Leviathan Cycle)' 완결편 국내 첫 공개 등 40여 점, 2027.02.28까지 무료.", "src": "파이낸셜뉴스 12.03", "links": [["원문", "https://www.fnnews.com/news/202612030445237708"]], "week": false},
+    {"side": "국내", "type": "확장", "h": "예술의전당 한가람미술관, 리노베이션 마치고 2027년 1월 재개관…우피치(Uffizi) 보티첼리전으로 개막", "s": "2025년 10월 시작한 전면 리노베이션 후 2027년 1월 재개관, 개관 전시 라인업 12.02 발표. 우피치 소장품 약 50점(보티첼리 10점 포함)의 '보티첼리: 르네상스의 서막을 열다'(1.22)와 보이만스 판뵈닝언 소장품전(1.28) 개최.", "src": "세계일보 12.02", "links": [["원문", "https://www.segye.com/newsView/20261202515745"]], "week": true}
+   ]
+  },
+  {
+   "en": "Gastronomy", "ko": "미식",
+   "items": [
+    {"side": "해외", "type": "리스트·가이드 발표", "h": "미쉐린 가이드 튀르키예(MICHELIN Guide Türkiye) 2027, 첫 전국판 286곳…테루아르 우를라(Teruar Urla) 2스타 승급", "s": "12.03 이스탄불에서 첫 전국 단위 셀렉션 발표, 286곳(2스타 3·1스타 16·빕 구르망 75·추천 192) 선정. 테루아르 우를라 2스타 승급, 피리크 바이 아즈오울루(Firik by Acıoğlu)가 가지안테프 첫 스타 획득.", "src": "CNN Türk(AA) 12.03 · Diken 12.04", "links": [["원문", "https://www.cnnturk.com/yerel-haberler/istanbul/michelin-rehberinin-turkiye-genelini-kapsayan-ilk-seckisi-aciklandi-3501518"], ["해외 보도", "https://www.diken.com.tr/michelin-rehberi-2027-seckisi-aciklandi/"]], "week": false},
+    {"side": "국내", "type": "컬래버", "h": "안성재·강민구·신창호·윤태균, 캐치테이블 연말 자선 디너 '8 HANDS, ONE HEART'", "s": "모수 안성재, 밍글스 강민구, 주옥 신창호, 네 윤태균 셰프가 12.07 레스토랑 네에서 하나의 코스를 함께 구성하는 자선 디너, 캐치테이블이 12.03 발표. 희귀질환·장애를 안고 태어난 아이와 가족 지원 취지.", "src": "호텔앤레스토랑 12.03 · 스포츠경향 12.04", "links": [["원문", "https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22625"], ["국내 보도", "https://sports.khan.co.kr/article/202612040250003/"]], "week": false},
+    {"side": "국내", "type": "확장", "h": "아키라백(Akira Back), 세인트 레지스 로마(The St. Regis Rome)에 '아키라백'…이탈리아 2호점", "s": "아키라백 셰프의 레스토랑이 로마 세인트 레지스에 문을 열었다는 12.03 발표, W 피렌체에 이은 이탈리아 2호점. 전 세계 약 30개 매장 운영 중, 약 10곳 추가 오픈 계획.", "src": "머니투데이 12.03", "links": [["원문", "https://supple.kr/news/cmx6xgapwfk5cqv7i62h9gkg6"]], "week": false},
+    {"side": "해외", "type": "폐업", "h": "노부 휴스턴(Nobu Houston), 12.20 영업 종료…자리에 딘타이펑(Din Tai Fung) 입점 예정", "s": "2018년 휴스턴 갤러리아에 문을 연 노부 휴스턴이 12.20 영업 종료 예정. 같은 자리에 딘타이펑 입점 허가 신청, 공사는 2월 시작 예정.", "src": "CultureMap Houston 12.03", "links": [["원문", "https://houston.culturemap.com/news/restaurants-bars/nobu-restaurant-galleria-closing-date/"]], "week": false},
+    {"side": "해외", "type": "리스트·가이드 발표", "h": "미쉐린 가이드 영국·아일랜드 11월 추가 선정, 런던 10곳…카보네(Carbone)·랑고스테리아(Langosteria)·베스퍼(Vesper)", "s": "미쉐린 가이드 영국·아일랜드의 11월 월간 업데이트로 런던 레스토랑 10곳 추천 목록 추가. 메이페어 카보네, 잭슨 박서의 베스퍼 등 포함.", "src": "Time Out London 12.01", "links": [["원문", "https://www.timeout.com/london/news/10-restaurants-michelin-guide-november-2026-120126"]], "week": true}
+   ]
+  }
+ ],
+ "memo": [
+  "기다리는 소식: Art Basel Awards 수상 결과(12.03 현지 시상), 아트바젤 마이애미비치 폐막 판매·데 쿠닝 출품작 판매 여부(12.06), AAA 2026 가오슝(12.06), 캐치테이블 자선 디너(12.07), 소더비 다이애나비 '리벤지 드레스'·소더비 아부다비(12.09), 터너상·젠틀몬스터 AI 안경 출시(12.10), 구겐하임 아부다비 개관(12.11), 노부 휴스턴 폐점(12.20), 디올 주총(12월 말), 생 로랑 후임, 아르마니 지분 매각.",
+  "범위 밖·미확인이라 뺀 소식: MCA 시카고 새라 스즈키 관장(보도 범위 좁음), 하이버 회생 종결·에이랜드 회생 신청(원문 미확인), 팬톤 2027 올해의 컬러(브랜드 소식 아님), 로레알 갈데르마(재무 소식), 광고모델 브랜드평판(보도자료 순위).",
+  "WWD·BoF·Artnet·Eater 일부 페이지가 열리지 않아 같은 소식을 다른 매체 원문으로 확인했어요. 오늘은 검색 한도에 걸려 국내 패션 소식을 더 찾지 못했어요."
+ ]
+}
