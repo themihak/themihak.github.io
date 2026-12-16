@@ -1,0 +1,66 @@
+{
+ "iso": "2026-12-11",
+ "weekday": "금",
+ "no": "No.32",
+ "read": {
+  "h": "구겐하임은 왜 사막에 원뿔을 세웠나",
+  "lede": "프랭크 게리가 설계한 구겐하임 아부다비가 12월 11일 일반에 문을 열었어요. 설계안이 처음 공개된 지 20년 만이고, 지난해 12월 세상을 떠난 게리의 마지막 대형 미술관입니다.",
+  "bx": [
+   "사디야트 섬에 다가가면 원뿔이 먼저 보여요. 최고 88m까지 솟은 원뿔 열 개가 지붕 위로 비스듬히 펼쳐져 있죠. 아홉 개는 스테인리스 메시로, 하나는 오닉스와 유리로 마감했어요.",
+   "안으로 들어서면 중앙 아트리움이 28개 갤러리와 원뿔을 하나로 잇습니다. 바스키아와 루이즈 부르주아 곁에 아랍과 남아시아 작가가 나란히 걸렸어요. 에미리트 작가 아프라 알 다헤리는 700kg 가까운 밧줄로 어머니의 숨은 노동을 기렸습니다."
+  ],
+  "ba": [
+   "구겐하임의 미학은 건물이 먼저 말한다는 것이에요. 뉴욕의 나선, 빌바오의 티타늄 곡면처럼 이 미술관은 늘 건축을 첫 작품으로 내걸었죠. 이름보다 실루엣이 먼저 기억되는 브랜드예요.",
+   "아부다비는 그 문법을 지키면서 시선을 바꿨어요. 원뿔은 걸프의 전통 바람탑에서 왔습니다. 발레리 힐링스 관장은 다른 구겐하임이 유럽과 미국을 향한다면, 이곳은 서아시아와 남아시아, 북아프리카를 향한다고 말했어요."
+  ],
+  "quote": "미술관의 첫 작품은, 건물이다.",
+  "foryou": [
+   "새 시장에 갈 때 브랜드는 흔히 로고부터 옮겨요. 구겐하임은 로고 대신 건물이 말하는 방식을 옮겼고, 그 안은 그 땅의 언어로 채웠어요. 지킬 것은 문법이고, 바꿀 것은 시선이죠.",
+   "개인이라면 어디서든 당신을 알아보게 하는 형식 하나를 정해 보세요. 회사라면 새 지역에 갈 때 그대로 둘 것과 현지의 언어로 바꿀 것을 나눠 적어 보세요. 당신의 브랜드에서 건물에 해당하는 것은 무엇인가요?"
+  ],
+  "card": "→ 오늘의 미학은 THE READ 카드뉴스로 이어집니다 · @mihak.branding"
+ },
+ "picks": [
+  {"cat": "ART", "type": "전시 개막", "h": "구겐하임 아부다비 일반 개관, 프랭크 게리의 마지막 대형 미술관", "why": "AFP 기사가 아랍·영미 매체로 퍼지며 사흘째 이어진 이번 주 최대 미술 뉴스. 구겐하임 네트워크 최대 규모"},
+  {"cat": "FASHION", "type": "확장", "h": "루이 비통, 홍콩 K11 뮤제아에 브랜드 최대 매장", "why": "170년 역사 전시·카페·초콜릿 숍을 한 건물에 넣은 체험형 플래그십. SCMP·WWD 등 해외 매체 동시 보도"},
+  {"cat": "ENTERTAINMENT", "type": "앰배서더·캠페인", "h": "수지, 프렌치 하이 주얼리 메종 프레드 앰배서더", "why": "WWD 단독으로 시작해 국내외로 퍼진 이번 주 최대 신규 발탁. 진·관효동에 이은 프레드의 아시아 얼굴"},
+  {"cat": "BEAUTY", "type": "확장", "h": "설화수, 이세탄 신주쿠에 일본 첫 정식 매장 추진", "why": "두 차례 팝업 뒤 일본 대표 백화점 상설 입점을 노리는 한방 럭셔리. 닛케이 아시아 인용 보도"},
+  {"cat": "ART", "type": "경매 결과", "h": "나폴레옹의 마렝고 검, 소더비 파리 315만 5천 유로에 낙찰", "why": "AP 통신이 송고하고 국내 매체가 예고부터 다룬 경매. 추정가에 못 미친 결과가 오히려 화제"}
+ ],
+ "cats": [
+  {"en": "Fashion", "ko": "패션", "items": [
+   {"side": "해외", "type": "확장", "h": "루이 비통(Louis Vuitton), 홍콩 K11 뮤제아(K11 MUSEA)에 브랜드 최대 매장", "s": "12.10 공개, 12.12 일반 오픈. 소매 공간 5만 제곱피트에 OMA 시게마츠 쇼헤이 설계의 11개 전시실 170년 역사 전시, 르 카페 루이 비통, 막심 프레데릭 초콜릿 숍, 홍콩 한정 캡슐 구성.", "src": "Dimsum Daily 12.10 · Luxury Tribune 12.10 · SCMP 12.09", "links": [["원문", "https://www.dimsumdaily.hk/louis-vuitton-opens-new-flagship-at-k11-musea-in-hong-kong-with-exhibition-and-cafe/"], ["해외 보도", "https://www.luxurytribune.com/en/louis-vuitton-unveils-its-largest-retail-destination-in-hong-kong"], ["해외 보도", "https://www.scmp.com/magazines/style/people/luxury-ceos/article/3377374/louis-vuittons-pietro-beccari-opening-brands-biggest-boutique-world-hong-kong"]]},
+   {"side": "해외", "type": "팝업", "h": "자크뮈스(Jacquemus), 상하이 역사 주택 '메종 둥량(Maison Dongliang)' 홀리데이 팝업", "s": "12.02~2027.01.05 겨울 홀리데이 컬렉션 팝업 운영, 12.09 오프닝에 배우 오드리 토투 참석. 중국 본토 단독 매장이 없는 브랜드의 시장 복귀 신호로 해석.", "src": "FashionUnited 12.09", "links": [["원문", "https://fashionunited.com/news/retail/jacquemus-signals-strategic-return-to-china-with-shanghai-pop-up/2026120976233"]], "week": true},
+   {"side": "국내", "type": "확장", "h": "크롬하츠(Chrome Hearts), 신세계 강남점 대리석 매장으로 리뉴얼", "s": "신세계인터내셔날 전개 크롬하츠의 강남점 매장 12.04 재오픈. 약 145.8㎡ 전체를 대리석으로 마감한 세계 두 번째·아시아 첫 매장으로, 이 매장 한정 아이웨어 렌즈 컬러 판매.", "src": "뉴스1 12.08 · W 코리아 12.08", "links": [["원문", "https://www.news1.kr/industry/distribution/6379334"]], "week": true},
+   {"side": "국내", "type": "확장", "h": "알라이아(Alaïa), 삼성물산 손 떠나 리치몬트 코리아 직진출", "s": "삼성물산 패션이 18년간 전개한 알라이아의 독점 유통 계약 11월 말 종료, 12.01부터 리치몬트 코리아 직영 체제 전환. 해외 브랜드 한국 직진출 흐름의 연장.", "src": "뉴데일리 12.10", "links": [["원문", "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050080.html"]]}
+  ], "note": "다이애나 '리벤지 드레스'의 낙찰자가 칠레 무세오 데 라 모다로 공개됐어요(어제 THE READ 후속, 메모 참고)."},
+  {"en": "Beauty", "ko": "뷰티", "items": [
+   {"side": "국내", "type": "확장", "h": "설화수, 이세탄 신주쿠에 일본 첫 정식 매장 추진", "s": "아모레퍼시픽이 이세탄 신주쿠점 설화수 상설 매장 협의 중, 이르면 2027년 봄 화장품 층 리뉴얼 시점 판매 개시 목표. 2026년 같은 백화점 팝업(9.05~10.13)과 @cosme 도쿄 팝업에 이은 행보.", "src": "파이낸셜포스트 12.01 · 브릿지경제 12.01 · 글로벌이코노믹 12.02(닛케이 아시아 인용)", "links": [["원문", "https://www.g-enews.com/article/Global-Biz/2026/12/2026120208060315850c8c1c064d_1"], ["국내 보도", "https://www.viva100.com/article/20261201500263"], ["국내 보도", "https://www.financialpost.co.kr/news/articleView.html?idxno=304164"]], "week": true},
+   {"side": "해외", "type": "컬래버", "h": "어거스티누스 바더(Augustinus Bader)×몽클레르 그르노블(Moncler Grenoble), 스키용 미네랄 선크림", "s": "12.01 미네랄 선스크린 SPF 50 15ml 출시, 몽클레르 퀼팅 패딩에서 따온 흰색 파우치 구성. 미국 160달러·영국 110파운드, 일부 몽클레르 매장과 브랜드 온라인몰 판매.", "src": "Wallpaper 12.01 · The Impression 12.01 · Who What Wear 12.04", "links": [["원문", "https://www.wallpaper.com/fashion-beauty/skincare/augustinus-bader-moncler-grenoble-spf-collaboration"], ["해외 보도", "https://www.theimpression.com/augustinus-bader-and-moncler-grenoble-launch-sunscreen-collaboration/"]], "week": true},
+   {"side": "해외", "type": "디렉터 변경", "h": "세포라(Sephora), 아르테미스 패트릭(Artemis Patrick) 아메리카 사장 겸 CEO로 승진", "s": "북미 CEO 아르테미스 패트릭의 관할을 중남미까지 확대, 2027년 1월부터 적용. 세포라 21년 경력, 2024년부터 북미 CEO.", "src": "Cosmetics Business 12.02 · Global Cosmetics News 12.05", "links": [["원문", "https://cosmeticsbusiness.com/sephora-promotes-artemis-patrick-to-president-and-ceo-americas"]], "week": true},
+   {"side": "해외", "type": "디렉터 변경", "h": "더글라스(Douglas), FY26 매출 46억 유로·새 CEO 장마르크 벨라이슈(Jean-Marc Bellaiche) 체제", "s": "유럽 최대 뷰티 리테일러의 FY2025/26 매출 46억 유로(0.6% 증가), 이커머스 비중 33.3%. 11.01 취임한 전 티파니·프랭탕 출신 CEO가 2027년 2분기 새 전략 발표 예정.", "src": "FashionNetwork 12.09", "links": [["원문", "https://us.fashionnetwork.com/news/Douglas-revenue-rose-0-6-to-4-6-billion-in-fy26-fuelled-by-e-commerce,1891959.html"]], "week": true}
+  ], "note": "최근 24시간 안 럭셔리 뷰티 새 소식은 원문 확인 기준 없음. 모두 1주일 보충."},
+  {"en": "Entertainment", "ko": "엔터", "items": [
+   {"side": "해외", "type": "앰배서더", "h": "수지, 프렌치 하이 주얼리 메종 프레드(FRED) 브랜드 앰배서더", "s": "프레드가 12.10 수지를 새 브랜드 앰배서더로 발표하고 착용 화보 공개. 기존 글로벌 앰배서더는 방탄소년단 진과 관효동(Guan Xiaotong).", "src": "WWD 12.10 · Soompi 12.10 · 아이즈매거진 12.10", "links": [["원문", "https://wwd.com/fashion-news/fashion-scoops/fred-jeweler-suzy-brand-ambassador-exclusive-1239489371/"], ["해외 보도", "https://www.soompi.com/article/1896165wpp/suzy-named-new-brand-ambassador-for-fred-jewelry"], ["국내 보도", "https://www.eyesmag.com/posts/165795/fred-suzy-new-ambassador"]]},
+   {"side": "국내", "type": "콘텐츠 IP", "h": "이창동 '가능한 사랑(Possible Love)' 골든글로브 4개 부문 후보, 전도연은 한국 배우 최초의 여우주연상 후보", "s": "12.07(현지) 발표된 제84회 골든글로브에서 작품상(드라마)·여우주연상·각본상·비영어영화상 후보. 한국 영화 최다 노미네이트이자 넷플릭스 작품, 시상식은 2027.01.10.", "src": "헤럴드경제 12.08 · OSEN 12.08 · 보그 코리아 12.08 · Korea JoongAng Daily 12.07", "links": [["원문", "https://biz.heraldcorp.com/article/10962226"], ["국내 보도", "https://osen.co.kr/article/G1112920555"], ["해외 보도", "https://www.koreajoongangdaily.com/entertainment/possible-love-lands-four-golden-globe-nominations-with-historic-best-actress-nod-for-jeon-doyeon/13011006"]], "week": true},
+   {"side": "국내", "type": "팝업", "h": "세븐틴 에스쿱스·민규 캐릭터 IP 브랜드 '쿠테만테(KUUTE MANTE)', 성수 첫 팝업", "s": "12.10~16 무신사 엠프티 성수에서 1주일 팝업 운영. 브랜드 컬렉션 라인업과 주요 아이템 공개.", "src": "패션비즈 12.09", "links": [["원문", "https://fashionbiz.co.kr/article/231727"]]}
+  ]},
+  {"en": "Art", "ko": "아트", "items": [
+   {"side": "해외", "type": "전시 개막", "h": "구겐하임 아부다비(Guggenheim Abu Dhabi) 일반 개관, 프랭크 게리(Frank Gehry)의 마지막 대형 미술관", "s": "12.08 공식 개관식에 이어 12.11 일반 개장. 최고 88m 원뿔 10개와 갤러리 28개를 갖춘 구겐하임 네트워크 최대 규모로, 80개국 약 500명 작가 소장품 공개.", "src": "AFP·Arab News 12.10 · Dezeen 12.10 · The National 12.08 · Gulf News 12.08", "links": [["원문", "https://www.arabnews.com/art-culture/abu-dhabi-welcomes-new-guggenheim-with-eye-on-middle-east-3016023"], ["해외 보도", "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/"], ["해외 보도", "https://www.thenationalnews.com/news/uae/2026/12/08/guggenheim-abu-dhabi-officially-opened-by-sheikh-khaled/"]]},
+   {"side": "해외", "type": "경매 결과", "h": "나폴레옹 마렝고 검(Marengo sabre), 소더비 파리 315만 5천 유로 낙찰", "s": "1800년 마렝고 전투에서 나폴레옹이 찬 검, 12.10 수수료 포함 315만 5천 유로(약 340만 달러) 낙찰. 2007년 거래가 약 480만 유로에 못 미친 결과이며 역사기념물 지정으로 프랑스 밖 반출 불가.", "src": "AP 12.10 · Euronews 12.10 · 서울경제 12.09", "links": [["원문", "https://www.cp24.com/news/world/2026/12/10/sword-napoleon-carried-into-battle-on-his-path-to-becoming-emperor-sells-for-us34-million/"], ["해외 보도", "https://www.euronews.com/2026/12/10/napoleons-sword-from-the-battle-of-marengo-goes-under-the-hammer-in-paris"], ["국내 보도", "https://m.sedaily.com/article/20124236"]]},
+   {"side": "해외", "type": "리스트·시상", "h": "터너상 2026에 사이먼 바클레이(Simeon Barclay)", "s": "12.10 미들즈브러 현대미술관(MIMA)에서 수상자 발표. 탈산업 북잉글랜드의 계급과 장소를 다룬 60분 구어 작품 'The Ruin'으로 상금 2만 5천 파운드.", "src": "The Art Newspaper 12.10 · Artnet 12.10 · Guardian 12.10", "links": [["원문", "https://www.theartnewspaper.com/2026/12/10/simeon-barclay-wins-turner-prize"], ["해외 보도", "https://news.artnet.com/art-world/turner-prize-2026-winner-simeon-barclay-2848144"]]},
+   {"side": "국내", "type": "전시 개막", "h": "서울시립 북서울미술관 국제교류전 '사운드는 언제나 살아있다'", "s": "폴란드 아담 미츠키에비치 인스티튜트와 공동 기획한 사운드 전시 12.10 개막. 1957년 폴란드 라디오 실험 스튜디오부터 동시대 설치까지 19명·팀 110여 점, 2027.03.21까지 무료.", "src": "Korea JoongAng Daily 12.10 · 선데이뉴스 12.10", "links": [["원문", "https://www.koreajoongangdaily.com/lifestyle/at-seouls-bukseoul-sema-sound-steps-out-of-the-margins-and-into-the-gallery-space/13012879"], ["국내 보도", "https://www.newssunday.co.kr/news/view.php?no=257281"]]},
+   {"side": "국내", "type": "디렉터 변경", "h": "아르코미술관장에 김지연 전 광주비엔날레 전시부장", "s": "한국문화예술위원회가 12.08 아르코미술관장 임명 발표. 임기 2년, 최대 5년까지 연장 가능.", "src": "서울신문 12.09 · 뉴스1 12.10", "links": [["원문", "https://www.seoul.co.kr/news/peoples/movement/2026/12/09/20261209023007"], ["국내 보도", "https://www.news1.kr/life-culture/performance-exhibition/6381633"]], "week": true}
+  ]},
+  {"en": "Gastronomy", "ko": "미식", "items": [
+   {"side": "해외", "type": "리스트·가이드 발표", "h": "미쉐린 가이드(MICHELIN Guide) 인스펙터 '2027 미식 트렌드 8', 서울 에빗(Evett)도 사례로", "s": "12.10 인스펙터가 꼽은 2027년 트렌드 8가지 발표. 지역 뿌리로의 회귀, 파인다이닝 재정의, 대도시 밖으로의 이동 등이며 고난도 기법 항목 사례로 서울 에빗 수록.", "src": "MICHELIN Guide 12.10", "links": [["원문", "https://guide.michelin.com/en/article/dining-out/top-food-trends-2027-michelin-guide-inspectors"], ["요리 13선", "https://guide.michelin.com/en/article/dining-out/inspectors-michelin-guide-best-dishes-of-2026"]]},
+   {"side": "국내", "type": "컬래버", "h": "GS25×에드워드 리, 연말 홈파티 간편식 2종", "s": "'BBQ 치킨 스테이크 도시락'과 '자메이카 통다리' 출시. 흑백요리사 셰프 협업 상품 약 2년간 60여 종, 누적 판매 2000만 개 돌파.", "src": "지디넷코리아 12.09 · 중앙이코노미뉴스 12.09", "links": [["원문", "https://zdnet.co.kr/view/?no=20261209091133"], ["국내 보도", "https://www.joongangenews.com/news/articleView.html?idxno=569837"]], "week": true}
+  ], "note": "검색 한도에 걸려 미식은 확인된 2개만 실었어요."}
+ ],
+ "memo": [
+  "기다리는 소식: 소더비 아부다비 'Breaking Ground' 이브닝 결과(12.10 현지, 아직 결과 기사 없음), 루이 비통 K11 일반 오픈(12.12), 사카이 홍콩 쇼(12.13), 메종 미하라 야스히로 무역센터점(12.16), 카리나 올리지오 본편(12.16), 브뤼노 베르쥐스 '타블' 폐업(12.22), 에이피알 브랜드501 종결(12.31), 골든글로브 시상식(2027.01.10), 생 로랑·토즈·캘빈 클라인 후임.",
+  "어제 THE READ 후속: 다이애나 '리벤지 드레스'(719만 6000달러) 낙찰자가 칠레 산티아고 패션 박물관 무세오 데 라 모다로 공개됐고, 2027년 6월 파리 장식미술관과 공동 전시 예정(ABC·Gulf News 12.10).",
+  "범위 밖이라 뺀 큰 소식: 루이 비통 CEO 다미앵 베르트랑 선임(12.01), 프라다 그룹 '1913 그룹' 사명 변경(12.01), 알렉산더 맥퀸 버지니아 벌리나 선임(12.02), 샤넬 공방 2027 로마 쇼(12.02), 런던 올드마스터 이브닝(소더비 £7,790만·단일 출처라 보류).",
+  "오늘은 검색 한도(200회)에 걸려 총 18개만 실었어요. 일부 페이지(WWD·Hypebeast·Glossy)는 열리지 않아 같은 소식의 다른 매체 원문으로 확인했어요."
+ ]
+}
