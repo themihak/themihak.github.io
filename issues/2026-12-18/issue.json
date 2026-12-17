@@ -1,0 +1,392 @@
+{
+ "iso": "2026-12-18",
+ "weekday": "금",
+ "no": "No.39",
+ "read": {
+  "h": "자라는 어떻게 LVMH를 앞질렀나",
+  "lede": "자라의 모회사 인디텍스가 12월 16일 장중 시가총액에서 LVMH를 앞섰어요. 1,801억 유로 대 1,796억 유로로, 2017년 4월 이후 처음이에요. 올해 인디텍스 주가가 2.6% 오르는 동안 루이 비통과 디올을 거느린 LVMH는 43% 내렸어요.",
+  "bx": [
+   "서울 강남의 자라에 들어서면, 옷보다 먼저 이무기를 만나요. 아워레이보와 만든 설치 작품이 3개 층을 타고 오릅니다. 돌과 나무, 콘크리트와 금속 사이로 자연광이 들고, 중앙 계단 아래에는 식물 설치가 놓였어요. 1층 모퉁이의 자카페에서는 물과 초록이 있는 테라스로 걸음이 이어집니다.",
+   "바르셀로나 디아고날 매장은 한 채의 집에 가까워요. 한가운데 거실에 큰 서가와 소파가 있고, 고른 옷 몇 벌은 유리장 안에 작품처럼 놓입니다. 피팅룸은 몇 개의 문과 복도를 지나야 나타나요. 옷걸이를 빠르게 넘기던 손이 느려지고, 어느새 누군가의 집을 구경하는 기분이 들어요."
+  ],
+  "ba": [
+   "자라의 미학은 오래 '속도'에 있었어요. 오늘의 취향을 오늘의 거리에 내놓는 태도. 그런데 요즘의 매장은 그 속도를 일부러 늦춥니다. 건축가 빈센트 반 듀이센의 거실과 작가들의 설치가, 사러 온 사람을 머무는 사람으로 바꿔요.",
+   "숫자는 냉정하게 읽어야 합니다. 자라가 솟았다기보다 LVMH가 내려온 장면에 가깝고, 순위는 언제든 다시 바뀔 수 있어요. 그래도 대비는 선명합니다. 럭셔리 수요가 식어 가는 동안, 자라는 들어오기 쉬운 문을 그대로 두고 그 안의 풍경을 바꿨습니다."
+  ],
+  "quote": "문턱은 낮추고, 눈높이는 높인다.",
+  "foryou": [
+   "격을 높이려 할 때 우리는 값부터 올리곤 해요. 자라의 매장은 다른 순서를 보여 줍니다. 들어오기는 쉽게, 머무는 동안은 근사하게.",
+   "개인이라면 첫 답장과 소개 자료를, 회사라면 가장 저렴한 상품의 포장과 안내문을 다시 보세요. 처음 온 사람은 그 작은 접점에서 브랜드의 높이를 읽습니다. 당신의 가장 낮은 문은, 어떤 풍경으로 열리나요?"
+  ],
+  "card": "→ 오늘의 미학은 THE READ 카드뉴스로 이어집니다 · @mihak.branding"
+ },
+ "picks": [
+  {
+   "cat": "FASHION",
+   "type": "시장 판도",
+   "h": "자라 모회사 인디텍스, 2017년 이후 첫 LVMH 시총 추월",
+   "why": "블룸버그 보도가 유럽·미주·아시아 매체로 번진 소식. 럭셔리와 대중 패션의 자리가 바뀐 상징적인 하루"
+  },
+  {
+   "cat": "ART",
+   "type": "신작 공개",
+   "h": "뱅크시, 웨일스 뉴포트 새 벽화 'The office party' 인증",
+   "why": "한 달 가까이 주인 없던 벽화가 인스타그램 게시물 하나로 작품이 됐다. 영국·아일랜드·미국 매체가 함께 보도"
+  },
+  {
+   "cat": "FASHION",
+   "type": "실적 발표",
+   "h": "신세계 강남점, 국내 단일 점포 첫 연매출 4조 원",
+   "why": "런던 해러즈와 도쿄 이세탄 신주쿠를 바라보는 숫자. 점포 수보다 한 곳의 밀도를 택한 전략의 결과"
+  },
+  {
+   "cat": "ENTERTAINMENT",
+   "type": "콘텐츠 IP",
+   "h": "신카이 마코토, 5년 만의 신작 '창' 공개",
+   "why": "세 편으로 한국에서만 누적 1천만 명을 모은 이름. 제목과 티저 한 장으로 다음 세계를 열었다"
+  },
+  {
+   "cat": "GASTRONOMY",
+   "type": "폐업",
+   "h": "파리 2스타 타블, 22일 폐업 뒤 대중 식당 예고",
+   "why": "480유로 코스를 내려놓고 15~20유로 한 접시로. 가장 높은 자리에서 문턱을 다시 설계한 셰프"
+  }
+ ],
+ "cats": [
+  {
+   "en": "Fashion",
+   "ko": "패션",
+   "items": [
+    {
+     "side": "해외",
+     "type": "시장 판도",
+     "h": "자라 모회사 인디텍스(Inditex), 2017년 이후 처음 LVMH 시가총액 추월",
+     "s": "12.16 장중 인디텍스 1,801억 유로, LVMH 1,796억 유로 기록. 올해 주가는 인디텍스 2.6% 상승, LVMH 43% 하락으로 럭셔리 수요 둔화와 중국 소비 부진이 배경.",
+     "src": "블룸버그(FashionNetwork 전재) 12.16 · Modaes 12.16 · The Private Banker 12.16",
+     "links": [
+      [
+       "원문",
+       "https://us.fashionnetwork.com/news/Zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017,1893727.html"
+      ],
+      [
+       "해외 보도",
+       "https://www.modaes.com/global/companies/inditex-is-on-track-to-surpass-lvmh-on-the-stock-market-for-the-first-time-since-2017"
+      ],
+      [
+       "해외 보도",
+       "https://leprivatebanker.com/2026/12/16/zara-owner-inditex-overtakes-lvmh-in-market-value-for-the-first-time-since-2017-as-luxury-shares-slump/"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "실적 발표",
+     "h": "신세계백화점 강남점, 국내 단일 점포 최초 연매출 4조 원 돌파",
+     "s": "2023년 3조 원 이후 약 3년 만의 기록으로, 올해 1~11월 매출의 52%가 VIP에서 발생. 기사가 전한 세계 1위 런던 해러즈(Harrods)는 약 4조 1,800억 원, 2위 도쿄 이세탄 신주쿠는 약 4조 1,050억 원.",
+     "src": "한국경제 12.17",
+     "links": [
+      [
+       "원문",
+       "https://www.hankyung.com/article/2026121771451"
+      ]
+     ],
+     "week": false
+    },
+    {
+     "side": "국내",
+     "type": "런칭",
+     "h": "크림(KREAM), 개인 간 중고 명품 거래 '크림유즈드' 공개",
+     "s": "미사용품에 한정했던 중고 거래를 사용 이력이 있는 명품으로 확대, 시계 15개·가방 18개 브랜드로 시작. 럭셔리 전담 인력이 검수하며 수수료는 내년 3월까지 면제.",
+     "src": "테넌트뉴스 12.17",
+     "links": [
+      [
+       "원문",
+       "https://tnnews.co.kr/archives/302434"
+      ]
+     ],
+     "week": false
+    },
+    {
+     "side": "해외",
+     "type": "쇼 발표",
+     "h": "막스마라(Max Mara), 2028 리조트 컬렉션 무대로 빈 선택",
+     "s": "2027.06.01 오스트리아 빈에서 공개 예정. 최근 재개장한 뮌헨 부티크는 960㎡ 규모로 브랜드에서 세계 두 번째로 크며, 구리로 감싼 나선형 계단이 3개 층을 연결.",
+     "src": "FashionUnited 12.15",
+     "links": [
+      [
+       "원문",
+       "https://fashionunited.com/news/fashion/max-mara-resort-2028-collection-to-be-presented-in-vienna-on-june-1/2026121576315"
+      ]
+     ],
+     "week": true
+    }
+   ],
+   "note": "원문으로 확인한 4개를 실었어요. 시가총액은 장중 수치라 매체와 시각에 따라 조금씩 다릅니다."
+  },
+  {
+   "en": "Beauty",
+   "ko": "뷰티",
+   "items": [
+    {
+     "side": "국내",
+     "type": "확장",
+     "h": "CJ올리브영, 미국 3호점 어바인 스펙트럼 센터 12.18 오픈 예정",
+     "s": "패서디나·센추리시티에 이은 캘리포니아 오렌지카운티 첫 매장으로 피부·두피 진단 공간 운영. 2027년 상반기까지 캘리포니아에 5곳 추가 계획.",
+     "src": "Cosmetics Business 12.17",
+     "links": [
+      [
+       "원문",
+       "https://cosmeticsbusiness.com/olive-young-to-open-third-us-store"
+      ]
+     ],
+     "week": false
+    },
+    {
+     "side": "해외",
+     "type": "연구 협업",
+     "h": "에스티 로더(Estée Lauder), 스탠퍼드 의대와 12개월 피부 노화 임상 연구",
+     "s": "스탠퍼드 의대 피부과와 피부가 분자 수준에서 나이 드는 과정을 분석하는 연구. 양측 협력은 2023년 시작됐으며 모회사는 지난 11월 피부 장수 플랫폼을 공개.",
+     "src": "Cosmetics Business 12.17",
+     "links": [
+      [
+       "원문",
+       "https://cosmeticsbusiness.com/est%C3%A9e-lauder-partners-with-stanford-school-of-medicine"
+      ]
+     ],
+     "week": false
+    },
+    {
+     "side": "국내",
+     "type": "런칭 예고",
+     "h": "세정그룹 캔버스랩, 2027년 상반기 스킨케어 '스테이지제로' 출시 예정",
+     "s": "지난 11월 세럼·미스트 2종의 기능성화장품 보고를 마치고 자사몰부터 판매 계획. 나인앤컴퍼니와 일동제약그룹의 합작사 아이디나인도 2027년 스킨케어 출시 예정으로, 패션 기업의 뷰티 진출이 이어지는 흐름.",
+     "src": "아주경제 12.17",
+     "links": [
+      [
+       "원문",
+       "https://www.ajunews.com/view/20261216145405455"
+      ]
+     ],
+     "week": false
+    },
+    {
+     "side": "해외",
+     "type": "인사",
+     "h": "바비 브라운의 존스 로드 뷰티(Jones Road Beauty), 네스프레소 출신 CMO 선임",
+     "s": "네스프레소 마케팅 부사장을 지낸 제시카 파둘라(Jessica Padula)가 2027년 1월 취임. 브랜드·크리에이티브·인플루언서 마케팅 전략 총괄.",
+     "src": "Cosmetics Business 12.16",
+     "links": [
+      [
+       "원문",
+       "https://cosmeticsbusiness.com/jones-road-beauty-names-jessica-padula-chief-marketing-officer"
+      ]
+     ],
+     "week": true
+    }
+   ],
+   "note": "원문으로 확인한 4개를 실었어요."
+  },
+  {
+   "en": "Entertainment",
+   "ko": "엔터",
+   "items": [
+    {
+     "side": "해외",
+     "type": "콘텐츠 IP",
+     "h": "신카이 마코토(新海誠), '스즈메의 문단속' 이후 신작 '창(Window between us)' 공개",
+     "s": "12.17 도쿄 기자회견에서 제목과 티저 비주얼 공개, 주인공 이나호 역은 약 1,400대 1 오디션을 거친 이나가키 쿠루미. 2027년 일본 개봉 예정이며 한국 개봉 시기는 미정.",
+     "src": "뉴스핌 12.17",
+     "links": [
+      [
+       "국내 보도",
+       "https://www.newspim.com/news/view/20261217001290"
+      ]
+     ],
+     "week": false
+    },
+    {
+     "side": "해외",
+     "type": "영화×패션",
+     "h": "안야 테일러 조이(Anya Taylor-Joy), '듄: 파트 3' 투어에서 배역을 입다",
+     "s": "스타일리스트 로 로치(Law Roach)와 LA 메종 마르지엘라, 베를린 가레스 퓨, 파리 로버트 운, 런던 장 루이 셰레로 이어진 레드카펫. 극 중 알리아 아트레이데스의 세계관을 옷차림으로 옮긴 '메소드 드레싱'.",
+     "src": "WWD 코리아 12.16",
+     "links": [
+      [
+       "국내 보도",
+       "https://www.wwdkorea.com/news/articleView.html?idxno=20587"
+      ]
+     ],
+     "week": true
+    }
+   ],
+   "note": "원문으로 확인한 2개만 실었어요. 새 국내 앰배서더·캠페인 소식은 이번 조사에서 확인하지 못했어요."
+  },
+  {
+   "en": "Art",
+   "ko": "아트",
+   "items": [
+    {
+     "side": "해외",
+     "type": "신작 공개",
+     "h": "뱅크시(Banksy), 웨일스 뉴포트 벽화 'The office party' 본인 작품으로 인증",
+     "s": "11.20 휴대폰·전자담배 매장 외벽에서 발견된 벽화를 12.16 인스타그램으로 확인. 웃는 얼굴의 노란 열기구가 송전탑 2기에 부딪히는 장면으로, 뉴포트 시의회는 건물주와 보호 방안을 협의하는 중.",
+     "src": "ITV 12.16 · The Irish Times 12.17",
+     "links": [
+      [
+       "원문",
+       "https://www.itv.com/news/wales/2026-12-16/banksy-unveils-new-mural-in-newport"
+      ],
+      [
+       "해외 보도",
+       "https://www.irishtimes.com/world/uk/2026/12/17/banksy-confirms-new-mural-on-newport-vape-shop-is-his-work/"
+      ]
+     ],
+     "week": false
+    },
+    {
+     "side": "국내",
+     "type": "전시",
+     "h": "국립현대미술관 서울 '서도호', 12.18부터 서울박스에 '아파트 A' 전체 유닛 공개 예정",
+     "s": "폴리에스터 천과 스테인리스 스틸로 뉴욕 아파트와 복도, 계단을 옮긴 2012년 작품. 본 전시는 2027.02.09, 서울박스 설치는 03.28까지 진행.",
+     "src": "아시아경제 08.26 · 데일리아트",
+     "links": [
+      [
+       "국내 보도",
+       "https://view.asiae.co.kr/article/2026082615350428785"
+      ],
+      [
+       "국내 보도",
+       "https://www.d-art.co.kr/news/articleView.html?idxno=6214"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "전시 개막",
+     "h": "까르띠에(Cartier) 후원 제26회 송은미술대상전, 본선 작가 20인 공개",
+     "s": "702명이 지원한 공모의 본선 전시로 청담동 송은에서 2027.02.20까지 진행. 대상은 내년 1월 발표되며 수상작은 송은문화재단과 서울시립미술관에 각각 소장.",
+     "src": "WWD 코리아 12.16",
+     "links": [
+      [
+       "국내 보도",
+       "https://www.wwdkorea.com/news/articleView.html?idxno=20589"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "해외",
+     "type": "인사",
+     "h": "스미스소니언(Smithsonian), 항공우주박물관장 크리스토퍼 브라운을 수장 대행으로 지명",
+     "s": "퇴임하는 로니 번치(Lonnie G. Bunch)의 뒤를 이어 2027.01.14부터 직무 시작. 정식 후임은 이사회가 전국 공모로 선임할 예정.",
+     "src": "The Art Newspaper 12.17",
+     "links": [
+      [
+       "원문",
+       "https://www.theartnewspaper.com/2026/12/17/smithsonian-interim-secretary-christopher-browne-national-air-space-museum"
+      ]
+     ],
+     "week": false
+    },
+    {
+     "side": "해외",
+     "type": "정책",
+     "h": "다빈치 '최후의 만찬' 관람료, 새해부터 25유로로 67% 인상",
+     "s": "2027.01.01부터 15유로에서 25유로로 올리고 회차당 정원도 40명에서 45명으로 확대. 이탈리아 문화부의 새 입장료 지침에 따른 조치로 야당은 의회 질의를 예고.",
+     "src": "The Art Newspaper 12.16",
+     "links": [
+      [
+       "원문",
+       "https://www.theartnewspaper.com/2026/12/16/cost-of-seeing-leonardos-the-last-supper-rises-drawing-criticism"
+      ]
+     ],
+     "week": true
+    }
+   ],
+   "note": "서도호 '아파트 A'는 예정 기사로 확인했어요. 방문 전에 미술관 안내를 한 번 더 확인해 주세요."
+  },
+  {
+   "en": "Gastronomy",
+   "ko": "미식",
+   "items": [
+    {
+     "side": "해외",
+     "type": "폐업",
+     "h": "파리 미쉐린 2스타 타블(Table), 12.22 폐업 뒤 2027년 가을 대중 식당 예고",
+     "s": "2024 월드 50 베스트 3위에 오른 브루노 베르쥐(Bruno Verjus)의 레스토랑으로 대표 코스는 480유로. 후속은 한 접시와 음료가 15~20유로인 100석 규모 '패스트 레인(Fast Lane)'.",
+     "src": "한국경제 12.17",
+     "links": [
+      [
+       "국내 보도",
+       "https://www.hankyung.com/article/2026121770671"
+      ]
+     ],
+     "week": false
+    },
+    {
+     "side": "해외",
+     "type": "런칭",
+     "h": "프리즈(Frieze) 공동 창립자, 런던에 초콜릿 숍·카페 '메레(Meret)'",
+     "s": "매슈 슬로토버(Matthew Slotover)가 메릴본 칠턴 스트리트에 준비한 공간으로 정식 오픈은 1월 예정. 초현실주의 작가 메레 오펜하임(Meret Oppenheim)에서 딴 이름으로, 토끼 귀 모양 덮개의 붉은 패키지가 특징.",
+     "src": "The Art Newspaper 12.17",
+     "links": [
+      [
+       "원문",
+       "https://www.theartnewspaper.com/2026/12/17/frieze-founder-launches-brand-for-art-loving-chocoholics-meret"
+      ]
+     ],
+     "week": false
+    },
+    {
+     "side": "국내",
+     "type": "행사",
+     "h": "컬리푸드페스타 2026, 코엑스 마곡에서 12.20까지 진행",
+     "s": "116개 식품사와 184개 브랜드가 참여해 전년보다 15% 늘어난 네 번째 행사. 파브리·이연복·정지선·정호영 등 셰프 12인 참여.",
+     "src": "한국금융신문 12.17",
+     "links": [
+      [
+       "원문",
+       "https://www.fntimes.com/html/view.php?ud=202612171306366037b5b890e35c_18"
+      ]
+     ],
+     "week": false
+    },
+    {
+     "side": "해외",
+     "type": "이전",
+     "h": "런던 미쉐린 스타 서아프리카 레스토랑 아코코(Akoko), 피츠로비아로 이전",
+     "s": "6년간 머문 버너스 스트리트를 떠나 2027.01.17 웰스 스트리트 14번지에서 재개장. 좌석은 30석에서 40석으로 늘고 10석 셰프 테이블 신설.",
+     "src": "Hot Dinners 12.16",
+     "links": [
+      [
+       "원문",
+       "https://www.hot-dinners.com/2026121615619/Gastroblog/Latest-news/akoko-moving-fitzrovia-london-west-african"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "해외",
+     "type": "리스트·가이드 발표",
+     "h": "미쉐린 가이드 영국·아일랜드 2027 발표식, 7년 만에 런던으로",
+     "s": "2027.02.08 런던에서 개최, 구체적인 장소는 미공개. 노샘프턴셔·맨체스터·글래스고·더블린을 거쳐 다시 런던으로 복귀.",
+     "src": "Hot Dinners 12.15",
+     "links": [
+      [
+       "원문",
+       "https://www.hot-dinners.com/2026121515617/Gastroblog/Latest-news/michelin-stars-2027-london-uk-ireland-restaurants-news-announcement"
+      ]
+     ],
+     "week": true
+    }
+   ]
+  }
+ ],
+ "memo": [
+  "기다리는 소식: 리사×베이프(12.19), 레터맨·로버츠 경매 마감(12.21), 타블 폐업(12.22), 케이옥션 12월 경매(12.23), 에이피알 닥터멜락신 인수(12.31), 루이 비통 새 CEO 취임(2027.01.01), 아카데미 최종 후보(01.21), 생 로랑·토즈·캘빈클라인 후임.",
+  "지켜볼 숫자: 인디텍스와 LVMH의 시가총액 차이는 약 5억 유로로 아주 작아요. 순위가 다시 바뀌면 후속으로 전할게요.",
+  "뺀 소식: 시세이도 아넷사 2027년 유럽 첫 진출(12.10, 1주일 경과), 서울시립미술관 송수련 기증전(12.17 개막), 대영박물관 노르망디 대여전, 미우미우 LACMA 영화 행사 취소(원문 미확인)."
+ ]
+}
