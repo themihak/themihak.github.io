@@ -1,0 +1,59 @@
+{
+ "iso": "2026-12-20",
+ "weekday": "일",
+ "no": "No.41",
+ "read": {
+  "h": "쿠치넬리는 해킹 앞에서 무엇을 지켰나",
+  "lede": "12월 15일, '엠페라도르(Emperador)'라는 해커 그룹이 브루넬로 쿠치넬리의 데이터를 빼냈다며 돈을 요구했어요. 쿠치넬리는 다음 날 투자자 사이트 서버가 공격받았지만 영업은 멈추지 않았다고 밝혔고, 그날 밀라노 증시에서 주가는 9% 가까이 떨어졌습니다.",
+  "bx": [
+   "오늘 쿠치넬리 매장에 들어서도 달라진 건 보이지 않아요. 캐시미어는 같은 자리에 개켜져 있고, 직원은 같은 속도로 인사합니다. 회사가 밝힌 대로 매장과 관리 시스템은 평소처럼 돌아가고 있어요.",
+   "달라진 건 매장 밖의 문장이었어요. 브랜드가 내놓은 건 캠페인이 아니라 공지문 한 장이었죠. 무엇이 공격받았는지, 누구와 조사하는지, 무엇이 아직 확인되지 않았는지. 조용한 매장과 차분한 문장이 같은 온도로 맞춰진 순간입니다."
+  ],
+  "ba": [
+   "쿠치넬리는 오래 '인간적 자본주의'를 말해 왔어요. 움브리아의 작은 마을 솔로메오에 공방을 두고, 일하는 사람의 존엄을 브랜드 한가운데에 둔 하우스죠. 이 브랜드가 파는 건 캐시미어보다 신뢰에 가깝습니다.",
+   "그래서 이번 사고는 옷이 아니라 신뢰를 시험했어요. 쿠치넬리는 피해 범위를 서버 하나로 특정하고, 해커의 주장도 아직 검증 중이라고 적었습니다. 이탈리아 경찰, CSIRT 이탈리아, 개인정보보호청과 함께 조사한다는 사실도 밝혔어요. 주가는 흔들렸지만, 말투는 흔들리지 않았습니다."
+  ],
+  "quote": "신뢰는 사고가 난 날 증명된다.",
+  "foryou": [
+   "위기는 브랜드가 평소에 해 온 말을 검사하는 시간이에요. 조용함을 내세운 브랜드라면 위기의 문장도 조용하고 정확해야 하죠. 쿠치넬리는 아는 것과 모르는 것을 나눠 말하는 방식으로 그 일관성을 지켰어요.",
+   "개인도 회사도 실수를 완전히 피할 수는 없어요. 다만 그날의 첫 문장은 미리 설계해 둘 수 있습니다. 일이 틀어진 날, 당신은 어떤 목소리로 첫 문장을 쓰고 싶나요?"
+  ],
+  "card": "→ 오늘의 미학은 THE READ 카드뉴스로 이어집니다 · @mihak.branding"
+ },
+ "picks": [
+  {"cat": "FASHION", "type": "위기 대응", "h": "브루넬로 쿠치넬리, 사이버 공격 확인", "why": "로이터 보도 뒤 여러 언어로 사흘째 이어진 소식. 로로피아나·프라다·구찌까지 거론된 럭셔리 업계의 보안 경고"},
+  {"cat": "ART", "type": "구조조정", "h": "구겐하임 뉴욕, 직원 36명 감원", "why": "아부다비 개관 일주일 만의 감원. 확장과 재정 사이에 선 미술관 브랜드"},
+  {"cat": "BEAUTY", "type": "리스트", "h": "2026 화장품업계 10대 뉴스, K뷰티 수출 131억 달러", "why": "올해 K뷰티가 어디까지 왔는지 한 장으로 보는 연말 결산"},
+  {"cat": "GASTRONOMY", "type": "런칭", "h": "미쉐린 2스타 존트, LA 캐비아 부티크 안에 새 레스토랑", "why": "캐비아 하우스 페트로시안과 워싱턴 2스타 셰프가 만난 공간 컬래버"},
+  {"cat": "ENTERTAINMENT", "type": "컬래버", "h": "린킨 파크×디키즈, 첫 협업 컬렉션", "why": "데뷔 시절부터 입어 온 옷을 공식 컬렉션으로. 밴드의 기억이 브랜드가 된 사례"}
+ ],
+ "cats": [
+  {"en": "Fashion", "ko": "패션", "note": "주말 영향으로 원문까지 확인한 3개를 실었어요.", "items": [
+   {"side": "해외", "type": "위기 대응", "h": "브루넬로 쿠치넬리(Brunello Cucinelli), 사이버 공격 확인… 로로피아나·프라다·구찌도 해커 주장에 거론", "s": "해커 그룹 '엠페라도르(Emperador)'가 12월 15일 데이터 탈취를 주장하며 금전 요구, 쿠치넬리는 16일 투자자 사이트 서버 공격을 확인하고 영업 영향은 없다고 발표. 밀라노 증시에서 주가 9% 가까이 하락, 이탈리아 경찰·CSIRT 이탈리아·개인정보보호청과 조사 중.", "src": "로이터 12.16 · FashionUnited 12.17 · Il Sole 24 Ore", "links": [["원문", "https://live.euronext.com/en/financial-news/brunello-cucinelli-loro-piana-probe-reported-cyberattack-italian-luxury-firms"], ["해외 보도", "https://fashionunited.com/news/business/brunello-cucinelli-confirms-cyber-incident-with-no-impact-on-business-operations/2026121776358"], ["해외 보도", "https://en.ilsole24ore.com/art/brunello-cucinelli-cyber-attack-has-no-impact-on-business-operations-AJRF0tnC"]], "week": true},
+   {"side": "해외", "type": "시장", "h": "유럽 럭셔리주 4년 만의 최저… 케링 6%·LVMH 3% 하락", "s": "12월 16일 STOXX 유럽 럭셔리 10 지수 2.6% 하락, 2022년 11월 이후 최저로 마감. 케링 -6.24%, LVMH -3.43%, 에르메스 -2.75%, 중국·미국 수요 둔화와 가격 인상 저항이 원인으로 거론.", "src": "Admirals 12.18(로이터 인용)", "links": [["원문", "https://admiralmarkets.com/analytics/traders-blog/luxury-stocks-four-year-low-lvmh-kering-hermes"]], "week": true},
+   {"side": "국내", "type": "확장", "h": "젠틀몬스터(Gentle Monster), 스타필드 하남 매장 리뉴얼 오픈… 인텔리전트 아이웨어 현장 선결제", "s": "12월 18일 스타필드 하남 매장 리뉴얼 오픈, 19일부터 구글·삼성과 만든 인텔리전트 아이웨어 현장 선결제 시작. 매장 안 '인텔리전트 존' 운영.", "src": "베이비뉴스 12.19", "links": [["원문", "https://www.ibabynews.com/news/articleView.html?idxno=158548"]]}
+  ]},
+  {"en": "Beauty", "ko": "뷰티", "items": [
+   {"side": "국내", "type": "리스트", "h": "코스모닝 '2026 화장품업계 10대 뉴스'… K뷰티 수출 131억 달러 돌파", "s": "1~11월 K뷰티 수출 131억 6,000만 달러로 전년 동기 대비 27% 증가, 2025년 연간 실적 조기 초과. 올리브영 연매출 100억 원 이상 브랜드 116개, 화장품 안전성 평가 단계적 의무화 등 선정.", "src": "코스모닝 12.19", "links": [["원문", "https://www.cosmorning.com/news/article.html?no=54217"]]},
+   {"side": "해외", "type": "확장", "h": "피부과 전문의 브랜드 프리퀄(Prequel), 울타 뷰티(Ulta Beauty) 1,500여 매장 입점", "s": "피부과 전문의 서맨사 엘리스가 창업한 스킨케어 브랜드, 12월 26일 울타 뷰티 전국 매장·온라인 동시 입점 예정. 18~26달러대 가격 구성 유지.", "src": "PR Newswire 12.17 · WWD 12.17", "links": [["원문", "https://finviz.com/news/434912/prequel-brings-its-modern-approach-to-dermatological-skincare-to-ulta-beauty-nationwide"], ["해외 보도", "https://wwd.com/beauty-industry-news/beauty-features/prequel-skin-care-ulta-beauty-nationwide-launch-1239503111/"]], "week": true},
+   {"side": "국내", "type": "팝업", "h": "화해글로벌, 성수 첫 오프라인 팝업 '화해 베리파이드 서울' 결과 공개", "s": "성수동 MM블루에서 19개 K뷰티 브랜드와 팝업 개최, 27개국 인플루언서 150여 명 방문. 참여 중소 브랜드 14곳 상품 조회 수 평균 약 90% 증가.", "src": "스포츠경향 12.15 · 뷰티누리", "links": [["원문", "https://sports.khan.co.kr/article/202612150622003/"], ["국내 보도", "https://www.beautynury.com/news/view/112752/cat/10"]], "week": true}
+  ]},
+  {"en": "Entertainment", "ko": "엔터", "note": "주말 영향으로 원문까지 확인한 새 소식은 1개예요. 구찌×이영애는 어제 실었어요.", "items": [
+   {"side": "해외", "type": "컬래버", "h": "린킨 파크(LINKIN PARK)×디키즈(Dickies), 첫 협업 컬렉션 출시", "s": "데뷔 앨범 'Hybrid Theory' 시절부터 디키즈를 입어 온 린킨 파크의 첫 협업, 아이젠하워 재킷·874 워크 팬츠·후디 등 구성. 12월 15일 일본 공식 스토어와 시부야·우메다 디키즈 매장 등에서 발매.", "src": "Hypebeast 12.15", "links": [["원문", "https://hypebeast.com/2026/12/linkin-park-dickies-collaboration-hybrid-theory"]], "week": true}
+  ]},
+  {"en": "Art", "ko": "아트", "items": [
+   {"side": "해외", "type": "구조조정", "h": "구겐하임(Guggenheim) 뉴욕, 아부다비 개관 일주일 만에 직원 36명 감원", "s": "솔로몬 R. 구겐하임 미술관, 직원 약 250명 중 14%인 36명 감원. 미술관은 재정 기반 강화를 위한 조직 재편이라고 설명.", "src": "The Art Newspaper 12.18 · ARTnews 12.18", "links": [["원문", "https://www.theartnewspaper.com/2026/12/18/guggenheim-museum-layoffs-new-york-city-36-employees"], ["해외 보도", "https://www.artnews.com/art-news/news/guggenheim-museum-layoffs-abu-dhabi-opening-1234811211/"]]},
+   {"side": "해외", "type": "디렉터 변경", "h": "런던 에스토릭 컬렉션(Estorick Collection) 로베르타 크레몬치니 관장, 약 25년 만에 퇴임", "s": "이탈리아 근대미술 전문 미술관 관장 연말 퇴임. 스텔라 보타이·앨리스터 버튼쇼 공동 임시 관장 체제를 최소 2027년 가을까지 유지 방침.", "src": "The Art Newspaper 12.18", "links": [["원문", "https://www.theartnewspaper.com/2026/12/18/longtime-director-of-londons-estorick-collection-to-depart-position"]]},
+   {"side": "국내", "type": "경매 예고", "h": "서울옥션, 22일 올해 마지막 경매… 박수근 '노상'·리히터 등 126점", "s": "12월 22일 강남센터에서 제196회 경매, 126점 낮은 추정가 합계 약 101억 원. 이우환 '점으로부터'(8.8억~16억 원), 게르하르트 리히터 '후지'(8억~15억 원) 등 출품.", "src": "데일리아트 12.11 · 파이낸셜뉴스 12.11", "links": [["원문", "https://www.d-art.co.kr/news/articleView.html?idxno=6819"], ["국내 보도", "https://www.fnnews.com/news/202612110748439742"]], "week": true},
+   {"side": "국내", "type": "아트페어", "h": "제15회 서울아트쇼, 23일 코엑스 개막… 150여 개 갤러리 참가", "s": "12월 23~27일 코엑스 A홀 개최, 국내외 갤러리 약 150곳 참가. 김환기·박서보·백남준 등을 조명하는 특별전 '한국미술의 오리지널리티' 마련.", "src": "이벤트인사이드 12.13", "links": [["원문", "https://eventinside.co.kr/article/44"]], "week": true}
+  ]},
+  {"en": "Gastronomy", "ko": "미식", "note": "주말 영향으로 원문까지 확인한 새 소식은 1개예요.", "items": [
+   {"side": "해외", "type": "런칭", "h": "미쉐린 2스타 존트(Jônt) 라이언 라티노, LA 페트로시안 캐비아 부티크에 '오드 바이 존트(Ôde by Jônt)'", "s": "워싱턴 D.C. 존트의 셰프 라이언 라티노(Ryan Ratino), 웨스트할리우드 페트로시안(Petrossian) 부티크 안에 24석 테이스팅 레스토랑 12월 오픈. 9코스 295달러·확장 메뉴 450달러 구성.", "src": "Eater LA 12.18 · Yahoo Life 12.18", "links": [["원문", "https://www.yahoo.com/lifestyle/food-drink/articles/chef-behind-d-c-two-193000034.html"]]}
+  ]}
+ ],
+ "memo": [
+  "기다리는 소식: 레터맨·로버츠 경매 마감(12.21), 서울옥션 결과(12.22), 타블 폐업(12.22), 케이옥션 결과(12.23), 서울아트쇼 개막(12.23), 프리퀄 울타 입점(12.26), 에이피알 닥터멜락신 인수(12.31), 루이 비통 새 CEO 취임(2027.01.01).",
+  "쿠치넬리 해킹 조사 결과와 프라다·케링의 공식 입장은 아직 나오지 않았어요. 발표되면 후속으로 전할게요.",
+  "뺀 소식: 구찌×이영애(어제 게재), 프리즈 창립자 초콜릿 '메레'(12.18 게재), 이성훈 셰프 'TEA라미수' 팝업·국내 연예 팝업 기사(원문 미확인)."
+ ]
+}
