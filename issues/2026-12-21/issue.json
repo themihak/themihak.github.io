@@ -1,0 +1,86 @@
+{
+ "iso": "2026-12-21",
+ "weekday": "월",
+ "no": "No.42",
+ "read": {
+  "h": "아르떼뮤지엄은 왜 LA에 자연을 들고 갔나",
+  "lede": "12월 17일, 한국 미디어아트 그룹 디스트릭트가 산타모니카 플레이스 3층에 '아르떼뮤지엄 LA'를 열었어요. 2020년 제주에서 시작해 전 세계 10곳째가 된 이곳은 약 4,460㎡, 북미에서 가장 큰 아르떼뮤지엄입니다.",
+  "bx": [
+   "안으로 들어서면 7.9m 높이의 디지털 폭포가 쏟아지고, 400㎡가 넘는 정원에서는 꽃이 지지 않아요. 공간마다 향과 소리도 바뀝니다. 보는 전시라기보다 걸어 들어가는 날씨에 가까워요.",
+   "LA에서만 만나는 방도 있어요. 'Scenes of Los Angeles'에서는 관객이 움직이는 영화 스틸 속 주인공이 되고, 'Sun Dara'에서는 한국 자장가에서 온 달토끼가 해 아래 잠들어 있죠. 티켓 없이 들어서는 로비에도 디지털 아트가 흐릅니다."
+  ],
+  "ba": [
+   "디스트릭트는 처음부터 '자연'을 브랜드의 언어로 골랐어요. 파도와 폭포, 꽃처럼 설명이 필요 없는 장면을 거대한 빛으로 옮기는 방식이죠. 총괄 수 조는 자연을 문화와 세대, 언어를 넘는 만국 공용어라고 말했어요.",
+   "LA에서 이 브랜드는 한 걸음 더 나아갔어요. 공용어 위에 도시의 이야기를 얹은 거죠. 션 리 대표는 LA가 백 년 넘게 세상이 이야기하는 방식을 만들어 왔다고 했어요. 뼈대는 지키고 장면만 도시에 맞추는 것, 10곳을 하나의 브랜드로 묶는 힘입니다."
+  ],
+  "quote": "감각은 번역이 필요 없다.",
+  "foryou": [
+   "아르떼뮤지엄의 확장법은 단순해요. 어디서나 통하는 뼈대 하나를 정하고, 도시마다 한 장면을 더하는 거죠. 그래서 지점이 늘어도 브랜드가 흐려지지 않아요.",
+   "개인과 회사도 마찬가지예요. 어느 자리에서도 변하지 않을 감각 하나를 먼저 정하면, 나머지는 상대에 맞춰 바꿔도 괜찮아요. 당신의 브랜드에서 번역 없이 통하는 감각은 무엇인가요?"
+  ],
+  "card": "→ 오늘의 미학은 THE READ 카드뉴스로 이어집니다 · @mihak.branding"
+ },
+ "picks": [
+  {"cat": "ART", "type": "확장", "h": "디스트릭트, 아르떼뮤지엄 LA 개관", "why": "미국 현지 매체와 국내 통신사가 함께 다룬 K-미디어아트의 북미 최대 지점. 자연이라는 공용어로 도시를 넘는 브랜드"},
+  {"cat": "BEAUTY", "type": "위기 대응", "h": "코세 데코르테, 온라인 상담 서비스 고객 정보 유출", "why": "쿠치넬리에 이어 럭셔리 뷰티까지 번진 보안 경고. 피부 분석 사진까지 포함된 유출"},
+  {"cat": "GASTRONOMY", "type": "가격", "h": "라망 시크레 디너 31만원, 그래도 크리스마스 예약 전쟁", "why": "올해 두 번 올린 가격에도 1분 매진. 파인다이닝의 연말 가격 신호"},
+  {"cat": "FASHION", "type": "리스트", "h": "2026 패션 리더십 교체 총정리", "why": "마틴 로즈·버지니아 부를리나까지, 하우스의 얼굴이 가장 많이 바뀐 한 해를 정리"},
+  {"cat": "ENTERTAINMENT", "type": "리스트", "h": "RCFA 올해의 브랜드 앰배서더 투표, 정호연 후보", "why": "앰배서더가 하우스의 얼굴이 된 해, 그 결산에 이름을 올린 한국 배우"}
+ ],
+ "cats": [
+  {
+   "en": "Fashion", "ko": "패션",
+   "note": "주말 영향으로 원문까지 확인한 4개를 실었어요.",
+   "items": [
+    {"side": "해외", "type": "리스트", "h": "2026 패션 리더십 교체 총정리… 발렌시아가(Balenciaga) 마틴 로즈·알렉산더 맥퀸(Alexander McQueen) 버지니아 부를리나", "s": "FashionUnited가 2026년 크리에이티브 디렉터·CEO 교체를 정리하고 루이 비통 다미앙 베르트랑(Damien Bertrand) CEO의 2027년 1월 1일 취임 예정 명시. 더 내셔널은 마틴 로즈를 발렌시아가 첫 여성 크리에이티브 디렉터로 소개하며 여성 디렉터 흐름 조명.", "src": "FashionUnited 12.16 · The National 12.14", "links": [["원문", "https://fashionunited.uk/news/people/fashion-leadership-changes-in-2026-and-what-they-mean-for-2027/2026121691809"], ["해외 보도", "https://www.thenationalnews.com/lifestyle/fashion-beauty/2026/12/14/fashions-changing-of-the-guard-the-women-reshaping-luxury/"]], "week": true},
+    {"side": "국내", "type": "컬래버", "h": "빈폴(BEANPOLE), 민화 작가 김누리와 '서울 클래식' 협업", "s": "삼성물산 패션부문 빈폴이 조선 책가도 구도와 자전거로 출근하는 '북악산 호랑이'를 담은 협업 컬렉션 공개. 셔츠·니트·가방·스카프를 2027 봄·여름 시즌에 출시 예정.", "src": "한국경제 12.16", "links": [["원문", "https://www.hankyung.com/article/2026121645831"]], "week": true},
+    {"side": "국내", "type": "팝업", "h": "노르웨이 아우터 UBR(우버), 현대백화점 압구정본점 '2026 윈터 스토어' 오픈", "s": "12월 18일 압구정본점 3층에 오픈, 판교점·신세계 본점에서도 윈터 스토어 운영. 대표 제품 '화이트 히트 다운 파카'는 10년 전 158만원에서 206만원으로 30.4% 인상.", "src": "패션비즈 12.18", "links": [["원문", "https://fashionbiz.co.kr/article/231990"]], "week": true},
+    {"side": "국내", "type": "팝업", "h": "마리떼 프랑소와 저버(Marithé François Girbaud), 성수 플래그십 연말 팝업", "s": "성수 플래그십 스토어에서 12월 17일부터 27일까지 연말 팝업 진행, 크리스마스 주간 서울 팝업 지도에 소개.", "src": "테넌트뉴스 12.21", "links": [["원문", "https://tnnews.co.kr/archives/302682"]]}
+   ]
+  },
+  {
+   "en": "Beauty", "ko": "뷰티",
+   "note": "원문까지 확인한 3개를 실었어요. 국내 새 소식은 원문을 열지 못해 뺐어요.",
+   "items": [
+    {"side": "해외", "type": "위기 대응", "h": "코세(Kosé) 데코르테(DECORTÉ), 온라인 뷰티 상담 서비스 고객 정보 유출", "s": "12월 8일 '데코르테 퍼스널 뷰티 컨시어지' 침입, 이메일 5,752건·피부 분석 이미지 3,644건(2,958명) 등 유출 확인. 비밀번호·카드 정보는 무관, 서비스 중단 후 일본 개인정보보호위원회·경찰 신고.", "src": "Yeni Şafak 12.16 · WWD Japan", "links": [["원문", "https://en.yenisafak.com/technology/japanese-cosmetics-giant-kose-confirms-customer-data-breach-3726774"], ["해외 보도", "https://www.wwdjapan.com/articles/2576350"]], "week": true},
+    {"side": "해외", "type": "인수·매각", "h": "이탈리아 소달리스(Sodalis), 리에락·피토·로제 갈레 보유 라보라투아르 나티브(Laboratoire Native) 인수", "s": "임팔라(Impala) 등이 지분 100%를 소달리스 그룹에 매각, 나티브의 2025년 매출은 약 1억 8,000만 유로(3분의 2 해외). 나티브는 기존 경영진 체제로 소달리스의 약국 브랜드 해외 확장 플랫폼 역할.", "src": "Premium Beauty News 12.16 · Global Cosmetics News 12.19", "links": [["원문", "https://www.premiumbeautynews.com/en/italy-s-sodalis-group-acquires,28724"], ["해외 보도", "https://dealroom.co/news/182143-sodalis-buys-phyto-paris-owner-native-a-180m-pharmacy-beauty-player/"]], "week": true},
+    {"side": "국내", "type": "컬래버", "h": "코스맥스×로레알(L'Oréal), 표정 주름 겨냥 천연 유래 신소재 '스웻엑스(Sweat-X)' 개발", "s": "4년간의 공동 연구로 구아바 등에서 추출한 미리세틴 기반 안티에이징 원료 발굴, 양사 첫 공동 논문을 국제학술지 'Cosmetics'에 게재. 다양한 안티에이징 제품에 적용 예정.", "src": "헤럴드경제 12.14", "links": [["원문", "https://biz.heraldcorp.com/article/10968152"]], "week": true}
+   ]
+  },
+  {
+   "en": "Entertainment", "ko": "엔터",
+   "note": "주말 영향으로 원문까지 확인한 4개를 실었어요.",
+   "items": [
+    {"side": "해외", "type": "리스트", "h": "레드카펫 패션 어워즈(RCFA) '2026 올해의 브랜드 앰배서더' 투표… 정호연 후보", "s": "RCFA가 12월 19일 독자 투표 공개, 체이스 인피니티×루이 비통, 아요 에데비리×샤넬, 콜먼 도밍고×발렌티노를 올해의 사례로 거론. 정호연(루이 비통)·로버트 패틴슨(디올 맨)·페드로 파스칼(샤넬) 등이 후보.", "src": "Red Carpet Fashion Awards 12.19 · Yahoo", "links": [["원문", "https://www.redcarpet-fashionawards.com/2026/12/19/rcfa-2026-brand-ambassador-of-the-year/"], ["해외 보도", "https://www.yahoo.com/entertainment/celebrity/fashion/articles/rcfa-2026-brand-ambassador-173026682.html"]]},
+    {"side": "해외", "type": "컬래버", "h": "키스(Kith)×마블 '어벤져스: 둠스데이(Avengers: Doomsday)' 컬렉션", "s": "키스가 마블 영화 '어벤져스: 둠스데이' 협업 컬렉션을 12월 14일 출시.", "src": "Hypebeast 12월 3주 차", "links": [["원문", "https://hypebeast.com/2026/12/best-drops-december-week-3-palace-skateboards-kith-columbia"]], "week": true},
+    {"side": "해외", "type": "컬래버", "h": "컬럼비아(Columbia)×스타워즈 '안도르(Andor)' 컬렉션", "s": "컬럼비아가 '안도르'의 캐시안 안도르를 주제로 한 컬렉션을 12월 16일 미국에서 출시. '야빈4 재킷'은 2027년 1월 26일 추가 출시 예정.", "src": "Hypebeast 12월 3주 차", "links": [["원문", "https://hypebeast.com/2026/12/best-drops-december-week-3-palace-skateboards-kith-columbia"]], "week": true},
+    {"side": "국내", "type": "캠페인", "h": "르꼬끄 스포르티브(Le Coq Sportif), 킥플립과 신학기 캠페인 한 달 앞당겨 공개", "s": "데상트코리아 르꼬끄 스포르티브가 백팩·아우터·스니커즈 신학기 컬렉션을 작년보다 약 한 달 일찍 선보이며 브랜드 모델 킥플립(KickFlip) 화보 공개.", "src": "뉴스1 12.18", "links": [["원문", "https://www.news1.kr/industry/distribution/6391256"]], "week": true}
+   ]
+  },
+  {
+   "en": "Art", "ko": "아트",
+   "items": [
+    {"side": "해외", "type": "확장", "h": "디스트릭트(d'strict), '아르떼뮤지엄 LA(ARTE MUSEUM Los Angeles)' 개관… 북미 최대 지점", "s": "12월 17일 산타모니카 플레이스 3층에 약 4,460㎡ 규모로 개관, 15개 공간에 몰입형 미디어아트 16점. LA 전용작 'Scenes of Los Angeles' 포함, 2020년 제주 이후 전 세계 10곳째로 누적 관람객 1,300만 명 이상.", "src": "LA Magazine 12.17 · Santa Monica Daily Press 12.17 · 뉴시스 12.18", "links": [["원문", "https://lamag.com/art/arte-museum-los-angeles-opens-at-santa-monica-place/"], ["해외 보도", "https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica.md"], ["국내 보도", "https://nwww.newsis.com/view/NISX20261218_0003914441"]], "week": true},
+    {"side": "국내", "type": "전시 예고", "h": "아모레퍼시픽미술관, 2027년 '조선 화원'展·제니 홀저(Jenny Holzer) 서베이전 발표", "s": "'Beyond Joseon Hwawon'(2027.04.08~07.11)에 이어 'JENNY HOLZER'(가제, 2027.08.31~2028.02.27) 개최 예정. 홀저전은 1970년대 뉴욕 거리 포스터부터 LED·라이트 프로젝션까지 50년 작업 조명.", "src": "PR Newswire 12.17", "links": [["원문", "https://www.morningstar.com/news/pr-newswire/20261217cn21898/amorepacific-museum-of-art-unveils-2027-exhibition-lineup"]], "week": true},
+    {"side": "해외", "type": "전시 개막", "h": "싱가포르 국립미술관(National Gallery Singapore) 'Pop After Pop' 개막… BTS 셀프 가이드 투어", "s": "워홀·리히텐슈타인·쿠사마·무라카미와 동남아·동아시아 작가를 6개 챕터로 묶은 대규모 팝아트전, 2027년 4월 4일까지. BTS가 곡과 작품을 짝지은 투어와 2027년 1월 29일 제프 쿤스 기조강연 포함.", "src": "Artnet News 12.18", "links": [["원문", "https://news.artnet.com/art-world/national-gallery-of-singapore-pop-after-pop-exhibition-2851035"]], "week": true},
+    {"side": "해외", "type": "브랜드×아트", "h": "휘트니미술관(Whitney), 모이니핸 역에서 리히텐슈타인 미완성 벽화를 시민 500명과 완성", "s": "1997년 벨라지오 호텔 의뢰 벽화 습작을 바탕으로 시민이 벤데이 점을 채우는 행사를 12월 17일 진행, 벽화는 2027년 1월 17일까지 전시. 회고전 'Like New'는 2027년 5월 10일까지.", "src": "Artnet News 12.17", "links": [["원문", "https://news.artnet.com/art-world/lichtenstein-mural-new-york-2850590"]], "week": true},
+    {"side": "해외", "type": "인수·매각", "h": "루빈 미술관(Rubin Museum), 뉴욕 첼시 옛 본관 매각 착수", "s": "2024년 10월 본관을 닫고 '벽 없는 미술관'으로 전환한 루빈 미술관이 웨스트 17번가 건물(약 7,400㎡, 6층) 매각 착수, JLL 중개. 대금은 글로벌 프로그램 재원으로 사용 예정, 1980년대 바니스 뉴욕 매장이던 건물.", "src": "New York YIMBY 12.16 · Artnet 12.16", "links": [["원문", "https://newyorkyimby.com/2026/12/rubin-museum-to-sell-property-at-140-154-west-17th-street-in-chelsea-manhattan.html"]], "week": true}
+   ]
+  },
+  {
+   "en": "Gastronomy", "ko": "미식",
+   "items": [
+    {"side": "국내", "type": "가격", "h": "손종원 '라망 시크레(L'Amant Secret)' 디너 31만원… 그래도 크리스마스 '예약 전쟁'", "s": "레스케이프 미쉐린 1스타 라망 시크레가 디너를 27만→29만(3월)→31만원(12월 9일)으로 올해 두 차례 인상, 크리스마스 디너는 50만원. 캐치테이블 크리스마스 예약은 전년의 1.6배, 밍글스·모수 서울은 1분 만에 매진.", "src": "서울경제 12.19 · 전자신문 12.19", "links": [["원문", "https://m.sedaily.com/article/20128711"], ["국내 보도", "https://etnews.com/20261219000061"]]},
+    {"side": "국내", "type": "콘텐츠 IP", "h": "넷플릭스 '흑백요리사3' 2027년 1월 5일 공개… 40개 식당 160명 '식당 대 식당'", "s": "개인전에서 같은 식당 셰프 4명이 한 팀을 이루는 팀전으로 변경. 이연복 '목란', 미쉐린 2스타 이준 '스와니예', 1스타 '카겐' 등 출전.", "src": "뉴스플릭스 12.18 · KMJ", "links": [["원문", "https://www.newsflix.co.kr/news/articleView.html?idxno=33697"], ["국내 보도", "https://www.kmjournal.net/news/articleView.html?idxno=14601"]], "week": true},
+    {"side": "해외", "type": "런칭", "h": "큐빗 하우스(Cubitt House)×벤 티시(Ben Tish), 벨그라비아 '더 듀크 오브 코노트' 2027년 봄 오픈", "s": "옛 우체국 건물(6 Eccleston St)에 객실 10개를 갖춘 펍 겸 다이닝룸 조성 예정. 큐빗 하우스의 벨그라비아 세 번째 펍.", "src": "Hot Dinners 12.17", "links": [["원문", "https://www.hot-dinners.com/2026040114948/Gastroblog/Latest-news/duke-of-connaught-gastropub-belgravia-london"]], "week": true},
+    {"side": "해외", "type": "컬래버", "h": "키스 트리츠(Kith Treats)×M&M'S, 도쿄·오사카 한정 컬렉션", "s": "12월 12~20일 한정 디저트 'The Sweet & Salty by M&M'S'에 이어 12월 19일 봄버 재킷·크루넥 등 어패럴 출시. 키스 트리츠 도쿄·오사카와 키스 온라인에서 판매.", "src": "Snaptaste 12.12", "links": [["원문", "https://snaptaste.com/kith-treats-x-mms-collection-drops-december-19-with-exclusive-apparel-and-holiday-desserts"]], "week": true},
+    {"side": "해외", "type": "확장", "h": "런던 필리핀 레스토랑 도니아(Donia), 메릴본 이전·규모 2배", "s": "플로렌스 메이스 팀이 카나비 킹리 코트에서 약 3년 운영한 매장을 92 George St로 옮겨 2배 규모로 확장, 2027년 초 오픈 예정.", "src": "Hot Dinners 12.14", "links": [["원문", "https://www.hot-dinners.com/2026121415609/Gastroblog/Latest-news/donia-restaurant-moving-marylebone"]], "week": true}
+   ]
+  }
+ ],
+ "memo": [
+  "기다리는 소식: 레터맨·로버츠 'Splat' 경매 마감(12.21 17:00 GMT, 한국 12.22 02:00), 서울옥션 결과(12.22), 타블 폐업(12.22), 케이옥션 결과(12.23), 프리퀄 울타 입점(12.26), 에이피알 닥터멜락신 인수(12.31), 루이 비통 새 CEO 취임(2027.01.01), 흑백요리사3 공개(01.05).",
+  "쿠치넬리 해킹 조사 결과는 아직 나오지 않았어요. 코세 데코르테 유출까지 이어지며 럭셔리 업계 보안이 연말 이슈로 떠올랐어요.",
+  "뺀 소식: 로레알×아르마니 지분(12.17 게재), 이타닉 가든 '더 골든 테이블'(12.17 게재), 올리브영 글로벌몰 900만 명(12.16 게재와 겹침), 수지×프레드(12.10)·박진영×아우디(12.13, 범위 밖), 국제갤러리 2027 라인업·활란케이 런칭(원문 미확인)."
+ ]
+}
