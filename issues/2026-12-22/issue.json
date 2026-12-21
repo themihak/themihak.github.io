@@ -1,0 +1,315 @@
+{
+ "iso": "2026-12-22",
+ "weekday": "화",
+ "no": "No.43",
+ "read": {
+  "h": "발렌티노는 왜 소문에 시간으로 답했나",
+  "lede": "12월 17일, 발렌티노가 크리에이티브 디렉터 알레산드로 미켈레의 사임설을 '근거 없다'며 공식 부인했어요. 구찌를 거쳐 2024년 발렌티노에 온 그를 두고 주주 마유라와 케어링도 신뢰를 재확인했고, 다음 오트쿠튀르 쇼는 2027년 1월이 아닌 7월 파리에서 열린다고 밝혔습니다.",
+  "bx": [
+   "1월 파리 쿠튀르 위크 캘린더에서 이번엔 발렌티노의 자리가 비어 있어요. 소문이 돌던 겨울, 우리가 마주하는 건 새 얼굴이 아니라 한 박자 쉬어 가는 쇼 일정입니다.",
+   "매장의 풍경은 그대로예요. 레이스와 장식, 빈티지의 겹을 쌓아 온 미켈레의 옷이 행거를 지키죠. 7월 무대는 소문이 아닌 컬렉션으로 다음 장을 보여 줄 자리로 예고돼 있어요."
+  ],
+  "ba": [
+   "발렌티노는 오랫동안 쿠튀르의 집이었어요. 한 벌에 드는 시간과 손이 곧 하우스의 언어였죠. 미켈레는 그 위에 기억과 장식의 감각을 한 겹 더 얹어 왔어요.",
+   "이번 대응은 그 언어를 경영에도 옮긴 셈이에요. 디렉터가 유난히 많이 바뀐 해에, 발렌티노는 교체 대신 시간을 골랐어요. 주주가 같은 문장으로 나선 것도, 쇼를 서두르지 않은 것도 같은 태도입니다."
+  ],
+  "quote": "하우스의 신뢰는 시간을 주는 일이다.",
+  "foryou": [
+   "소문 앞에서 가장 쉬운 답은 서두르는 거예요. 발렌티노는 반대로 했어요. 짧고 분명하게 부인한 뒤, 다음 무대를 한 박자 늦췄죠.",
+   "개인도 회사도 흔들리는 순간이 와요. 그때 해명보다 중요한 건 다음 작업에 필요한 시간을 지키는 일이에요. 당신은 지금 무엇에 시간을 주고 있나요?"
+  ],
+  "card": "→ 오늘의 미학은 THE READ 카드뉴스로 이어집니다 · @mihak.branding"
+ },
+ "picks": [
+  {
+   "cat": "FASHION",
+   "type": "디렉터 변경",
+   "h": "발렌티노, 미켈레 사임설 공식 부인",
+   "why": "ANSA 통신이 전한 하우스의 단호한 부인. 디렉터 교체가 잦았던 해에 '유지'를 택한 드문 선택"
+  },
+  {
+   "cat": "ART",
+   "type": "실적",
+   "h": "필립스, 2026 매출 13억 달러·40% 성장 전망",
+   "why": "소더비에 이어 나온 연말 결산. 경매 시장 회복을 숫자로 확인"
+  },
+  {
+   "cat": "BEAUTY",
+   "type": "런칭",
+   "h": "마에사 창업자, 향수 하우스 '오드' 론칭",
+   "why": "14종 단일가 140유로·리필 70유로, 파리 부티크로 시작하는 새 프렌치 향수 브랜드"
+  },
+  {
+   "cat": "ENTERTAINMENT",
+   "type": "캠페인",
+   "h": "이영애, 마리끌레르 1월호 부첼라티 커버",
+   "why": "구찌 앰배서더 발표 직후, 하이 주얼리로 이어진 배우의 연말 화보"
+  },
+  {
+   "cat": "GASTRONOMY",
+   "type": "리스트·가이드",
+   "h": "50 베스트 아시아, 새 이름으로 홍콩 개최",
+   "why": "'The 50 Best Restaurants Asia'로 이름을 바꾼 미식 리스트의 브랜드 정비"
+  }
+ ],
+ "cats": [
+  {
+   "en": "Fashion",
+   "ko": "패션",
+   "note": "국내 신규 소식이 적어 원문까지 확인한 4개를 실었어요.",
+   "items": [
+    {
+     "side": "해외",
+     "type": "디렉터 변경",
+     "h": "발렌티노(Valentino), 알레산드로 미켈레(Alessandro Michele) 사임설 공식 부인",
+     "s": "발렌티노가 크리에이티브 디렉터 사임 보도를 '근거 없다'며 부인하고, 주주 마유라(Mayhoola)·케어링(Kering)도 장기 지지 재확인. 다음 오트쿠튀르 쇼는 2027년 1월이 아닌 7월 파리 쿠튀르 위크 개최 예정.",
+     "src": "FashionNetwork(ANSA) 12.17",
+     "links": [
+      [
+       "원문",
+       "https://ww.fashionnetwork.com/news/Valentino-denies-rumours-of-alessandro-michele-s-departure,1893996.html"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "해외",
+     "type": "실적",
+     "h": "비비안 웨스트우드(Vivienne Westwood), 2025년 매출 12.5% 감소… 한국 32.7%↓",
+     "s": "영국 기업등기소 제출 재무제표 기준 2025년 매출 1억 3,563만 파운드, 영업이익 20.4% 감소. 중국·한국 매출 30% 넘게 줄고 미국 12.7% 증가, 상품 라인 정리와 미국 확장 계획 발표.",
+     "src": "FashionUnited 12.21",
+     "links": [
+      [
+       "원문",
+       "https://fashionunited.uk/news/business/vivienne-westwood-2025-revenue-falls-amid-wholesale-slump/2026122191931"
+      ]
+     ]
+    },
+    {
+     "side": "국내",
+     "type": "런칭",
+     "h": "아더에러 운영사 파이브스페이스, 라이프케어 브랜드 '아오삭(AOESAK)' 롯데월드몰 매장",
+     "s": "타월·파자마 중심의 홈패브릭 브랜드 아오삭이 12월 18일 잠실 롯데월드몰 지하 1층에 매장 오픈. 이 매장 단독 파자마 컬러와 1월 말까지 선물 포장 제공.",
+     "src": "한국면세뉴스 12.20",
+     "links": [
+      [
+       "원문",
+       "https://www.kdfnews.com/news/articleView.html?idxno=192524"
+      ]
+     ]
+    },
+    {
+     "side": "해외",
+     "type": "컬래버",
+     "h": "에실로룩소티카(EssilorLuxottica)×아르마니(Armani), 아이웨어 라이선스 2042년까지 연장",
+     "s": "조르지오 아르마니·엠포리오 아르마니·EA7·A|X 등 글로벌 아이웨어 라이선스를 5년 연장해 2042년 12월 31일까지로 합의. 1988년 시작된 협업으로, 지분 2% 인수 발표 직후의 후속 합의.",
+     "src": "FashionNetwork 12.17",
+     "links": [
+      [
+       "원문",
+       "https://ww.fashionnetwork.com/news/Essilorluxottica-and-armani-extend-eyewear-partnership-until-2042,1894207.html"
+      ]
+     ],
+     "week": true
+    }
+   ]
+  },
+  {
+   "en": "Beauty",
+   "ko": "뷰티",
+   "note": "12.20~22 새 소식이 적어 최근 1주일 소식으로 채웠어요.",
+   "items": [
+    {
+     "side": "해외",
+     "type": "런칭",
+     "h": "마에사(Maesa) 창업자들, 프렌치 향수 하우스 '오드(Ode)' 론칭",
+     "s": "그레고리 마제·쥘리앵 사다가 세운 D2C 향수 브랜드로 퍼퓸 엑스트레 14종을 각 140유로, 리필 70유로에 출시. 2월 말 파리 리슐리외 거리 200㎡ 1호 부티크 오픈 예정.",
+     "src": "FashionNetwork 12.16",
+     "links": [
+      [
+       "원문",
+       "https://us.fashionnetwork.com/news/Ode-launches-as-ambitious-new-contender-in-perfume-market,1893950.html"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "해외",
+     "type": "인수·매각",
+     "h": "푸이그(Puig), 아르테상스(Artessence) 100% 인수 승인 안건 1월 임시주총 상정",
+     "s": "파르팡 드 말리·이니시오 모회사 아르테상스 지분 75% 인수 합의에 이어 최대 100% 인수 권한을 1월 21일 임시주총에서 승인받을 계획.",
+     "src": "FashionNetwork(Europa Press) 12.15 · Modaes",
+     "links": [
+      [
+       "원문",
+       "https://us.fashionnetwork.com/news/Puig-to-approve-acquisition-of-100-of-artessence-at-shareholders-meeting-in-january,1893438.html"
+      ],
+      [
+       "해외 보도",
+       "https://www.modaes.com/global/companies/puig-will-submit-the-purchase-of-up-to-100-of-the-parent-company-of-marly-and-initio-to-his-board"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "리스트·가이드",
+     "h": "권가은 CJ올리브영 미국법인장, '글로시 50(Glossy 50)' 리테일 혁신 부문 선정",
+     "s": "미국 업계지 글로시의 연례 50인 명단 리테일 혁신 부문에 뷰티 전문 리테일러로 유일하게 선정. 패서디나 1호점의 고민·루틴별 진열과 피부 진단 서비스가 배경.",
+     "src": "Glossy 12.14 · 헤럴드경제 12.18",
+     "links": [
+      [
+       "원문",
+       "https://www.glossy.co/beauty/gaeun-kwon-olive-young-usa-glossy-50-2026/"
+      ],
+      [
+       "국내 보도",
+       "https://biz.heraldcorp.com/article/10974032"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "팝업",
+     "h": "걸그룹 리센느×디아더스테이지 향수 팝업, 성수동 27일까지",
+     "s": "세화피앤씨 자회사 플레이엑스스튜디오가 리센느와 협업한 향수 팝업을 성수동에서 운영. 향마다 영감을 준 음악 청취와 시향, 멤버 화보 포토스팟 구성.",
+     "src": "뉴스탭 12.18",
+     "links": [
+      [
+       "원문",
+       "https://www.newstap.co.kr/news/articleView.html?idxno=340581"
+      ]
+     ],
+     "week": true
+    }
+   ]
+  },
+  {
+   "en": "Entertainment",
+   "ko": "엔터",
+   "note": "원문까지 확인한 국내 2개만 실었어요. 해외 셀럽×브랜드 새 소식은 확인되지 않았어요.",
+   "items": [
+    {
+     "side": "국내",
+     "type": "캠페인",
+     "h": "이영애, 마리끌레르 2027년 1월호 부첼라티(Buccellati) 커버",
+     "s": "이탈리아 하이 주얼리 메종 부첼라티의 일 지아디노·마크리·모자이코 컬렉션을 블랙·레드 룩에 매치한 커버 세 종과 디지털 커버 공개. 구찌 앰배서더 발표 직후의 화보.",
+     "src": "한국면세뉴스 12.21",
+     "links": [
+      [
+       "원문",
+       "https://www.kdfnews.com/news/articleView.html?idxno=192585"
+      ]
+     ]
+    },
+    {
+     "side": "국내",
+     "type": "앰배서더",
+     "h": "신라면세점, 배우 김남길 신규 홍보모델 선정",
+     "s": "12월 15일 신라면세점 서울점에서 홍보모델 위촉식과 업무협약을 진행하고 21일 공식 발표.",
+     "src": "한국면세뉴스 12.21",
+     "links": [
+      [
+       "원문",
+       "https://www.kdfnews.com/news/articleView.html?idxno=192537"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Art",
+   "ko": "아트",
+   "note": "서울옥션 12.22 경매 결과는 아직 보도 전이에요.",
+   "items": [
+    {
+     "side": "해외",
+     "type": "실적",
+     "h": "필립스(Phillips) 2026 매출 13억 달러·본햄스(Bonhams) 10억 달러 전망",
+     "s": "필립스 2026년 매출 전년 대비 40% 증가한 13억 달러 전망, 경매 매출 10억 달러 돌파·낙찰률 90%. 본햄스는 3% 증가한 10억 달러, 럭셔리 부문 23% 성장.",
+     "src": "Artnet 12.18",
+     "links": [
+      [
+       "원문",
+       "https://news.artnet.com/market/phillips-bonhams-2026-results-2851393"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "경매 예고",
+     "h": "케이옥션 12월 경매, 김환기 '날으는 새' 32년 만의 출품작으로",
+     "s": "12월 23일 신사동 본사에서 106점, 약 99억원 규모의 올해 마지막 경매 개최. 김환기 '날으는 새'(1958, 추정가 12억~20억원), 김창열 '물방울'(1975) 등 출품.",
+     "src": "파이낸셜뉴스 12.11 · SBS Biz 12.11",
+     "links": [
+      [
+       "원문",
+       "https://www.fnnews.com/news/202612110843267717"
+      ],
+      [
+       "국내 보도",
+       "https://biz.sbs.co.kr/amp/article/20000352279"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "해외",
+     "type": "디렉터 변경",
+     "h": "엘 무세오 델 바리오(El Museo del Barrio) 파트리크 차르페넬(Patrick Charpenel) 관장 퇴임 예고",
+     "s": "2017년부터 뉴욕 이스트할렘 미술관을 이끈 차르페넬 관장의 2027년 퇴임과 후임 물색 착수. 퇴임 뒤 게스트 큐레이터로 2028년 전시 두 건 담당 예정.",
+     "src": "Hyperallergic 12.17",
+     "links": [
+      [
+       "원문",
+       "https://hyperallergic.com/patrick-charpenel-to-step-down-from-el-museo-del-barrio/"
+      ]
+     ],
+     "week": true
+    }
+   ]
+  },
+  {
+   "en": "Gastronomy",
+   "ko": "미식",
+   "note": "원문까지 확인한 해외 2개만 실었어요.",
+   "items": [
+    {
+     "side": "해외",
+     "type": "리스트·가이드",
+     "h": "'50 베스트 레스토랑 아시아(The 50 Best Restaurants Asia)' 2027, 새 이름으로 홍콩에서 열려",
+     "s": "'Asia's 50 Best Restaurants'에서 명칭을 바꾸고 2027년 3월 17일 홍콩에서 2년 연속 시상식 개최 확정. 시상식 전 51~100위와 특별상 먼저 공개 예정.",
+     "src": "The Beat Asia 12.17",
+     "links": [
+      [
+       "원문",
+       "https://thebeat.asia/delish/happenings/asias-50-best-restaurants-2027"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "해외",
+     "type": "런칭",
+     "h": "커티스 스톤(Curtis Stone), 펠리컨 힐(Pelican Hill)에 라이브 파이어 레스토랑 '오시디아(Ossidia)' 예고",
+     "s": "뉴포트 코스트 리조트 앳 펠리컨 힐의 세인트 레지스 전환과 함께 2027년 가을 오픈 예정. 드라이에이징 육류·수제 파스타·로 바 중심, 이름은 이탈리아어로 흑요석.",
+     "src": "Haute Living 12.16",
+     "links": [
+      [
+       "원문",
+       "https://hauteliving.com/2026/12/curtis-stone-ossidia-pelican-hill-newport-coast/806925/"
+      ]
+     ],
+     "week": true
+    }
+   ]
+  }
+ ],
+ "memo": [
+  "기다리는 소식: 서울옥션 결과(12.22), 케이옥션 결과(12.23), 서울아트쇼 개막(12.23), 프리퀄 울타 입점(12.26), 에이피알 닥터멜락신 인수(12.31), 루이 비통 새 CEO 취임(2027.01.01), 흑백요리사3 공개(01.05), 푸이그 임시주총(01.21), 오드 파리 부티크(2월 말).",
+  "타블(브루노 베르쥐) 마지막 영업일은 오늘(12.22). 다음 프로젝트 발표가 나오면 다시 다룰게요. 레터맨·로버츠 'Splat' 경매는 낙찰가가 아직 보도되지 않았어요.",
+  "뺀 소식: 로레알×아르마니 지분 10%(12.17 게재와 겹침), 신세계 강남점 4조(12.18 게재), 82메이저×코코스타(12.10, 범위 밖), 샤넬 성수 홀리데이 팝업(12.02, 범위 밖)."
+ ]
+}
