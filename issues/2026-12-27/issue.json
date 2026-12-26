@@ -1,0 +1,71 @@
+{
+ "iso": "2026-12-27",
+ "weekday": "일",
+ "no": "No.48",
+ "read": {
+  "h": "키스는 왜 절대반지를 금으로 만들었나",
+  "lede": "뉴욕 스트리트웨어 하우스 키스(Kith)가 '반지의 제왕' 극장 개봉 25주년 컬렉션을 12월 21일 매장과 온라인에 냈어요. 프로도 역의 일라이저 우드가 캠페인에 섰고, 뉴욕 주얼러 그렉 유나(Greg Yüna)가 18K 옐로골드 '절대반지'를 주문 제작으로 만들었습니다.",
+  "bx": [
+   "매장에 들어서면 티셔츠보다 먼저 작은 금빛 반지가 눈을 붙잡아요. 안쪽엔 'Kith for The Lord of the Rings', 바깥엔 요정 문자가 새겨져 있죠. 스크린 너머로만 보던 그 반지를 이제 손가락에 끼워 볼 수 있어요.",
+   "옆에는 사우론 투구 모양 인센스 홀더와 미나스 티리스 북엔드가 놓여요. 옷장을 넘어 서재와 책상까지 번지는 구성이에요. 캠페인 속 일라이저 우드는 프로도가 프린트된 티셔츠를 입었어요. 25년 전 스크린의 얼굴이 오늘의 옷 안으로 걸어 들어온 장면입니다."
+  ],
+  "ba": [
+   "키스는 늘 좋아하는 것을 끝까지 파는 태도로 사랑받았어요. 스니커 한 켤레도 팬의 시선으로 다시 설계해 왔죠. 직전엔 스타워즈 시스 컬렉션도 냈어요. 키스의 미학은 디자인보다 애정의 밀도에서 읽혀요.",
+   "이번엔 그 애정을 금으로 증명했어요. 굿즈로 끝날 수 있는 협업 한가운데 주얼리 한 점을 세워 컬렉션 전체의 무게를 끌어올렸죠. 가장 상징적인 오브제를 가장 진지한 소재로 만드는 일. 팬심이 취향을 넘어 하우스의 격이 되는 순간이에요."
+  ],
+  "quote": "애정을 금으로 새기면, 격이 된다.",
+  "foryou": [
+   "퍼스널 브랜드도 같아요. 좋아하는 것을 많이 늘어놓기보다, 하나를 가장 정성스럽게 보여 줄 때 신뢰가 생겨요. 내 취향의 절대반지가 무엇인지부터 찾아보세요.",
+   "회사라면 협업의 중심에 상징 하나를 세워 보세요. 수십 개의 굿즈보다 진지한 오브제 한 점이 브랜드의 태도를 더 크게 말해 주니까요. 당신의 브랜드에서 금으로 만들 단 하나는 무엇인가요?"
+  ],
+  "card": "→ 오늘의 미학은 THE READ 카드뉴스로 이어집니다 · @mihak.branding"
+ },
+ "picks": [
+  {"cat": "ENTERTAINMENT", "type": "컬래버", "h": "키스, '반지의 제왕' 25주년 컬렉션에 18K 절대반지", "why": "일라이저 우드가 다시 프로도의 얼굴로. 팬심이 주얼리가 되는 협업"},
+  {"cat": "BEAUTY", "type": "확장", "h": "설화수, 런던 해러즈 입점·도쿄 이세탄 상설 준비", "why": "한방 럭셔리가 유럽과 일본의 백화점으로 가는 길. 2030년 해외 매출 50% 목표"},
+  {"cat": "FASHION", "type": "확장", "h": "스튜디오 톰보이, 성수에 첫 단독 플래그십", "why": "서울 지도를 위장 패턴으로 입힌 매장 한정판과 5층 브랜드 아카이브"},
+  {"cat": "GASTRONOMY", "type": "런칭", "h": "시카고 '찰리 트로터스', 14년 만에 재오픈", "why": "전설의 파인다이닝이 아들 딜런 트로터와 함께 원래 자리로 돌아와요"},
+  {"cat": "ART", "type": "전시", "h": "포도뮤지엄 '다정한 응시', 72명의 자화상 144점", "why": "실레·프로이트·호크니의 얼굴이 한자리에. 개관 이후 가장 큰 전시"}
+ ],
+ "cats": [
+  {"en": "Fashion", "ko": "패션", "items": [
+   {"side": "국내", "type": "확장", "h": "스튜디오 톰보이(Studio Tomboy), 성수동 첫 단독 플래그십 'Studio Tomboy Seoul'", "s": "신세계톰보이의 스튜디오 톰보이, 2011년 신세계인터내셔날 인수 이후 첫 단독 플래그십을 성수동에 지하 1층~지상 5층 465.63㎡ 규모로 오픈. 디자인 철학 'LIMINAL'을 공간으로 풀고 1층에 서울 지도 위장 패턴의 매장 단독 'Seoul Camouflage' 에디션, 5층에 브랜드 아카이브 배치.", "src": "더팩트·머니투데이·딜사이트 12.24", "links": [["국내 보도", "https://news.tf.co.kr/read/economy/2405285.htm"], ["국내 보도", "https://www.mt.co.kr/living/2026/12/24/2026122410414884295"], ["국내 보도", "https://dealsite.co.kr/articles/175273"]], "week": true},
+   {"side": "국내", "type": "폐업", "h": "이랜드월드 미쏘(Mixxo), 홍대 와이즈파크점 15년 만에 폐점", "s": "2011년 문을 연 여성 SPA 브랜드 미쏘의 홍대 와이즈파크점, 임대 계약 만료로 영업 종료. 대구 동성로 약 1,157㎡ 플래그십처럼 지역 대형 매장 중심으로 재편하며 내년 20여 개 매장 신규 오픈 계획.", "src": "이투데이 12.24", "links": [["국내 보도", "https://www.etoday.co.kr/news/view/2664472"]], "week": true},
+   {"side": "해외", "type": "인수", "h": "DKSH, 스위스 시계 브랜드 모리스 라크로아(Maurice Lacroix)를 튀르키예 사트&사트(Saat&Saat)에 매각", "s": "스위스 유통그룹 DKSH, 핵심 사업 집중을 위해 모리스 라크로아 사업을 이스탄불 유통사 사트&사트에 1,700만 스위스프랑에 매각. 생녜레지에(Saignelégier) 생산시설 포함, 2027년 1분기 말 거래 종결 예정.", "src": "Reuters · FashionNetwork 12.23", "links": [["원문", "https://us.fashionnetwork.com/news/Swiss-watch-brand-maurice-lacroix-sold-to-turkish-distributor-saat-saat,1898183.html"]], "week": true},
+   {"side": "해외", "type": "인수", "h": "에페(Aeffe), 옥시 캐피털(Oxy Capital)의 알베르타 페레티·모스키노 인수 제안 유지", "s": "이탈리아 정부계 펀드 인비탈리아(Invitalia)는 신발 브랜드 폴리니(Pollini) 인수 제안을 철회, 옥시 캐피털의 알베르타 페레티(Alberta Ferretti)·모스키노(Moschino)·필로소피(Philosophy) 구속력 있는 인수 제안은 유효. 볼로냐 법원은 회생계획 제출 기한을 2027년 2월 8일로 연장.", "src": "FashionNetwork 12.22", "links": [["원문", "https://ww.fashionnetwork.com/news/Aeffe-oxy-capital-confirms-bid-invitalia-will-not-buy-pollini,1897792.html"]], "week": true},
+   {"side": "해외", "type": "리스트", "h": "패션유나이티드(FashionUnited), '2026년 가장 화제가 된 패션 모먼트' 발표", "s": "테일러 스위프트의 조나단 앤더슨 디올 오트 쿠튀르 웨딩드레스, 메트의 존 갈리아노 전시 취소, 안토니 바카렐로의 마지막 생 로랑 쇼, 팬톤 2027 'Aqua Splash' 등을 올해의 장면으로 선정.", "src": "FashionUnited 12.26", "links": [["원문", "https://fashionunited.uk/news/fashion/fashions-most-talked-about-moments-of-2026/2026122691949"]]}
+  ]},
+  {"en": "Beauty", "ko": "뷰티", "items": [
+   {"side": "국내", "type": "확장", "h": "설화수(Sulwhasoo), 런던 해러즈(Harrods) 입점·이세탄(Isetan) 상설 카운터 추진", "s": "아모레퍼시픽 설화수, 10월 23일 런던 해러즈 공식 카운터 오픈에 이어 도쿄 이세탄 신주쿠 40일 팝업을 거쳐 이르면 내년 봄 상설 카운터 계획. 15개국 약 690개 매장 기반으로 2030년 해외 매출 비중 50% 목표.", "src": "서울경제 12.26", "links": [["원문", "https://en.sedaily.com/business/2026/12/26/sulwhasoo-enters-harrods-isetan-in-global-high-end-push"]]},
+   {"side": "국내", "type": "팝업", "h": "조선미녀(Beauty of Joseon), 베네치아에서 이탈리아 첫 단독 팝업 'Ciao, BOJ'", "s": "구다이글로벌의 조선미녀, 12월 9~13일 베네치아 OVS 매장에서 현지 뷰티 채널 OVS 샤카(Shaka)와 이탈리아 첫 단독 팝업 운영. 15개 셰이드 틴티드 선크림 1:1 매칭과 마스터클래스 진행, 브랜드 전용 매장은 2027년 1월 30일까지.", "src": "한국경제·코리아헤럴드·머니투데이 12.23", "links": [["국내 보도", "https://www.hankyung.com/article/202612237035g"], ["국내 보도", "https://koreaherald.com/article/10978202"], ["국내 보도", "https://www.mt.co.kr/living/2026/12/23/2026122314510572520"]], "week": true},
+   {"side": "국내", "type": "인수", "h": "그린 뷰티 브랜드 이즈앤트리(Isntree) 매각 추진", "s": "삼일PwC 주관으로 인수의향서 접수를 마감, 원매자 약 5곳에 기업가치 최대 3,000억 원 거론. 지난해 매출 731억 원·영업이익 121억 원, 해외 매출 비중 절반 이상.", "src": "서울경제 12.25", "links": [["원문", "https://en.sedaily.com/economy/2026/12/25/k-beauty-exports-set-to-top-15-billion-as-ma-wave-hits"]]},
+   {"side": "해외", "type": "리스트", "h": "뷰티 인디펜던트(Beauty Independent), '2027 뷰티·웰니스 대담한 예측 27'", "s": "틱톡숍 라이브커머스와 매장 AI, 소규모 론칭, 구강·수면·비강 케어의 부상, 무향 제품, 가격 실험과 자본 재편 등 2027년 뷰티·웰니스 전망 27개 발표.", "src": "Beauty Independent 12.23", "links": [["원문", "https://www.beautyindependent.com/27-bold-predictions-beauty-wellness-2027/"]], "week": true},
+   {"side": "해외", "type": "리스트", "h": "글로시(Glossy) 분석 '뷰티가 쇼핑몰을 되살린 해'", "s": "플레이서닷에이아이(Placer.ai) 기준 1~11월 실내 몰 방문 2.3% 증가 속 뷰티의 역할 분석. 샐리 뷰티(Sally Beauty)는 10~11월 8개 주에 새 매장 콘셉트 '해피 뷰티(Happy Beauty)' 10곳 오픈.", "src": "Glossy 12.24", "links": [["원문", "https://www.glossy.co/beauty/the-year-beauty-won-the-mall-through-white-labeling-co-branding-and-gen-z-focused-third-party-curation/"]], "week": true}
+  ]},
+  {"en": "Entertainment", "ko": "엔터", "items": [
+   {"side": "해외", "type": "컬래버", "h": "키스(Kith)×'반지의 제왕(The Lord of the Rings)' 25주년 컬렉션, 일라이저 우드(Elijah Wood) 캠페인", "s": "극장 개봉 25주년을 기념해 12월 21일 매장·온라인·앱 출시, 프로도 역 일라이저 우드가 캠페인 모델. 주얼러 그렉 유나(Greg Yüna)의 주문 제작 18K 옐로골드 '절대반지'와 사우론 투구 인센스 홀더·미나스 티리스 북엔드·그래픽 티셔츠 구성.", "src": "Sole Retriever 12.18 · THR Japan 12.19 · License Global 12.22", "links": [["원문", "https://www.licenseglobal.com/fashion/kith-launches-the-lord-of-the-rings-collection"], ["해외 보도", "https://www.soleretriever.com/news/articles/kith-lord-of-the-rings-collection-release-date-december-2026"], ["해외 보도", "https://hollywoodreporter.jp/entertainment/fashion/235791/"]], "week": true},
+   {"side": "해외", "type": "컬래버", "h": "베이프(BAPE)×'고질라 마이너스 제로(Godzilla Minus Zero)', 10년 만의 협업", "s": "영화 '고질라 마이너스 제로' 키 아트를 활용한 티셔츠 2종을 12월 26일 일본 한정 출시, 장당 1만4300엔. 베이프 스토어 하라주쿠·도버 스트리트 마켓 긴자 등에서 판매.", "src": "Hypebeast · Essential Japan 12월", "links": [["원문", "https://hypebeast.com/2026/12/bape-godzilla-minus-zero-baby-milo-japan-t-shirts-release-info"], ["해외 보도", "https://essential-japan.com/news/godzilla-and-bape-celebrate-minus-zero-with-their-first-collaboration-in-a-decade/"]]},
+   {"side": "해외", "type": "캠페인", "h": "'어벤져스: 둠스데이(Avengers: Doomsday)', 프로모션 파트너 미디어 가치 디즈니·마블 최대", "s": "70여 개 글로벌 브랜드가 참여해 디즈니·마블 사상 최대 프로모션 미디어 가치 기록, '엔드게임' 대비 78% 많은 규모. 아디다스·비자·M&M's·KFC 등 참여.", "src": "Deadline(Mezha 인용) 12.23 · Marketing Dive 12.17", "links": [["원문", "https://mezha.net/eng/news/mezha-ba70e9acecaacf85a004baa4_avengers-_doomsday_promo/"], ["해외 보도", "https://www.marketingdive.com/news/how-disneys-avengers-doomsday-assembled-the-worlds-mightiest-brands/886085/"]], "week": true},
+   {"side": "국내", "type": "캠페인", "h": "신예은×지미추(Jimmy Choo) 향수, 하퍼스 바자 코리아 1월호 화보", "s": "배우 신예은이 지미추 향수 '아이 원 추 EDP'와 '아이 원 추 미드나잇 EDP'를 주제로 하퍼스 바자 코리아 1월호 화보 공개.", "src": "하퍼스 바자 코리아 12.22", "links": [["원문", "https://www.harpersbazaar.co.kr/article/1915287"]], "week": true},
+   {"side": "국내", "type": "캠페인", "h": "GQ 코리아 1월호, 라미 말렉(Rami Malek) 표지·에스파 윈터×까르띠에(Cartier) 화보", "s": "GQ 코리아 2027년 1월호 표지 모델로 라미 말렉 공개, 같은 호에 에스파 윈터의 까르띠에 화보 'Lady Stardust'와 돔 페리뇽 기사 수록.", "src": "GQ 코리아 12.23", "links": [["원문", "https://gqkorea.co.kr/2026/12/23/%ec%a7%80%ed%81%90-1%ec%9b%94%ed%98%b8-%ec%a7%80%ed%81%90%ec%bd%94%eb%a6%ac%ec%95%84-%ec%bb%a4%eb%b2%84-%eb%b0%8f-%eb%aa%a9%ec%b0%a8-%ea%b3%b5%ea%b0%9cgq-korea-january-2027-issue-with-rami-malek/"]], "week": true}
+  ]},
+  {"en": "Art", "ko": "아트", "items": [
+   {"side": "국내", "type": "전시", "h": "포도뮤지엄 '다정한 응시(Tender Gaze)' 개막, 72명의 자화상 144점", "s": "제주 서귀포 포도뮤지엄, 12월 25일 자화상전 '다정한 응시' 개막(~2027.03.29). 27개국 작가 72명의 자화상 144점으로 에곤 실레·루시안 프로이트·데이비드 호크니·마리아 라스니히·손상기 등 참여, 2021년 개관 이후 최대 규모.", "src": "파이낸셜뉴스·뉴시스 12.25", "links": [["국내 보도", "https://www.fnnews.com/news/202612250350350527"], ["국내 보도", "https://www.newsis.com/view/NISX20261225_0003923831"]]},
+   {"side": "국내", "type": "부고", "h": "'연잎다기' 도예가 연파 신현철 별세", "s": "한국식 다구 20여 종을 만든 도예가 신현철, 12월 22일 향년 70세로 별세. 2013년 제5대 광주왕실도자기 명장으로 지정, 작품은 국립중앙박물관·국립광주박물관 등 소장.", "src": "뉴시스 12.22 · 연합뉴스 12.23", "links": [["국내 보도", "https://supple.kr/news/cmxzaee635e6wcmlog550sbg9"], ["국내 보도", "https://www.newsis.com/view/NISX20261222_0003920160"]], "week": true},
+   {"side": "해외", "type": "전시", "h": "바티칸 '100 Nativity Scenes' 속 카타칼리(Kathakali) 성탄화 논쟁", "s": "인도 케랄라 코친 교구 안토니 프랜시스(Antony Francis) 신부가 성가족을 카타칼리 의상과 녹색 얼굴로 그린 작품이 성 베드로 광장 전시(12.08~01.08)에 걸리며 논쟁, 작가는 '토착화(inculturation)'라고 반박.", "src": "Hyperallergic 12.22 · The Week 12.24", "links": [["원문", "https://hyperallergic.com/artist-responds-to-blasphemy-accusations-over-vatican-nativity-inspired-by-indian-art-form/"], ["해외 보도", "https://www.theweek.in/leisure/society/2026/12/24/father-antonys-kathakali-nativity-at-vatican.html"]], "week": true},
+   {"side": "해외", "type": "개관", "h": "마이애미 옛 여성 구치소, 아프리카 디아스포라 현대미술관(Miami MoCAAD)으로", "s": "마이애미데이드 카운티가 오버타운의 옛 여성 구치소 소유권을 마이애미 MoCAAD에 이전. 2,500만 달러 채권과 7,500만 달러 모금 캠페인, 퍼킨스&윌(Perkins&Will)의 지나 하워드(Zena Howard)가 설계.", "src": "Hyperallergic 12.24", "links": [["원문", "https://hyperallergic.com/former-miami-jail-to-become-museum-for-african-diasporic-art/"]], "week": true},
+   {"side": "해외", "type": "아트마켓", "h": "19세기 바이럴 이미지 '록 오브 에이지스(Rock of Ages)' 원화, 윈터 쇼에 35만 달러 출품", "s": "요하네스 아담 시몬 외르텔(Johannes Adam Simon Oertel)의 1867년작 가장 이른 대형 버전을 갤러리 19C가 확보해 2027년 1월 뉴욕 윈터 쇼에 35만 달러로 출품 예정, 작가 경매 최고가의 10배 이상.", "src": "Artnet News 12.23", "links": [["원문", "https://news.artnet.com/art-world/rock-of-ages-painting-winter-show-2852462"]], "week": true}
+  ]},
+  {"en": "Gastronomy", "ko": "미식", "items": [
+   {"side": "해외", "type": "런칭", "h": "시카고 '찰리 트로터스(Charlie Trotter's)', 14년 만에 원래 자리에서 재오픈", "s": "2012년 문 닫은 시카고 파인다이닝 찰리 트로터스, 2027년 1월 9일 링컨파크 옛 자리에서 상설 재오픈. 고 찰리 트로터의 아들 딜런 트로터(Dylan Trotter)가 이끌고 9코스 메뉴 1인 295달러.", "src": "Chicago Sun-Times 12.21 · NRN 12.22", "links": [["원문", "https://chicago.suntimes.com/food-drink/2026/12/21/charlie-trotters-restaurant-reopening-lincoln-park"], ["해외 보도", "https://www.nrn.com/fine-dining/charlie-trotter-s-is-scheduled-to-reopen-in-chicago-after-being-closed-for-14-years"]], "week": true},
+   {"side": "해외", "type": "리스트", "h": "오트 리빙(Haute Living), '2027년 새 레스토랑 여는 미쉐린 스타 셰프들'", "s": "마우로 콜라그레코의 밀라노 '오르토(Horto)'(01.01), 시릴 리냑의 뉴욕 '바 데 프레', 한국계 셰프 김지호의 맨해튼 '지호(Jiho)'(2월 말), 비에른 프란첸의 시드니 '엔(Én)' 등 2027년 오픈 예정 레스토랑 정리.", "src": "Haute Living 12.24", "links": [["원문", "https://hauteliving.com/2026/12/michelin-starred-chefs-new-restaurants-2027/807803/"]], "week": true},
+   {"side": "해외", "type": "리스트", "h": "런던 2027 주요 오픈, 클레어 스미스 '코레우스(Coreus)'·다니엘 불뤼 '카페 불뤼'", "s": "월도프 아스토리아 런던 애드미럴티 아치에 클레어 스미스의 코레우스와 다니엘 불뤼의 카페 불뤼(Café Boulud)가 2027년 초 오픈 예정. 아르노 동켈(Arnaud Donckele)이 이끄는 르 마누아 오 카트르 세종 여름 재오픈 등 포함.", "src": "Restaurant Online 12.22", "links": [["원문", "https://www.restaurantonline.co.uk/Article/2026/12/22/restaurant-radar-2027s-key-openings/"]], "week": true},
+   {"side": "국내", "type": "리스트", "h": "캐치테이블, 연말 외식 양극화 데이터 발표", "s": "1인 평균 20만 원 이상 식당 예약 약 15%, 3만 원 미만 약 17% 증가, 중간 가격대는 약 3% 증가에 그침. 크리스마스 당일 예약은 2023년의 약 2배.", "src": "뉴시스 12.24 · 세계일보 12.23", "links": [["국내 보도", "https://www.newsis.com/view/NISX20261224_0003922532"], ["국내 보도", "https://www.segye.com/newsView/20261223514582"]], "week": true},
+   {"side": "국내", "type": "리스트", "h": "서울 특급호텔 크리스마스 뷔페 평균 23만 원, 신라호텔 60만 원 케이크 조기 품절", "s": "서울 특급호텔 크리스마스 뷔페 1인 평균 약 23만 원으로 전년 대비 6.5% 상승. 웨스틴 조선 서울은 이달 예약률 90% 이상, 더 신라의 60만 원 케이크 조기 품절.", "src": "MTN 12.24", "links": [["국내 보도", "https://news.mtn.co.kr/article/2026122416063114308"]], "week": true}
+  ]}
+ ],
+ "memo": [
+  "다가오는 일정: 크리스챤 디올 합동 주총(12.30), 올리브영×해리포터 팝업(12.31~), 설화수 진설명작 출시(01.01), 흑백요리사3(01.05), 찰리 트로터스 재오픈(01.09), 발렌티노 새 CFO(01.18), 푸이그 임시주총(01.21), 에르메스·베르사체 쿠튀르(01.26~27), 조선미녀 베네치아 매장(~01.30), 케링 실적(02.10).",
+  "다음 관전 포인트: 설화수 이세탄 상설 카운터는 이르면 내년 봄, 에페의 알베르타 페레티·모스키노 회생계획은 2월 8일이 기한이에요."
+ ]
+}
