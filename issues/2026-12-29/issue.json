@@ -1,0 +1,62 @@
+{
+ "iso": "2026-12-29",
+ "weekday": "화",
+ "no": "No.50",
+ "read": {
+  "h": "BHV는 왜 170년 만에 문을 닫았나",
+  "lede": "1856년 파리 시청 앞에서 문을 연 백화점 BHV 마레가 12월 27일 영업을 끝냈어요. 지난해 11월 쉬인(Shein) 매장을 들인 뒤 기존 브랜드가 떠났고, 법정관리 끝에 인수자를 찾지 못했습니다.",
+  "bx": [
+   "마지막 날 마레점은 예정보다 이른 오후 5시쯤 문을 닫았어요. 혼란 속에 경찰이 출동했고, 유리문에는 시민들이 손으로 쓴 글이 붙었죠. 한 고객은 '한 페이지가 닫히는 기분'이라고 말했습니다.",
+   "그 전의 장면도 떠올려 보세요. 6층에 쉬인 매장이 들어서자 오래 자리를 지키던 브랜드들이 빠져나갔어요. 백화점의 층을 오르는 일은 기대가 쌓이는 경험이에요. 그 계단에서 기대가 먼저 사라졌습니다."
+  ],
+  "ba": [
+   "백화점이 파는 건 물건만이 아니에요. 무엇을 들이고 무엇을 들이지 않을지, 그 고르는 눈을 팝니다. 170년 동안 BHV가 쌓아 온 것도 파리 한복판의 믿을 만한 선택이었죠.",
+   "쉬인 입점은 그 눈을 스스로 내려놓은 결정으로 읽혀요. 빠른 유입을 얻는 대신 브랜드들의 신뢰를 잃었고, 협력은 7개월 만에 끝났습니다. 이름은 남았지만, 그 이름이 약속하던 기준이 먼저 무너졌어요."
+  ],
+  "quote": "고르는 눈을 버리면, 백화점은 창고가 된다.",
+  "foryou": [
+   "퍼스널 브랜드도 결국 무엇을 하지 않는지로 기억돼요. 숫자가 당장 오르는 제안이 와도, 당신의 기준과 어긋난다면 한 번 멈춰 보세요. 거절의 목록이 곧 당신의 큐레이션이에요.",
+   "회사라면 새 파트너를 들이기 전에 기존 파트너의 눈으로 먼저 보세요. 한 번의 입점이 오래 쌓은 신뢰를 흔들 수 있으니까요. 당신의 브랜드가 끝까지 지킬 고르는 기준은 무엇인가요?"
+  ],
+  "card": "→ 오늘의 미학은 THE READ 카드뉴스로 이어집니다 · @mihak.branding"
+ },
+ "picks": [
+  {"cat": "FASHION", "type": "폐업", "h": "170년 파리 백화점 BHV 마레, 영업 종료", "why": "쉬인 매장을 들인 지 1년여, 파리 시청 앞 백화점의 마지막 날"},
+  {"cat": "ART", "type": "리스트", "h": "올해 국내 경매 낙찰총액 1,741억… 4년 만에 최대", "why": "작가별 1위는 쿠사마 야요이, 최고가는 나라 요시토모 150억 원"},
+  {"cat": "BEAUTY", "type": "캠페인", "h": "더후, 2027 새해 캠페인 '더 크래프트 오브 블레싱'", "why": "붉은 패키지에 금빛 길상 문양을 새긴 새해 한정판 3종"},
+  {"cat": "ENTERTAINMENT", "type": "캠페인", "h": "아이유, 뉴발란스 204L 새해 컬렉션 화보", "why": "1월 1일 출시를 앞둔 루나 뉴 이어 컬렉션의 얼굴"},
+  {"cat": "GASTRONOMY", "type": "리스트", "h": "미쉐린 시카고, 스타 레스토랑 18곳으로 감소", "why": "슈와·엘 아이디어스가 별을 잃고, 셰프들이 평가 방식에 의문을 던졌어요"}
+ ],
+ "cats": [
+  {"en": "Fashion", "ko": "패션", "items": [
+   {"side": "해외", "type": "폐업", "h": "170년 파리 백화점 BHV 마레(BHV Marais) 영업 종료… 쉬인(Shein) 입점 논란 끝 청산 수순", "s": "1856년 개점한 BHV 마레점과 파를리2(Parly 2)점, 12월 27일 영구 폐점으로 직원 약 650명 실직 위기. 법정관리 중 인수자를 찾지 못해 1월 11일 청산 판결을 앞두고 조기 폐점.", "src": "FashionNetwork·AFP 12.28 · 아시아경제 12.28", "links": [["원문", "https://us.fashionnetwork.com/news/Bhv-closed-its-doors-for-good-on-december-27,1898483.html"], ["원문", "https://lalibre.be/dernieres-depeches/2026/12/24/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction-CDCMH34HXNFJDMQ7MPKMIEU7GA"], ["국내 보도", "https://view.asiae.co.kr/article/2026122809043684698"]]},
+   {"side": "해외", "type": "컬래버", "h": "키코 코스타디노프(Kiko Kostadinov), 10년 이어온 아식스(ASICS) 협업 '일시 중단' 발표", "s": "12월 27일 인스타그램에 '이제 쉴 때'라는 글로 협업 중단 발표. 2018 S/S 런웨이의 GEL-BURZ 1에서 시작해 2023년 공동 라인 노발리스(NOVALIS)까지 이어진 협업으로, 중단 기간은 미공개.", "src": "Sneaker Freaker 12.28 · Hypebeast 12.28", "links": [["원문", "https://www.sneakerfreaker.com/news/kiko-kostadinov-asics-hiatus"], ["원문", "https://hypebeast.com/2026/12/kiko-kostadinov-asics-partnership-pause-announcement"]]},
+   {"side": "국내", "type": "리스트", "h": "필웨이(Feelway) '2026 중고 명품 거래 결산'… 거래 건수 1위 루이비통(Louis Vuitton), 거래액 1위 샤넬(Chanel)", "s": "1~11월 필웨이 전체 거래 중 중고 비중 54.3%로 처음 절반 돌파, 가방은 중고 비중 86%. 거래액은 샤넬이 루이비통을 앞섰고, 감정 의뢰품 약 35%가 가품 판정.", "src": "뉴스핌 12.28", "links": [["국내 보도", "https://www.newspim.com/news/view/20261228000810"]]}
+  ]},
+  {"en": "Beauty", "ko": "뷰티", "items": [
+   {"side": "국내", "type": "캠페인", "h": "LG생활건강 더후(The Whoo), 2027 새해 글로벌 캠페인 '더 크래프트 오브 블레싱(THE CRAFT OF BLESSINGS)' 공개", "s": "이재(LEEJE) 작가가 붉은 패키지에 금빛 길상 문양 부조를 디자인한 새해 한정판 3종 공개. 2027년 1월 더후 공식몰과 주요 백화점 판매 예정.", "src": "아시아경제 12.28 · 비즈니스포스트 12.28", "links": [["국내 보도", "https://view.asiae.co.kr/article/2026122808545637007"], ["국내 보도", "https://www.businesspost.co.kr/BP?command=article_view&num=455451"]]},
+   {"side": "해외", "type": "확장", "h": "호주 향수 하우스 골드필드 앤 뱅크스(Goldfield & Banks), 시드니 스트랜드 아케이드에 첫 글로벌 플래그십", "s": "브랜드 10주년을 맞아 인테리어 디자이너 브라만 페레라(Brahman Perera)와 설계한 첫 플래그십, '호주 자생 향료 오르간' 설치. 10주년 기념 퍼시픽 록 모스 에디션과 엑스트레 드 파르펭 신제품 함께 공개.", "src": "Beauty Packaging 12.28", "links": [["원문", "https://www.beautypackaging.com/breaking-news/australian-luxe-fragrance-brand-opens-global-flagship-store/"]]},
+   {"side": "해외", "type": "런칭", "h": "렉서스(Lexus), 2027년형 NX 최상위 트림에 차량용 향기 '센서리 컨시어지(Sensory Concierge)' 탑재", "s": "글러브박스 속 교체형 카트리지 3종(시트러스·플로럴·머스크)을 터치스크린으로 작동하는 방식. 블룸버그는 향을 프리미엄 가격을 뒷받침하는 장치로 분석.", "src": "Bloomberg·FashionNetwork 12.28", "links": [["원문", "https://uk.fashionnetwork.com/news/Lexus-offers-a-luxury-smell-to-help-justify-premium-pricing,1898554.html"], ["원문", "https://freemalaysiatoday.com/category/business/2026/12/28/lexus-offers-luxury-scents-to-justify-premium-pricing"]]}
+  ]},
+  {"en": "Entertainment", "ko": "엔터", "items": [
+   {"side": "국내", "type": "캠페인", "h": "아이유(IU), 뉴발란스(New Balance) 204L '루나 뉴 이어(Luna New Year)' 컬렉션 화보", "s": "새해를 맞은 204L 루나 뉴 이어 컬렉션 화보 공개. 1월 1일 출시 예정.", "src": "아이즈매거진 12.28", "links": [["국내 보도", "https://www.eyesmag.com/posts/165875/new-balance-204l-iu-sneakers"]]},
+   {"side": "국내", "type": "확장", "h": "SM클래식스(SM Classics), 6주년 글로벌 확장… 려욱×빈 심포니(Vienna Symphony) 홍콩예술제 초청", "s": "2027년 2월 빈 공연에 이어 3월 제55회 홍콩예술제(Hong Kong Arts Festival) 초청, 6월 토론토 심포니(Toronto Symphony Orchestra) 협업 예정. 2026년 소프라노 조수미 전속 계약 이력.", "src": "allkpop 12.27", "links": [["원문", "https://www.allkpop.com/article/2026/12/sm-classics-expands-global-presence-with-classical-music-projects-and-international-performances"]]}
+  ]},
+  {"en": "Art", "ko": "아트", "items": [
+   {"side": "국내", "type": "리스트", "h": "올해 국내 미술품 경매 낙찰총액 1,741억… 4년 만에 최대, 작가별 1위 쿠사마 야요이(Yayoi Kusama)", "s": "한국미술시가감정협회·아트프라이스 집계, 7개 경매사 낙찰총액 약 1,741억 원·낙찰률 53.4%. 2위 이우환, 최고가는 나라 요시토모(Yoshitomo Nara) 'Nothing About It' 150억 원.", "src": "연합뉴스 12.28", "links": [["국내 보도", "https://www.newstong.co.kr/view3.aspx?seq=14910423"], ["국내 보도", "http://www.koreaeaglenews.com/news/articleView.html?idxno=109772"]]},
+   {"side": "해외", "type": "리스트", "h": "아트뉴스페이퍼(The Art Newspaper) '2027년 가장 기대되는 미술관 개관' 8곳", "s": "퐁피두 프랑실리앵(Centre Pompidou Francilien, 3월), 베를린 페르가몬 박물관(Pergamon Museum) 6월 4일 부분 재개관, 선전 룽 미술관(Róng Museum of Art), 테이트 리버풀(Tate Liverpool) 등 선정. 바이외 태피스트리 박물관 10월 개관 예정 포함.", "src": "The Art Newspaper 12.28", "links": [["원문", "https://www.theartnewspaper.com/2026/12/28/the-most-exciting-museum-openings-in-2027"]]},
+   {"side": "국내", "type": "전시 개막", "h": "2027 미술계 전망… 안토니 곰리(Antony Gormley) 신안 비금도 설치·프리즈 서울(Frieze Seoul) DDP 개최", "s": "안토니 곰리 'ELEMENTAL'(110×28×25m) 2027년 봄 신안 비금도 원평해변 설치 예정. 리움 가브리엘 오로스코, 호암 트레이시 에민 국내 첫 개인전과 9월 초 프리즈 서울 DDP 개최 예정.", "src": "연합뉴스 12.28", "links": [["국내 보도", "https://korean-vibe.com/article/179532405668266"]]},
+   {"side": "국내", "type": "전시", "h": "국립중앙박물관 '모던 아트의 탄생'(취리히 미술관 Kunsthaus Zürich 소장품전), 한 달 만에 5만 명", "s": "모네·세잔·피카소·뭉크·자코메티 등 85점 출품, 11월 27일 개막 후 12월 28일 기준 누적 관람객 5만 649명. 2027년 4월 18일까지.", "src": "서울신문 12.29", "links": [["국내 보도", "https://www.seoul.co.kr/news/life/exhibition/2026/12/29/20261229024008"]]},
+   {"side": "해외", "type": "부고", "h": "콜롬비아 화가 다비드 만수르(David Manzur) 별세… 향년 97세", "s": "12월 24일 산탄데르주 바리차라(Barichara)에서 별세. 1962년 구겐하임 재단 상 수상, 마지막 개인전 'Evolución'은 2026년 10월 파리에서 개막.", "src": "El Tiempo 12.24 · Infobae 12.24", "links": [["원문", "https://www.eltiempo.com/cultura/arte-y-teatro/david-manzur-referente-de-la-pintura-colombiana-murio-en-barichara-a-los-97-anos-3611702"], ["원문", "https://www.infobae.com/colombia/2026/12/24/murio-david-manzur-maestro-de-la-pintura-colombiana-a-los-97-anos/?outputType=amp-type"]], "week": true}
+  ]},
+  {"en": "Gastronomy", "ko": "미식", "items": [
+   {"side": "국내", "type": "갈라 디너", "h": "JW 메리어트 호텔 서울 타마유라(Tamayura), 16석 철판 갈라 '아이언 듀엣(Iron Duet)'", "s": "긴자 우카이테이(Ukai-tei) 출신 이경진 셰프와 이희준 셰프의 협업 디너, 2027년 1월 14~15일 진행. 1인 60만 원(음료 페어링 포함).", "src": "뉴스탭 12.28", "links": [["국내 보도", "https://www.newstap.co.kr/news/articleView.html?idxno=341215"]]},
+   {"side": "국내", "type": "확장", "h": "아웃백 스테이크하우스(Outback Steakhouse) 한국, 매장 104개로 확대", "s": "12월 27일 기준 국내 104개 매장으로 2016년 스카이레이크 인수 당시 73개 대비 42.5% 증가. 미국 본사의 매장 축소와 대조.", "src": "한국경제TV 12.28", "links": [["국내 보도", "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280130"]]},
+   {"side": "해외", "type": "리스트", "h": "미쉐린(Michelin) 시카고, 스타 레스토랑 18곳으로 감소… 셰프들 '강등 납득 못 해'", "s": "12월 14일 발표에서 슈와(Schwa)·엘 아이디어스(EL Ideas) 별 상실로 시카고 스타 레스토랑 20곳에서 18곳으로 감소. 뉴욕타임스의 평가 과정 조사 보도 이후 셰프들의 문제 제기.", "src": "Chicago Sun-Times 12.24 · D Magazine 12.21", "links": [["원문", "https://chicago.suntimes.com/food-drink/2026/12/24/michelin-guide-stars-process-chicago-restaurants-schwa-el-ideas"], ["원문", "https://www.dmagazine.com/micropost/why-is-the-michelin-guides-work-so-sloppy-the-new-york-times-investigates/"]], "week": true}
+  ]}
+ ],
+ "memo": [
+  "다가오는 일정: 크리스챤 디올 합동 주총(12.30), 아이유×뉴발란스 204L 출시·설화수 진설명작 출시(01.01), 흑백요리사3(01.05), BHV 청산 판결(01.11 예정), 타마유라 아이언 듀엣(01.14~15), 에르메스·베르사체 쿠튀르(01.26~27).",
+  "다음 관전 포인트: 키코 코스타디노프×아식스 공동 라인 노발리스의 향방, 프리즈 서울의 DDP 첫해, 안토니 곰리 비금도 설치는 내년 봄이에요."
+ ]
+}
