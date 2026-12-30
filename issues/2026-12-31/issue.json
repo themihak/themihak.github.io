@@ -1,0 +1,69 @@
+{
+ "iso": "2026-12-31",
+ "weekday": "목",
+ "no": "No.52",
+ "read": {
+  "h": "케링은 왜 최고의 고객에게 사과했나",
+  "lede": "르노 출신의 케링(Kering) CEO 루카 데 메오(Luca de Meo)가 12월 30일, 링크드인 영상으로 '그날 선을 넘었다'며 사과했어요. 12월 구찌 사내 미팅에서 연 10만 유로까지 쓰는 최상위 고객(VIC)을 '젖소처럼 짜낸다'고 말한 녹음이 FT 보도로 퍼진 뒤였죠.",
+  "bx": [
+   "구찌 매장 안쪽의 프라이빗 살롱을 떠올려 보세요. 이름을 기억해 주는 직원, 먼저 꺼내 오는 신상, 샴페인 한 잔. VIC는 그 환대를 '나를 알아봐 준다'는 신호로 받아들여요.",
+   "그런데 그 환대가 짜내기 위한 연출이었다면 어떨까요. 같은 미소와 응대가 갑자기 계산서처럼 보입니다. 가죽 원가는 내렸는데 가방값은 올랐다는 구찌 CEO의 말까지 더해져, 매장의 공기는 한순간 식어 버렸어요."
+  ],
+  "ba": [
+   "럭셔리의 미학은 값보다 관계에 있어요. 오래 다닌 고객일수록 하우스의 역사를 함께 써 온 증인이 되죠. 구찌가 100년 넘게 팔아 온 것도 결국 그 소속감이었습니다.",
+   "데 메오는 사과 영상에서 그 말이 '우리 자신에 대한 비판'이었다고 했어요. 가장 충성스러운 고객을 너무 당연하게 여겨 왔다는 고백이죠. 이 사과가 진심으로 읽히려면 말보다 가격과 응대가 먼저 달라져야 합니다."
+  ],
+  "quote": "럭셔리는 값이 아니라, 존중을 판다.",
+  "foryou": [
+   "퍼스널 브랜드에도 VIC가 있어요. 늘 먼저 반응해 주는 사람, 지인을 소개해 주는 고객. 익숙해질수록 그들을 숫자로 보기 쉽습니다.",
+   "회사라면 회의실에서 고객을 부르는 말부터 점검해 보세요. 닫힌 방의 언어는 결국 매장의 공기가 됩니다. 당신은 가장 오래된 고객을 마지막으로 언제 놀라게 했나요?"
+  ],
+  "card": "→ 오늘의 미학은 THE READ 카드뉴스로 이어집니다 · @mihak.branding"
+ },
+ "picks": [
+  {"cat": "FASHION", "type": "경영", "h": "케링 CEO, '젖소' 발언 공개 사과", "why": "최상위 고객을 비하한 녹음이 공개되자, 데 메오가 직접 영상으로 고개를 숙였어요"},
+  {"cat": "FASHION", "type": "부고", "h": "'미스터 휠라' 윤윤수 명예회장 별세", "why": "라이선스 회사가 본사 브랜드를 인수한, K패션의 드문 역전극을 쓴 사람"},
+  {"cat": "BEAUTY", "type": "인수·매각", "h": "조선미녀 운영사, 토리든 지분 15% 인수", "why": "티르티르에 이어 또 하나의 K뷰티 브랜드가 같은 지붕 아래로 들어서요"},
+  {"cat": "ART", "type": "리스트", "h": "아트넷 '2027 아시아 전시 15선', 한국이 5건", "why": "리움·호암·서울시립·국현까지, 내년 서울의 전시 달력이 미리 나왔어요"},
+  {"cat": "GASTRONOMY", "type": "폐업", "h": "홍콩 페닌슐라 가디스, 오늘 마지막 영업", "why": "1953년부터 이어 온 프렌치 다이닝이 호텔 100주년을 앞두고 새 자리로 옮겨요"}
+ ],
+ "cats": [
+  {"en": "Fashion", "ko": "패션", "items": [
+   {"side": "해외", "type": "경영", "h": "케링(Kering) CEO 루카 데 메오(Luca de Meo), '젖소처럼 짜낸다' VIC 비하 발언 공개 사과", "s": "12월 구찌 사내 미팅에서 연 10만 유로까지 쓰는 최상위 고객을 '젖소처럼 짜낸다'고 말한 녹음이 FT 보도로 공개되자, 12월 30일 링크드인 영상으로 '선을 넘었다'며 사과. 같은 날 케링 주가는 장 초반 약 3% 내린 145.46유로로 2016년 7월 이후 최저.", "src": "FashionUnited(AFP) 12.30 · CBS News(AP) 12.30 · 경향신문 12.30", "links": [["원문", "https://fashionunited.com/news/business/kering-shares-drop-after-ceo-compares-clients-to-cows/2026123076503"], ["해외 보도", "https://cbsnews.com/news/kering-ceo-gucci-customers-leaked-video-backlash"], ["국내 보도", "https://www.khan.co.kr/article/202612302231001/"]]},
+   {"side": "해외", "type": "인수·매각", "h": "크리스챤 디올(Christian Dior SE) 주총, 아가쉬(Agache) 흡수합병 승인… 12월 31일부로 사명 '아가쉬'로", "s": "12월 30일 임시주총에서 모든 안건이 통과돼 아가쉬 흡수합병과 주식합자회사(SCA) 전환이 31일 발효, 상장사 크리스챤 디올 SE의 이름이 아가쉬로 바뀜. 아르노 가문은 2027년 1월 주당 426유로 공개매수를 금융당국(AMF)에 신청할 예정.", "src": "Boursorama(Reuters) 12.30 · Option Finance 12.30", "links": [["원문", "https://boursorama.com/bourse/actualites/christian-dior-les-actionnaires-approuvent-la-fusion-avec-agache-275fe1ef4290b5779fccd60a32c78041"], ["해외 보도", "https://optionfinance.fr/info-financiere-en-continu/d/2026-12-30-les-actionnaires-de-christian-dior-approuvent-la-fusion-avec-agache.html"]]},
+   {"side": "해외", "type": "런칭", "h": "루이 비통(Louis Vuitton), 1985년 에피(Épi) 가죽 2027년 재출시… 1월 상하이·청두부터 팝업", "s": "노에·알마·파피용·스피디·네버풀 5개 아이콘 백에 블랙·쿼츠·탄·카스티유 레드·오커 옐로 5색 에피 가죽 적용. 1월 1일 상하이·청두, 1월 8일 타이베이·런던 팝업 이후 서울·뉴욕·파리로 이어질 예정.", "src": "FashionNetwork 12.29 · THE STANDARD 12.28", "links": [["원문", "https://uk.fashionnetwork.com/news/Louis-vuitton-is-banking-on-the-comeback-of-its-epi-leather-in-2027,1898619.html"], ["해외 보도", "https://thestandard.co/louis-vuitton-epi-collection-2027/"]], "week": true},
+   {"side": "국내", "type": "부고", "h": "'미스터 휠라(FILA)' 윤윤수 미스토홀딩스 명예회장 별세… 향년 82세", "s": "1991년 휠라코리아를 세우고 2007년 휠라 글로벌 상표권, 2011년 타이틀리스트 모회사 아쿠쉬네트(Acushnet)를 인수해 그룹을 연 매출 4조 원대로 키운 경영인. 12월 30일 별세, 발인은 1월 1일.", "src": "헤럴드경제 12.30 · 이투데이 12.30 · FashionUnited 12.30", "links": [["원문", "https://biz.heraldcorp.com/article/10983997"], ["국내 보도", "https://www.etoday.co.kr/news/view/2666940"], ["해외 보도", "https://fashionunited.com/news/people/misto-holdings-founder-and-former-fila-chairman-gene-yoon-passes-away-at-82/2026123076487"]]},
+   {"side": "국내", "type": "팝업", "h": "젠틀몬스터(Gentle Monster), 구글·삼성과 만든 AI 안경 더현대 서울 체험 팝업", "s": "12월 28일 더현대 서울에 체험 팝업을 열고 뉴욕에서 처음 선보인 아트월 '미스터리 쉽'도 전시. 12월 10일 한·미 동시 출시한 16개 디자인, 65만~70만 원대 제품의 예약구매 매장은 13곳으로 확대.", "src": "테넌트뉴스 12.29 · 헤럴드경제 12.24", "links": [["원문", "https://tnnews.co.kr/archives/303347"], ["국내 보도", "https://mbiz.heraldcorp.com/article/10979416"]], "week": true}
+  ]},
+  {"en": "Beauty", "ko": "뷰티", "items": [
+   {"side": "국내", "type": "인수·매각", "h": "조선미녀 운영사 구다이글로벌, 토리든(Torriden) 지분 15% 인수", "s": "약 1,000억 원(기업가치 약 7,000억 원)에 지분 15%를 사들이고 나머지 85%에 대한 콜옵션을 확보, 티르티르 때와 같은 단계적 인수 구조. 토리든의 2026년 1~9월 매출은 2,825억 원.", "src": "한국경제 12.29 · 뉴스핌 12.30", "links": [["원문", "https://www.hankyung.com/article/2026122992011"], ["국내 보도", "https://www.newspim.com/news/view/20261230000058"]]},
+   {"side": "국내", "type": "확장", "h": "이너뷰티 브랜드 비비랩(BB LAB), 영국 부츠(Boots) 201개 매장 입점", "s": "뉴트리원의 비비랩이 2027년 1월부터 부츠 온라인몰과 오프라인 201개 매장에서 콜라겐 등 16종 판매. 맨체스터 트래포드센터 등 웰니스 특화 매장 4곳도 포함.", "src": "국제뉴스 12.30 · IT비즈뉴스 12.30 · Premium Beauty News 12.29", "links": [["원문", "https://www.gukjenews.com/news/articleView.html?idxno=3795570"], ["해외 보도", "https://www.premiumbeautynews.com/en/korean-wellness-and-beauty-brand,28755"]]},
+   {"side": "국내", "type": "런칭", "h": "신세계몰, 샤넬(Chanel) 향수 15mL 6종 한정 세트 단독 판매", "s": "SSG닷컴에서 분할 출범한 신세계몰이 샤넬 미니 향수 세트, 톰 포드 뷰티 신작 '모던 트로픽' 선출시 등 럭셔리 뷰티 단독 상품을 확대. 1~11월 50만 원 이상 화장품 주문액은 2024년 같은 기간보다 34% 증가.", "src": "한국경제 12.29", "links": [["원문", "https://www.hankyung.com/article/202612297341g"]], "week": true},
+   {"side": "해외", "type": "확장", "h": "미니 뷰티 전문점 리틀 럭셔리스(Little Luxuries), 2027년 5개점 추가", "s": "뉴욕 유니언스퀘어의 미니어처 전문 매장이 내년 5개점, 3년 안에 25~35개점까지 확대 계획. 서카나 집계로 30mL 미만 프레스티지 향수는 11월까지 전년 대비 11% 성장.", "src": "Glossy 12.29", "links": [["원문", "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/"]], "week": true},
+   {"side": "해외", "type": "실적", "h": "푸이그(Puig) 주가 올해 약 47% 반등… 니치 향수 인수로 포트폴리오 재편", "s": "12월 24일 21.86유로로 마감해 연초 대비 약 47% 올랐으나 2024년 상장가보다는 약 11% 낮은 수준. 에스티 로더와의 합병 협상이 결렬된 뒤 이스딘 지분 50%, 파퓸 드 말리·이니시오를 보유한 아르테상스 지분 75%를 인수하며 재편 중.", "src": "El Independiente 12.28", "links": [["원문", "https://www.elindependiente.com/economia/2026/12/28/puig-imperio-espanol-milmillonario-belleza-remonta-47-ibex/"]], "week": true}
+  ]},
+  {"en": "Entertainment", "ko": "엔터", "items": [
+   {"side": "국내", "type": "캠페인", "h": "한샘, '흑백요리사3' 공식 파트너 2년 연속… 안성재 내레이션 캠페인 티저 공개", "s": "1월 5일 공개되는 넷플릭스 '흑백요리사' 시즌3의 공식 스페셜 파트너로 참여하고, 12월 30일 안성재 셰프가 내레이션한 캠페인 '키친의 실력, 한샘이 다 했다' 티저 공개. 본편은 1월 6일 공개 예정.", "src": "스마트비즈 12.30 · 뉴시스 12.28 · 머니투데이 12.28", "links": [["원문", "https://www.smartbizn.com/news/articleView.html?idxno=163839"], ["국내 보도", "https://www.newsis.com/view/NISX20261228_0003925784"]]},
+   {"side": "국내", "type": "컬래버", "h": "GS25, '우마무스메 프리티 더비(Uma Musume Pretty Derby)'와 첫 대형 컬래버", "s": "카카오게임즈 한국 서버 단독 컬래버로 12월 30일부터 2027년 2월 9일까지 전국 GS25에서 도시락 5종·버거 4종과 한정 굿즈를 판매하고 새 일러스트 4종 공개.", "src": "인벤 12.30 · 게임메카 12.15", "links": [["원문", "https://www.inven.co.kr/webzine/news/?news=325034"], ["국내 보도", "https://www.gamemeca.com/en/view.php?gid=1785622"]]},
+   {"side": "해외", "type": "캠페인", "h": "디올(Dior), 리한나(Rihanna)와 '레이디 디올' 2027 캠페인 새 비주얼 공개", "s": "조나단 앤더슨(Jonathan Anderson)의 두 번째 레이디 디올 캠페인으로 리한나와 막내 록키가 함께 출연. 사진은 샘 록, 영상은 멜리나 마추카스가 맡았고 가방은 앤더슨이 새로 디자인한 스몰 레이디 디올.", "src": "FashionUnited 12.29 · Oui Speak Fashion 12.29", "links": [["원문", "https://fashionunited.com/news/fashion/dior-unveils-lady-dior-2027-campaign-starring-rihanna/2026122976479"], ["해외 보도", "https://ouispeakfashion.com/dior-lady-dior-2027-campaign-rihanna-new-visual"]], "week": true},
+   {"side": "해외", "type": "캠페인", "h": "타미 힐피거(Tommy Hilfiger), 장원영·저우관위(Zhou Guanyu)와 '뉴 이어 2027' 캡슐", "s": "앰배서더 장원영과 F1 드라이버 저우관위를 내세워 레드·블루 크레스트를 재해석한 니트·데님·스니커즈 캡슐 공개. 공식 온라인과 일본 일부 매장에서 판매.", "src": "Oui Speak Fashion 12.25", "links": [["원문", "https://ouispeakfashion.com/tommy-hilfiger-new-year-2027-capsule-jang-wonyoung-zhou-guanyu/"]], "week": true}
+  ]},
+  {"en": "Art", "ko": "아트", "items": [
+   {"side": "해외", "type": "리스트", "h": "아트넷(Artnet) '2027 아시아 미술관 전시 15선'… 리움·호암·서울시립·국현 등 한국 5건", "s": "앤드루 러셋(Andrew Russeth)이 꼽은 2027년 아시아 전시·비엔날레 15선에 한국이 5건으로 가장 많이 포함. 리움 '권영우'(3.2~6.6), 호암미술관 '분청: 자유의 예술'(3.16~6.13), 서울시립미술관 '존 배'(4.8~7.11), 서울미디어시티비엔날레(8월~), 국립현대미술관 '대니 보'(11월~).", "src": "Artnet 12.29", "links": [["원문", "https://news.artnet.com/art-world/art-museum-shows-in-asia-2027-2850624"]], "week": true},
+   {"side": "해외", "type": "확장", "h": "샤르자 미술관(Sharjah Art Museum) 재개관… 바질 아트 재단(Barjeel Art Foundation) 기증작 28점 공개", "s": "샤르자박물관청이 걸프 지역 최초의 미술관인 샤르자 미술관 재개관을 발표하고 디아 아자위·모하메드 멜레히 등 바질 아트 재단 기증작 28점을 공개. 아랍 근현대미술 120여 점과 오리엔탈리즘 컬렉션 140점도 함께 구성.", "src": "Al Bayan 12.24 · ARTnews 12.30", "links": [["원문", "https://www.albayan.ae/culture-art/culture/1574187"], ["해외 보도", "https://www.artnews.com/art-news/market/sharjah-museum-reopens-art-centrals-curators-industry-moves-1234812153/"]], "week": true},
+   {"side": "해외", "type": "문화재", "h": "히스로 공항서 메소포타미아 악마 파주주(Pazuzu) 석조 두상 압수", "s": "영국 국경수비대가 11월 20일 두바이행 승객의 여행 가방에서 기원전 800~500년 무렵의 파주주 두상(높이 약 10cm)을 찾아 압수. 대영박물관 전문가 감정가는 10만 파운드.", "src": "The Art Newspaper 12.29 · GOV.UK 12.22", "links": [["원문", "https://www.theartnewspaper.com/2026/12/29/uk-customs-confiscate-dubai-bound-ancient-demon-head"], ["해외 보도", "https://www.gov.uk/government/news/border-force-seizes-rare-ancient-demon-head-at-heathrow"]], "week": true},
+   {"side": "국내", "type": "일정 변경", "h": "이건희 기증관 개관 2030년으로 연기… 송현문화공원 2027년 하반기 착공", "s": "2021년 기증품 2만 3천여 점을 전시할 이건희 기증관의 개관 목표가 2030년으로 늦춰짐. 공원 계획 변경, 두 부지 간 설계 조율, 광화문 대심도 빗물터널 공사가 사유.", "src": "아시아경제 12.28", "links": [["원문", "https://view.asiae.co.kr/en/article/2026122808513097556"]], "week": true},
+   {"side": "국내", "type": "기증", "h": "'화폐 영정' 그린 고 이종상 화백 작품, 유족이 서산시에 기증", "s": "5천원권 율곡, 5만원권 신사임당 영정을 그린 고 이종상 화백의 작품을 유족이 생전 약속에 따라 서산시에 무상 기증. 건립 예정인 공립미술관의 개관 소장품이 될 예정.", "src": "뉴시스 12.24", "links": [["원문", "https://www.newsis.com/view/NISX20261224_0003922912"]], "week": true}
+  ]},
+  {"en": "Gastronomy", "ko": "미식", "items": [
+   {"side": "해외", "type": "폐업", "h": "홍콩 페닌슐라 '가디스(Gaddi's)', 12월 31일 마지막 영업… 호텔 100주년 앞두고 재단장", "s": "1953년 문을 연 더 페닌슐라 홍콩의 프렌치 레스토랑이 지금 자리에서 마지막 영업. 호텔 개관 100주년(2028)에 맞춰 호텔 안 새 공간에서 다시 열 계획이며 재개장일은 미정.", "src": "Dimsum Daily 11.19 · The Peninsula 공식", "links": [["원문", "https://www.dimsumdaily.hk/gaddis-at-the-peninsula-hong-kong-to-close-temporarily-at-year-end-ahead-of-centenary-revamp/"], ["공식", "https://www.peninsula.com/en/hong-kong/hotel-fine-dining/gaddis-french-restaurant"]], "week": true},
+   {"side": "해외", "type": "폐업", "h": "美 오클랜드 '시렌(Sirene)'·'우드 태번(Wood Tavern)' 12월 31일 폐업", "s": "SF '더 모리스' 팀이 2025년 1월 연 해산물 레스토랑 시렌이 운영·인건비 상승으로 문을 닫고, 미쉐린 가이드에 수록된 20년 노포 우드 태번도 임대 만료로 같은 날 폐업.", "src": "New York Post 12.30 · KTVU 12.29", "links": [["원문", "https://www.yahoo.com/news/articles/highly-celebrated-california-restaurant-reveals-201848583.html"], ["해외 보도", "https://www.yahoo.com/news/articles/popular-bay-area-restaurants-closing-021559408.html"]]},
+   {"side": "국내", "type": "컬래버", "h": "'흑백요리사3' 앞두고 유통가는 '식당 IP' 정조준… 캐치테이블 2년 연속 공식 파트너", "s": "시즌3는 40개 식당이 4인 팀으로 겨루는 식당 대 식당 구조로, 백수저 10팀에 목란·삼원가든·비채나 등 포함. 캐치테이블은 시즌2 공개 후 출연 식당당 예약·웨이팅 이용자가 평균 약 4배로 늘었다고 집계.", "src": "마이데일리 12.29 · 전자신문 12.28", "links": [["원문", "https://www.mydaily.co.kr/page/view/2026122911564641463"], ["국내 보도", "https://www.etnews.com/20261228000297"]], "week": true},
+   {"side": "국내", "type": "이벤트", "h": "파르나스, 크리스마스이브 VIP 230명 초청 갈라… 셰프 50명이 8코스", "s": "웨스틴 서울 파르나스 하모니볼룸에서 고객 감사 갈라 'Holiday in Harmony'를 열고 약 230명 초청. 오흥민 총주방장 등 셰프 약 50명이 8코스를 냈고, 금난새가 지휘한 뉴월드 체임버 오케스트라가 공연.", "src": "한국경제 12.29", "links": [["원문", "https://www.hankyung.com/article/202612297058i"]], "week": true}
+  ]}
+ ],
+ "memo": [
+  "다가오는 일정: 루이 비통 에피 팝업·설화수 진설명작·아이유×뉴발란스(01.01), 흑백요리사3(01.05)·한샘 캠페인 본편(01.06), 반얀트리 부산 해운대(01.11), 발렌티노 CFO 취임(01.18), 아가쉬 공개매수 신청(1월), 케링 실적(02.10), 리움 '권영우'(03.02).",
+  "다음 관전 포인트: 사과 이후 케링이 구찌의 가격과 고객 응대를 어떻게 바꾸는지, 그리고 2월 실적 발표에서 VIC 매출이 어떻게 움직이는지예요."
+ ]
+}
