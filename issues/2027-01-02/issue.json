@@ -1,0 +1,499 @@
+{
+ "iso": "2027-01-02",
+ "weekday": "토",
+ "no": "No.54",
+ "read": {
+  "h": "브루넬로 쿠치넬리는 왜 협박을 먼저 알렸나",
+  "lede": "이탈리아 캐시미어 하우스 브루넬로 쿠치넬리(Brunello Cucinelli)가 12월 30일, 훔친 회사 데이터를 공개하겠다는 금전 요구를 받았다고 이튿날 공시했어요. 12월 16일 밝힌 보안 사고와 이어진 것으로 보이며, 고객과 직원의 개인정보가 포함됐을 수 있다고 스스로 밝혔죠.",
+  "bx": [
+   "쿠치넬리 매장에 들어서면 먼저 조용함이 느껴져요. 로고 없는 캐시미어, 낮은 목소리의 응대, 이름을 기억해 주는 직원. 이 하우스에서 고객은 '아는 사람'으로 대접받습니다.",
+   "그 조용함의 바탕에는 고객의 기록이 있어요. 치수와 취향, 지난 구매까지요. 이번 공시는 그 기록이 밖으로 나갔을 수 있다는 소식이에요. 매장과 온라인은 평소처럼 돌아가지만, 고객이 느끼는 신뢰의 온도는 달라질 수 있죠."
+  ],
+  "ba": [
+   "쿠치넬리는 '인간적 자본주의'를 내건 하우스예요. 움브리아의 작은 마을 솔로메오에 본사를 두고, 품위와 존중을 경영의 언어로 써 왔죠. 조용한 럭셔리를 대표하는 이름이기도 합니다.",
+   "조용한 브랜드일수록 위기 앞에서 침묵하고 싶어져요. 하지만 쿠치넬리는 요구를 받은 다음 날 먼저 알렸습니다. 피해 범위는 아직 모른다고, 확인되면 당사자에게 알리겠다고요. 품위가 숨기는 태도가 아니라 먼저 말하는 태도라는 걸 보여 준 셈이에요."
+  ],
+  "quote": "품위는 침묵이 아니라, 먼저 말하는 태도다.",
+  "foryou": [
+   "퍼스널 브랜드에도 어긋나는 순간은 와요. 약속을 놓치거나, 정보가 틀리거나, 일이 꼬일 때요. 조용히 지나가길 바라는 사이 신뢰는 더 빨리 식습니다.",
+   "회사라면 위기 때의 첫 문장을 미리 정해 두세요. 무엇이 일어났고, 무엇을 아직 모르며, 언제 다시 알릴지. 당신의 브랜드는 나쁜 소식을 누구보다 먼저 말할 수 있나요?"
+  ],
+  "card": "→ 오늘의 미학은 THE READ 카드뉴스로 이어집니다 · @mihak.branding"
+ },
+ "picks": [
+  {
+   "cat": "FASHION",
+   "type": "위기",
+   "h": "브루넬로 쿠치넬리, 해킹 후 금전 협박 공시",
+   "why": "조용한 럭셔리의 대표 하우스가 나쁜 소식을 먼저 꺼냈어요"
+  },
+  {
+   "cat": "FASHION",
+   "type": "인수·매각",
+   "h": "지미 추, 넥스록·SVCV의 인수 제안 받아",
+   "why": "JYP 지분 인수를 예고했던 그 투자사가 이번엔 구두 하우스를 겨눴어요"
+  },
+  {
+   "cat": "ENTERTAINMENT",
+   "type": "앰배서더·캠페인",
+   "h": "세븐틴 정한, 푸마 아시아·태평양 앰배서더",
+   "why": "로제·에이셉 라키와 같은 라인업에 서울 도심 스웨이드 캠페인으로 합류해요"
+  },
+  {
+   "cat": "ART",
+   "type": "디렉터 변경",
+   "h": "광주비엔날레재단, 윤범모 대표 해임",
+   "why": "대만관 명칭 논란이 외교 문제로 번진 끝에 재단 수장이 물러나요"
+  },
+  {
+   "cat": "BEAUTY",
+   "type": "팝업",
+   "h": "에스티 로더, 성수 '더 프리시전 랩' 팝업",
+   "why": "새 버전 '단단크림'을 사흘간 직접 체험하는 실험실이 열려요"
+  }
+ ],
+ "cats": [
+  {
+   "en": "Fashion",
+   "ko": "패션",
+   "items": [
+    {
+     "side": "해외",
+     "type": "위기",
+     "h": "브루넬로 쿠치넬리(Brunello Cucinelli), 사이버 공격 후 데이터 공개 협박·금전 요구 공시",
+     "s": "12.30 탈취 데이터 공개를 빌미로 한 금전 요구를 받았다고 12.31 공시. 12.16 공개한 보안 사고와 연관 가능성이 있고 고객·직원 개인정보 포함 가능성을 조사 중이며, 생산·물류·매장·이커머스는 정상 운영.",
+     "src": "Reuters·FashionNetwork 12.31 · FashionUnited 01.01",
+     "links": [
+      [
+       "원문",
+       "https://us.fashionnetwork.com/news/Italy-s-brunello-cucinelli-receives-payment-demand-after-cyberattack,1898864.html"
+      ],
+      [
+       "해외 보도",
+       "https://fashionunited.com/news/business/brunello-cucinelli-faces-extortion-threat-following-corporate-cyberattack/2027010176515"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "해외",
+     "type": "인수·매각",
+     "h": "넥스록(Nexroc)·SVCV, 카프리 홀딩스(Capri Holdings)에 지미 추(Jimmy Choo) 인수 제안",
+     "s": "일본·홍콩·미국 기반 투자사 넥스록 그룹과 도쿄의 SVCV가 지미 추 인수 제안서와 의향서 제출. 일본 의류 지주사 인피니티 유나이티드 인수도 함께 제안했으며 인수가는 비공개.",
+     "src": "FashionUnited 12.31 · The Retail Bulletin 12.31",
+     "links": [
+      [
+       "원문",
+       "https://fashionunited.com/news/business/jimmy-choo-targeted-for-potential-buyout-by-nexroc-group-and-svcv/2026123176505"
+      ],
+      [
+       "해외 보도",
+       "https://www.theretailbulletin.com/fashion/capri-holdings-approached-with-initial-buyout-proposal-for-jimmy-choo-31-12-2026/"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "해외",
+     "type": "실적",
+     "h": "비비안 웨스트우드(Vivienne Westwood), 2025년 매출 12.5% 감소… 한국·중국 매출은 약 3분의 1 줄어",
+     "s": "2025년 매출 1억 3,600만 파운드로 2020년 이후 첫 감소. 중국·한국 매출이 각각 약 3분의 1 줄었고, 미국 진출과 가격·상품 구성 재검토 추진.",
+     "src": "Bloomberg·FashionNetwork 12.31",
+     "links": [
+      [
+       "원문",
+       "https://us.fashionnetwork.com/news/Vivienne-westwood-sales-slump-as-china-luxury-market-falters,1898892.html"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "가격",
+     "h": "롤렉스(Rolex), 새해 첫날 국내가 최대 13% 인상",
+     "s": "01.01부로 스틸 모델 중심 가격 인상. 오이스터 스틸 데이토나 40mm가 2,599만 원에서 2,938만 원으로 13% 올랐고 서브마리너 41mm 10.9% 인상, 2020년 이후 매년 1월 1일 인상.",
+     "src": "매일경제 01.01 · LuxuryBazaar 01.01",
+     "links": [
+      [
+       "원문",
+       "https://www.beloud.com/news/155024965"
+      ],
+      [
+       "해외 보도",
+       "https://www.luxurybazaar.com/grey-market/rolex-2027-price-increase/"
+      ]
+     ]
+    },
+    {
+     "side": "국내",
+     "type": "폐업",
+     "h": "무신사 한정판 거래 플랫폼 '솔드아웃(SOLDOUT)', 12.31부로 6년 만에 운영 종료",
+     "s": "12.31부로 거래를 전면 중단하고 '무신사 유즈드'로 리커머스 사업 통합. 거래내역 다운로드는 01.31까지 가능.",
+     "src": "솔드아웃 공지 · 한국경제 10.01",
+     "links": [
+      [
+       "원문",
+       "https://www.soldout.co.kr/notice/1943"
+      ],
+      [
+       "국내 보도",
+       "https://www.hankyung.com/article/202610017013i"
+      ]
+     ],
+     "week": true
+    }
+   ]
+  },
+  {
+   "en": "Beauty",
+   "ko": "뷰티",
+   "items": [
+    {
+     "side": "국내",
+     "type": "팝업",
+     "h": "에스티 로더(Estée Lauder), 성수 '단단크림' 체험 팝업 '더 프리시전 랩(The Precision Lab)'",
+     "s": "앤더슨씨 성수에서 사흘간 리바이탈라이징 수프림+ 파워 크림 새 버전 체험 팝업 운영. 성수동 1월 팝업 라인업 중 하나.",
+     "src": "벤처스퀘어 12.31 · 시장경제 01.01",
+     "links": [
+      [
+       "원문",
+       "https://www.venturesquare.net/1141224"
+      ],
+      [
+       "국내 보도",
+       "https://www.meconomynews.com/news/articleView.html?idxno=205389"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "컬래버",
+     "h": "센텔리안24(Centellian24)×리락쿠마(Rilakkuma), 새해 한정 에디션",
+     "s": "동국제약 센텔리안24가 마데카크림 등에 리락쿠마 패키지와 파우치·키링·장갑 증정 구성 적용. 12.31 올리브영 선출시 후 자사몰·네이버·쿠팡으로 확대.",
+     "src": "시장경제 01.01 · 장업신문",
+     "links": [
+      [
+       "원문",
+       "https://www.meconomynews.com/news/articleView.html?idxno=205398"
+      ],
+      [
+       "국내 보도",
+       "https://www.jangup.com/news/articleView.html?idxno=100946"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "확장",
+     "h": "닥터포헤어(Dr.ForHair), 미국 세포라(Sephora) 두피진단 이벤트로 일평균 매출 최대 24.7배",
+     "s": "LA·뉴욕 세포라 6개 매장에서 AI 두피진단 이벤트로 1:1 진단 425건 기록. 2027년 1월부터 LA·패서디나·뉴욕·뉴저지 월례 이벤트로 확대.",
+     "src": "머니투데이 12.29",
+     "links": [
+      [
+       "원문",
+       "https://www.mt.co.kr/living/2026/12/29/2026122923302047673"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "해외",
+     "type": "디렉터 변경",
+     "h": "일본 DHC, 01.01부 다카야 시게오(髙谷成夫) 대표이사 사장 체제",
+     "s": "12.25 임시주총·이사회에서 다카야 회장을 대표이사 사장(CEO 겸 COO)으로 선임. 미야자키 미도리 사장은 이사회 의장으로 이동하며 대표이사 1인 체제로 전환.",
+     "src": "国際商業 12.28",
+     "links": [
+      [
+       "원문",
+       "https://kokusaishogyo-online.jp/2026/12/514274"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "리스트·가이드",
+     "h": "올리브영(Olive Young), 2026 연간 쇼핑 리포트… 회원 1,800만·외국인 구매 36%↑",
+     "s": "국내 회원 약 1,800만 명으로 1년 새 약 200만 명 증가. 외국인 구매 고객 36% 이상 늘고 글로벌 관광상권 매장은 약 150개에서 약 300개로 확대.",
+     "src": "코스모닝 12.31",
+     "links": [
+      [
+       "원문",
+       "https://cosmorning.com/news/article.html?no=54298"
+      ]
+     ],
+     "week": true
+    }
+   ]
+  },
+  {
+   "en": "Entertainment",
+   "ko": "엔터",
+   "items": [
+    {
+     "side": "국내",
+     "type": "앰배서더·캠페인",
+     "h": "세븐틴 정한, 푸마(PUMA) 아시아·태평양 앰배서더 발탁",
+     "s": "로제·에이셉 라키(A$AP Rocky)·스켑타(Skepta)와 같은 라인업에 합류해 서울 도심 '스웨이드 클래식' 캠페인 공개. 스웨이드 헤리티지 에디션은 01.29 출시 예정.",
+     "src": "지피코리아 01.01 · 아이즈매거진 01.01 · PAP 01.01",
+     "links": [
+      [
+       "원문",
+       "https://www.gpkorea.com/news/articleView.html?idxno=150138"
+      ],
+      [
+       "국내 보도",
+       "https://eyesmag.com/posts/165852/seventeen-jeonghan-puma-apac-ambassador"
+      ]
+     ]
+    },
+    {
+     "side": "국내",
+     "type": "앰배서더·캠페인",
+     "h": "우리금융×아이유, 2027 새해 광고 '우리는 해'",
+     "s": "앰배서더 아이유가 '2027년은 어떤 해일까요?'로 여는 새해 광고 공개. '해'와 '하다'를 엮은 카피에 소상공인·소방관·유소년 선수 등 출연.",
+     "src": "뉴스핌 01.01 · 비즈니스코리아",
+     "links": [
+      [
+       "원문",
+       "https://www.newspim.com/news/view/20261231000730"
+      ],
+      [
+       "국내 보도",
+       "https://www.businesskorea.co.kr/news/articleView.html?idxno=285106"
+      ]
+     ]
+    },
+    {
+     "side": "국내",
+     "type": "런칭",
+     "h": "JYP, 창립 30주년 캐릭터 'JYP 식구(JYP SHIKGOO)' 공개",
+     "s": "박진영의 '공기 반 소리 반'을 모티브로 한 캐릭터 4종(콩떡·공기바니·소리바니·뽀랭이)을 01.01 공식 SNS로 공개. 아티스트·팬과 브랜드를 잇는 30주년 프로젝트의 시작.",
+     "src": "텐아시아 01.01",
+     "links": [
+      [
+       "원문",
+       "https://www.tenasia.co.kr/article/2027010151144"
+      ]
+     ]
+    },
+    {
+     "side": "해외",
+     "type": "런칭",
+     "h": "래퍼 글로리아(GloRilla), 뷰티 예약 앱 '글로버스(GloVerse)' 정식 출시",
+     "s": "자비로 세운 뷰티 서비스 예약 플랫폼이 10월 베타를 마치고 01.01 정식 출시. 전문가 5,800명 이상·고객 4,000명 이상 등록, 향후 해외 진출·제품 판매 계획.",
+     "src": "WWD 01.01 · theJasmineBRAND 01.01",
+     "links": [
+      [
+       "원문",
+       "https://www.yahoo.com/entertainment/celebrity/articles/glorilla-plan-gloverse-doordash-beauty-050100135.html"
+      ],
+      [
+       "해외 보도",
+       "https://thejasminebrand.com/2027/01/01/glorilla-officially-launches-self-funded-beauty-booking-app-gloverse-wants-it-to-be-as-essential-as-uber-doordash/"
+      ]
+     ]
+    },
+    {
+     "side": "해외",
+     "type": "앰배서더·캠페인",
+     "h": "스위트그린(Sweetgreen), 티나셰(Tinashe)·로 로치(Law Roach) 등 4인 시그니처 메뉴 캠페인",
+     "s": "가수 티나셰, 스타일리스트 로 로치, 골퍼 릴리 무니 허, BMX 선수 나이젤 실베스터의 커스텀 메뉴 4종과 조합 저장·공유 기능 공개. 01.05부터 02.22까지 순차 진행.",
+     "src": "Fast Company 12.29 · Business Wire 12.29",
+     "links": [
+      [
+       "원문",
+       "https://fastcompany.com/91662605/sweetgreen-custom-salad-bowl-order-feature-law-roach-campaign"
+      ],
+      [
+       "해외 보도",
+       "https://bookingagentinfo.com/news/tinashe-law-roach-lily-muni-he-and-nigel-sylvester-team-up-with-sweetgreen-for-new-custom-menu-campaign/"
+      ]
+     ],
+     "week": true
+    }
+   ]
+  },
+  {
+   "en": "Art",
+   "ko": "아트",
+   "items": [
+    {
+     "side": "국내",
+     "type": "디렉터 변경",
+     "h": "광주비엔날레재단, '대만관 논란' 윤범모 대표 해임",
+     "s": "12.30 비공개 이사회에서 해임안 가결. 제16회 비엔날레 대만관 명칭 승인 뒤 중국 국가관 철수로 외교 문제가 번진 데 따른 책임 추궁이며, 윤 대표는 반발.",
+     "src": "서울신문 01.01 · 뉴스1 12.30 · Hyperallergic 12.31",
+     "links": [
+      [
+       "원문",
+       "https://www.seoul.co.kr/news/society/2027/01/01/20270101500093"
+      ],
+      [
+       "국내 보도",
+       "https://www.news1.kr/local/gwangju-jeonnam/6403417"
+      ],
+      [
+       "해외 보도",
+       "https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/"
+      ]
+     ]
+    },
+    {
+     "side": "해외",
+     "type": "리스트·가이드",
+     "h": "달리(Salvador Dalí) '기억의 지속' 등 1931년 작품, 미국 퍼블릭 도메인 진입",
+     "s": "발표 후 95년 보호기간 만료로 '기억의 지속', 프리다 칼로(Frida Kahlo) 'Frieda and Diego Rivera', 리우 '구세주 그리스도상', '바바' 등이 01.01 미국 퍼블릭 도메인으로 전환. 영국·유럽에서는 잭슨 폴록 등 1956년 사망 작가 작품 저작권 만료.",
+     "src": "Hyperallergic 01.01 · Artlyst 01.01",
+     "links": [
+      [
+       "원문",
+       "https://hyperallergic.com/happy-public-domain-day-from-dali-and-babar-the-elephant/"
+      ],
+      [
+       "해외 보도",
+       "https://artlyst.com/kahlo-dali-magritte-and-pollock-copyright-enters-the-2027-public-domain/"
+      ]
+     ]
+    },
+    {
+     "side": "해외",
+     "type": "경영",
+     "h": "런던 사치 갤러리(Saatchi Gallery), 2025년 366만 파운드 손실",
+     "s": "12월 제출 회계 기준 순손실 366만 파운드, 미납 임대료·관리비 528만 파운드, 순부채 680만 파운드. 감사인은 파트너십 수입·기부 감소 등 업계 전반의 역풍 지목.",
+     "src": "Hyperallergic 12.31 · Arts & Voices 12.31",
+     "links": [
+      [
+       "원문",
+       "https://hyperallergic.com/londons-saatchi-gallery-faces-uncertain-future-amid-4-6m-loss/"
+      ],
+      [
+       "해외 보도",
+       "https://artsandvoices.com/articles/saatchi-gallery-posts-3-66m-loss-as-rent-bill-hits-5-28m"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "리스트·가이드",
+     "h": "보티첼리부터 트레이시 에민까지… 2027 국내 주요 전시",
+     "s": "한가람미술관 재개관전 '보티첼리'(01.22~05.30), 국립현대미술관 SFMOMA 소장품전, 퐁피두센터 한화 칸딘스키 회고전, 호암미술관 트레이시 에민(Tracey Emin) 개인전(07.27~11.07), 리움 김수자 등 정리.",
+     "src": "Korea JoongAng Daily 01.01",
+     "links": [
+      [
+       "원문",
+       "https://www.koreajoongangdaily.com/lifestyle/from-uffizis-botticelli-to-matisse-and-rothko-here-are-art-shows-in-korea-you-cant-miss-in-2027/13046134"
+      ]
+     ]
+    },
+    {
+     "side": "국내",
+     "type": "전시 개막",
+     "h": "정미년 '붉은 양의 해', 전국 박물관 양띠 전시",
+     "s": "국립민속박물관 '함께해, 양!'(~03.01), 울산박물관 '다 잘될 꺼양!'(~03.28), 익산 보석박물관 '붉은 양, 겨울을 녹이다'(~03.01) 등 새해 양 주제 전시 잇따라 개막.",
+     "src": "이데일리 12.31 · 서울신문 01.01",
+     "links": [
+      [
+       "원문",
+       "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04018006645684096"
+      ],
+      [
+       "국내 보도",
+       "https://seoul.co.kr/news/life/2027/01/01/20270101014002"
+      ]
+     ],
+     "week": true
+    }
+   ]
+  },
+  {
+   "en": "Gastronomy",
+   "ko": "미식",
+   "items": [
+    {
+     "side": "해외",
+     "type": "폐업",
+     "h": "미쉐린 가이드 등재 더블린 아이리시-필리핀 레스토랑 '칼데로(Kaldero)' 폐점",
+     "s": "2026년 1월 미쉐린 가이드 영국·아일랜드에 처음 오른 칼데로가 12.31 새해 전야 서비스를 끝으로 폐점. 웨스트코크의 1스타 '레스토랑 체스트넛(Restaurant Chestnut)'도 문을 닫음.",
+     "src": "Irish Times 01.01 · EVOKE 01.01",
+     "links": [
+      [
+       "원문",
+       "https://irishtimes.com/food/restaurants/2027/01/01/michelin-listed-irish-filipino-restaurant-kaldero-shuts-after-new-years-eve-service"
+      ],
+      [
+       "해외 보도",
+       "https://evoke.ie/2027/01/01/food/restaurants/dublin-kaldero-closes"
+      ]
+     ]
+    },
+    {
+     "side": "해외",
+     "type": "리스트·가이드",
+     "h": "SCMP, 2027년 주목할 홍콩·마카오 셰프 5인",
+     "s": "더 미라 홍콩 '퀴진 퀴진(Cuisine Cuisine)' 신임 총주방장 라우스자우, '에스추어리 바이 비키 쳉(Estuary by Vicky Cheng)'의 하비 셰, '니와(Niwa)'의 스즈키 다이스케 등 선정.",
+     "src": "SCMP 01.01",
+     "links": [
+      [
+       "원문",
+       "https://www.scmp.com/lifestyle/food-drink/article/3379810/5-noteworthy-chefs-watch-out-hong-kong-and-macau-2027"
+      ]
+     ]
+    },
+    {
+     "side": "해외",
+     "type": "인수·매각",
+     "h": "얌 브랜즈(Yum! Brands), 나이지리아 '치킨 리퍼블릭(Chicken Republic)' 운영사 인수",
+     "s": "치킨 리퍼블릭·파이익스프레스를 보유한 푸드 콘셉츠(Food Concepts) 지배지분 간접 인수 발표. 매장 307개(2026년 11월 기준), 인수가 비공개·규제 승인 대기.",
+     "src": "Vanguard 12.30",
+     "links": [
+      [
+       "원문",
+       "https://www.vanguardngr.com/2026/12/food-concepts-announces-proposed-acquisition-by-global-restaurant-company-yum-brands/"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "확장",
+     "h": "중국 디저트 브랜드 '빙쉐(BINGXUE)', 새해 첫날 건대 한국 1호점 오픈",
+     "s": "20개국 5,000여 매장의 빙쉐가 01.01 서울 건대입구 상권에 국내 1호점 오픈. 국내 공급망을 단계적으로 확충할 계획.",
+     "src": "헤럴드경제 12.31 · 서울경제TV 12.31",
+     "links": [
+      [
+       "원문",
+       "https://biz.heraldcorp.com/article/10985147"
+      ],
+      [
+       "국내 보도",
+       "https://www.sentv.co.kr/article/view/sentv202612310075"
+      ]
+     ],
+     "week": true
+    },
+    {
+     "side": "국내",
+     "type": "폐업",
+     "h": "60년 신촌 노포 '딸기골', 12.31 영업 끝으로 폐업",
+     "s": "연세대 동문과 이화여대 후문 사이에서 60년 넘게 돌솥비빔밥 등을 팔아 온 딸기골이 점주 고령과 원가 부담으로 폐업. 마지막 영업일까지 대기 행렬.",
+     "src": "아이뉴스24 12.31",
+     "links": [
+      [
+       "원문",
+       "https://m.inews24.com/view/9993431"
+      ]
+     ],
+     "week": true
+    }
+   ]
+  }
+ ],
+ "memo": [
+  "다가오는 일정: 흑백요리사3 공개·홍콩 고궁박물관 리중모우 관장 취임(01.05), 파리 남성복 위크(01.19~24, 01.23 그레이스 웨일스 보너의 에르메스 데뷔), 한가람미술관 '보티첼리' 재개관전(01.22), 넥스록 회신 기한(01.25), 오트쿠튀르 위크(01.25~28), 푸마 스웨이드 헤리티지(01.29), 미쉐린 영국·아일랜드(02.08), 지미 추 인수 제안 수락 여부 발표(02.15).",
+  "다음 관전 포인트: 쿠치넬리가 약속한 후속 공지에서 피해 범위가 어떻게 밝혀지는지, 그리고 고객에게 어떤 말로 다가가는지예요."
+ ]
+}
